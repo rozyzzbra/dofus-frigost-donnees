@@ -14,6 +14,7 @@
   "couleur_halos_du_jeu": null,
   "ombres": 1.0,
   "lucioles": { "nombre": 14, "couleur": [1.0, 0.80, 0.25], "force": 1.0 },
+  "pluie": { "active": false, "force": 1.0, "couleur": [0.78, 0.87, 1.0], "vitesse": 1.0, "inclinaison": 0.05, "eclaboussures": 1.0 },
   "images_eteintes": [],
   "lampes_ajoutees": []
 }

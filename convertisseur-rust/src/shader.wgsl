@@ -3,7 +3,7 @@ struct Uni {
   centre: vec2f, ecran: vec2f,          // centre de la vue (monde, y vers le bas), taille en pixels
   zoom: f32, nuit: f32, ombre: f32, nb: u32,
   pente: vec2f, lumiere: f32, temps: f32,     // direction des ombres
-  coul_nuit: vec4f, fen: vec4f, coul_halo: vec4f,         // coul_nuit.a = halos du jeu ; fen = sol, halo, rayons, lucioles
+  coul_nuit: vec4f, fen: vec4f, coul_halo: vec4f, pluie: vec4f, coul_pluie: vec4f,         // coul_nuit.a = halos du jeu ; fen = sol, halo, rayons, lucioles
   lum: array<Lum, 64>,
 }
 @group(0) @binding(0) var<uniform> u: Uni;
@@ -30,6 +30,7 @@ fn monde(i: Inst, p: vec2f) -> vec2f { return vec2f(i.m.x * p.x + i.m.y * p.y, i
 }
 fn eclaire(rgb: vec3f, v: VS) -> vec3f {
   var amb = mix(vec3f(1.0), u.coul_nuit.rgb, u.nuit);
+  amb *= mix(vec3f(1.0), mix(vec3f(0.72, 0.78, 0.86), vec3f(0.86, 0.92, 1.0), u.nuit), u.pluie.x);     // ciel couvert
   if ((v.drap & 1u) != 0u) {
     let o = textureSample(masque, ech, v.p.xy / u.ecran).r * u.ombre;
     amb *= mix(vec3f(1.0), mix(vec3f(0.55, 0.62, 0.78), vec3f(0.22, 0.26, 0.38), u.nuit), o);
@@ -102,4 +103,33 @@ fn flou(uv: vec2f, dir: vec2f) -> vec4f {
   let x = abs(v.uv.x * 2.0 - 1.0); let bord = smoothstep(1.0, 0.45, x); let loin = pow(1.0 - v.uv.y, 1.4) * smoothstep(0.0, 0.10, v.uv.y);
   let raie = 0.82 + 0.18 * sin(v.uv.x * 19.0 + f32(v.drap) + u.temps * 0.35);
   return vec4f(v.c.rgb * bord * loin * raie * 0.62 * u.fen.z * v.c.a * u.lumiere * mix(0.18, 1.0, u.nuit), 0.0);
+}
+// ---- pluie : chaque goutte tombe vers un point du sol (instance paire), puis eclabousse (impaire)
+fn hasard(a: f32, b: f32) -> vec3f { let p = fract(vec3f(a, b, a + b) * vec3f(0.1031, 0.1030, 0.0973)); let q = p + dot(p, p.yzx + 33.33); return fract((q.xxy + q.yzz) * q.zyx); }
+struct VP { @builtin(position) p: vec4f, @location(0) uv: vec2f, @location(1) c: vec4f, @location(2) @interpolate(flat) g: f32, @location(3) @interpolate(flat) f: f32 }
+@vertex fn vs_pluie(@builtin(vertex_index) n: u32, @builtin(instance_index) k: u32) -> VP {
+  let i = f32(k / 2u); let h = hasard(i, 7.0); let cyc = u.temps * u.pluie.y * mix(1.0, 1.35, h.x) * 1.15 + h.y * 9.0; let f = fract(cyc);
+  let r = hasard(i + 3.0, floor(cyc) + 11.0); let vue = u.ecran / u.zoom;
+  let sol = u.centre + (r.xy - 0.5) * vue * vec2f(1.15, 1.5) + vec2f(0.0, vue.y * 0.2);
+  var lum = vec3f(0.0);                                            // la goutte prend la couleur des lampes proches
+  for (var j = 0u; j < u.nb; j++) { let d = (sol - u.lum[j].pos) / (u.lum[j].rayon * 1.2); let a = max(0.0, 1.0 - dot(d, d)); lum += u.lum[j].coul.rgb * a * a * u.lum[j].force; }
+  let coul = u.coul_pluie.rgb * mix(1.0, 0.72, u.nuit) + lum * u.lumiere * 0.5 * u.nuit; let c = coin(n); let t = max(u.zoom, 0.5);
+  var p = sol; var a = 0.0;
+  if ((k & 1u) == 0u) {
+    let q = min(f / 0.72, 1.0); let dir = normalize(vec2f(u.pluie.z, 1.0)); let tete = sol - dir * 620.0 * (1.0 - q); let long = mix(50.0, 105.0, r.z);
+    p = tete - dir * long * (1.0 - c.y) + vec2f(dir.y, -dir.x) * (c.x - 0.5) * 4.6 / t * max(1.0, t * 0.8); a = select(0.0, mix(0.42, 0.85, h.z), f < 0.72);
+  } else {
+    let q = (f - 0.72) / 0.28; p = sol + (c - vec2f(0.5, 0.62)) * vec2f(26.0, 20.0); a = select(0.0, 0.85 * (1.0 - q) * u.pluie.w, f >= 0.72);
+  }
+  return VP(select(vec4f(9.0, 9.0, 0.0, 1.0), proj(p), a > 0.0), c, vec4f(coul, a), f32(k & 1u), clamp((f - 0.72) / 0.28, 0.0, 1.0));
+}
+@fragment fn fs_pluie(v: VP) -> @location(0) vec4f {
+  var a = 0.0;
+  if (v.g < 0.5) { a = (1.0 - abs(v.uv.x * 2.0 - 1.0)) * smoothstep(0.0, 0.85, v.uv.y) * smoothstep(1.0, 0.96, v.uv.y); }
+  else {
+    let e = (v.uv - vec2f(0.5, 0.80)) * vec2f(26.0, 20.0); let r = mix(2.0, 11.0, sqrt(v.f));      // anneau au sol + trois gouttelettes
+    a = smoothstep(1.3, 0.3, abs(length(e * vec2f(1.0, 2.2)) - r)) * 0.6;
+    for (var j = -1; j <= 1; j++) { let x = f32(j); let g = vec2f(x * 8.0 * v.f, -(11.0 - 3.0 * abs(x)) * 4.0 * v.f * (1.0 - v.f)); a = max(a, smoothstep(1.7, 0.7, length(e - g))); }
+  }
+  a *= v.c.a; return vec4f(min(v.c.rgb, vec3f(1.0)) * a, a * 0.85);
 }

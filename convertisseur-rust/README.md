@@ -1,6 +1,6 @@
 # Décors de Frigost en HD (Rust)
 
-Affiche les cartes de **ton** Dofus 3 en HD, avec ombres, nuit, fenêtres allumées, rayons de lumière et lucioles.
+Affiche les cartes de **ton** Dofus 3 en HD, avec ombres, nuit, fenêtres allumées, rayons de lumière, lucioles et pluie.
 
 **C'est une visionneuse de décors, pas un jeu** : ni personnages, ni combats, ni lien avec un serveur. Aucune image de Dofus n'est fournie ; elles appartiennent à Ankama. Garde celles que tu extrais pour ton usage personnel.
 
@@ -25,7 +25,7 @@ La première fois, compte une à quelques minutes : le programme dresse la liste
 Pour une autre carte, tape son id : ceux de Frigost sont dans `../donnees/cartes.csv`.
 
 ## Régler les lumières avec ChatGPT
-Tout est dans `eclairage.json` : couleurs, intensité, rayons, nuit, lampes en plus. Donne ce fichier à ChatGPT, enregistre sa réponse, et la fenêtre change aussitôt. Mode d'emploi et message prêt à copier : [REGLER-LES-LUMIERES.md](REGLER-LES-LUMIERES.md).
+Tout est dans `eclairage.json` : couleurs, intensité, rayons, nuit, pluie, lampes en plus. Donne ce fichier à ChatGPT, enregistre sa réponse, et la fenêtre change aussitôt. Mode d'emploi et message prêt à copier : [REGLER-LES-LUMIERES.md](REGLER-LES-LUMIERES.md).
 
 ## Touches
 | Touche | Effet |
@@ -33,6 +33,7 @@ Tout est dans `eclairage.json` : couleurs, intensité, rayons, nuit, lampes en p
 | Glisser, molette | Se déplacer, zoomer |
 | **N** | Jour / nuit |
 | **+** et **-** | Intensité des lumières |
+| **R** | Pluie |
 | L | Lucioles et lampe de la souris |
 | O | Ombres |
 | P | Position de la souris, pour ajouter une lampe |

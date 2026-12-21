@@ -37,17 +37,20 @@ pub fn chercher(im: &RgbaImage) -> Sources {
 /// eclairage.json : reglages modifiables sans recompiler (relu en direct par la fenetre)
 use serde::Deserialize;
 #[derive(Deserialize, Clone, PartialEq)] #[serde(default, deny_unknown_fields)]
-pub struct Reglages { pub intensite: f32, pub nuit_au_demarrage: bool, pub couleur_nuit: [f32; 3], pub fenetres: Fenetres, pub halos_du_jeu: f32, pub couleur_halos_du_jeu: Option<[f32; 3]>, pub ombres: f32, pub lucioles: Lucioles, pub images_eteintes: Vec<u32>, pub lampes_ajoutees: Vec<Ajout> }
+pub struct Reglages { pub intensite: f32, pub nuit_au_demarrage: bool, pub couleur_nuit: [f32; 3], pub fenetres: Fenetres, pub halos_du_jeu: f32, pub couleur_halos_du_jeu: Option<[f32; 3]>, pub ombres: f32, pub lucioles: Lucioles, pub pluie: Pluie, pub images_eteintes: Vec<u32>, pub lampes_ajoutees: Vec<Ajout> }
 #[derive(Deserialize, Clone, PartialEq)] #[serde(default, deny_unknown_fields)]
 pub struct Fenetres { pub couleur: [f32; 3], pub portee: f32, pub sol: f32, pub halo: f32, pub rayons: f32, pub scintillement: f32 }
 #[derive(Deserialize, Clone, PartialEq)] #[serde(default, deny_unknown_fields)]
 pub struct Lucioles { pub nombre: u32, pub couleur: [f32; 3], pub force: f32 }
+#[derive(Deserialize, Clone, PartialEq)] #[serde(default, deny_unknown_fields)]
+pub struct Pluie { pub active: bool, pub force: f32, pub couleur: [f32; 3], pub vitesse: f32, pub inclinaison: f32, pub eclaboussures: f32 }
+impl Default for Pluie { fn default() -> Self { Self { active: false, force: 1.0, couleur: [0.78, 0.87, 1.0], vitesse: 1.0, inclinaison: 0.05, eclaboussures: 1.0 } } }
 #[derive(Deserialize, Clone, PartialEq)] #[serde(deny_unknown_fields)]
 pub struct Ajout { pub carte: String, pub x: f32, pub y: f32, #[serde(default = "coul")] pub couleur: [f32; 3], #[serde(default = "portee")] pub portee: f32, #[serde(default = "un")] pub force: f32 }
 fn coul() -> [f32; 3] { [1.0, 0.60, 0.22] } fn portee() -> f32 { 200.0 } fn un() -> f32 { 1.0 }
 impl Default for Fenetres { fn default() -> Self { Self { couleur: coul(), portee: 1.0, sol: 1.0, halo: 1.0, rayons: 1.0, scintillement: 1.0 } } }
 impl Default for Lucioles { fn default() -> Self { Self { nombre: 14, couleur: [1.0, 0.80, 0.25], force: 1.0 } } }
-impl Default for Reglages { fn default() -> Self { Self { intensite: 1.0, nuit_au_demarrage: false, couleur_nuit: [0.17, 0.26, 0.47], fenetres: Default::default(), halos_du_jeu: 1.0, couleur_halos_du_jeu: None, ombres: 1.0, lucioles: Default::default(), images_eteintes: vec![], lampes_ajoutees: vec![] } } }
+impl Default for Reglages { fn default() -> Self { Self { intensite: 1.0, nuit_au_demarrage: false, couleur_nuit: [0.17, 0.26, 0.47], fenetres: Default::default(), halos_du_jeu: 1.0, couleur_halos_du_jeu: None, ombres: 1.0, lucioles: Default::default(), pluie: Default::default(), images_eteintes: vec![], lampes_ajoutees: vec![] } } }
 pub fn fichier(d: &std::path::Path) -> std::path::PathBuf { d.join("..").join("eclairage.json") }
 pub fn regler(d: &std::path::Path) -> Result<Reglages, String> {
     let Ok(t) = std::fs::read_to_string(fichier(d)) else { return Ok(Default::default()) };

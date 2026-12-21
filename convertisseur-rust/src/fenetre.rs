@@ -1,4 +1,4 @@
-//! fenetre : glisser = deplacer, molette = zoom, N nuit, O ombres, L lumieres, + / - intensite, V vectoriel / image HD / image d'origine, PgUp/PgDn carte, Echap
+//! fenetre : glisser = deplacer, molette = zoom, N nuit, O ombres, L lumieres, R pluie, + / - intensite, V vectoriel / image HD / image d'origine, PgUp/PgDn carte, Echap
 use crate::{lumiere::{self, Reglages}, rendu::{Rendu, Vue}, scene, vue_defaut};
 use std::{path::PathBuf, sync::Arc, time::Instant};
 use winit::{application::ApplicationHandler, dpi::LogicalSize, event::*, event_loop::*, keyboard::*, window::*};
@@ -12,7 +12,7 @@ pub fn ouvrir(d: PathBuf, cartes: Vec<String>, nom: String) {
     e.run_app(&mut App { d, vu, souci: String::new(), cartes, nom, v, but, lampe: true, mode: 1, sour: [0.0; 2], tire: false, t0: Instant::now(), der: Instant::now(), f: None }).unwrap();
 }
 fn date(d: &std::path::Path) -> Option<std::time::SystemTime> { lumiere::fichier(d).metadata().and_then(|m| m.modified()).ok() }
-fn appliquer(v: &mut Vue, r: Reglages) { v.lumiere = r.intensite; v.ombre = r.ombres; v.lucioles = r.lucioles.nombre; v.reg = r; }
+fn appliquer(v: &mut Vue, r: Reglages) { v.lumiere = r.intensite; v.ombre = r.ombres; v.lucioles = r.lucioles.nombre; if r.pluie != v.reg.pluie || r.pluie.active { v.pluie = if r.pluie.active { r.pluie.force } else { 0.0 }; } v.reg = r; }
 impl App {
     /// eclairage.json modifie : applique tout de suite ; fichier invalide : garde l'ancien et le dit dans le titre
     fn relire(&mut self) {
@@ -25,7 +25,7 @@ impl App {
             Err(e) => { eprintln!("{e}"); self.souci = e; self.titre(""); }
         }
     }
-    fn titre(&self, plus: &str) { if let Some((w, ..)) = &self.f { w.set_title(&if !self.souci.is_empty() { format!("ERREUR {}", self.souci) } else { format!("Frigost - carte {}{plus} | N nuit  O ombres  L lucioles  +/- intensite  P position  V : {}", self.nom, ["vectoriel", "image HD", "image d'origine"][self.mode as usize]) }); } }
+    fn titre(&self, plus: &str) { if let Some((w, ..)) = &self.f { w.set_title(&if !self.souci.is_empty() { format!("ERREUR {}", self.souci) } else { format!("Frigost - carte {}{plus} | N nuit  O ombres  L lucioles  R pluie  +/- intensite  P position  V : {}", self.nom, ["vectoriel", "image HD", "image d'origine"][self.mode as usize]) }); } }
     fn charger(&mut self) {
         let Some((.., r)) = &mut self.f else { return };
         match scene::charger(&self.d, &self.nom, self.mode == 1, &self.v.reg.images_eteintes) { Ok(s) => { r.poser(s); self.v.carte = self.nom.clone(); self.titre(""); } Err(e) => { eprintln!("{e}"); std::process::exit(1) } }
@@ -56,6 +56,7 @@ impl ApplicationHandler for App {
                 Key::Character("o" | "O") => self.v.ombre = if self.v.ombre > 0.0 { 0.0 } else { self.v.reg.ombres.max(0.1) },
                 Key::Character("p" | "P") => { let m = self.monde(); let t = format!(" | \"x\": {:.0}, \"y\": {:.0}", m[0], m[1]); println!("carte {}{t}", self.nom); self.titre(&t); }
                 Key::Character("l" | "L") => { self.lampe = !self.lampe; self.v.lucioles = if self.lampe { self.v.reg.lucioles.nombre } else { 0 }; }
+                Key::Character("r" | "R") => self.v.pluie = if self.v.pluie > 0.0 { 0.0 } else { self.v.reg.pluie.force.max(0.1) },
                 Key::Character("+" | "=") => self.v.lumiere = (self.v.lumiere + 0.25).min(2.0),
                 Key::Character("-") => self.v.lumiere = (self.v.lumiere - 0.25).max(0.0),
                 Key::Character("v" | "V") => { self.mode = (self.mode + 1) % 3; self.v.vecteur = self.mode == 0; self.charger(); },
