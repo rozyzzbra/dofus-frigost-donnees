@@ -1,4 +1,4 @@
-mod convertir; mod fenetre; mod lumiere; mod rendu; mod scene;
+mod convertir; mod fenetre; mod lumiere; mod rendu; mod scene; mod voyage;
 use rendu::{Rendu, Vue};
 use std::{path::{Path, PathBuf}, time::Instant};
 

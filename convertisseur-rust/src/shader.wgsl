@@ -55,6 +55,7 @@ fn eclaire(rgb: vec3f, v: VS) -> vec3f {
   if ((v.drap & 2u) != 0u) {
     var h = min(t.rgb * v.c.rgb, vec3f(t.a)); if ((v.drap & 4u) != 0u && u.coul_halo.a > 0.5) { h = u.coul_halo.rgb * max(h.r, max(h.g, h.b)); }
     return vec4f(h * v.c.a * select(mix(0.3, 0.18, u.nuit), mix(0.32, 0.36, u.nuit) * u.lumiere * u.coul_nuit.a, (v.drap & 4u) != 0u), 0.0); }
+  if ((v.drap & 16u) != 0u) { return vec4f(t.rgb * v.c.a, a); }      // bulles, fleches : toujours pleine lumiere
   let rgb = t.rgb / max(t.a, 0.001) * v.c.rgb;
   return vec4f(eclaire(rgb, v) * a, a);
 }

@@ -15,6 +15,7 @@ lyon_tessellation = "1"
 vtracer = "0.6"
 visioncortex = "0.8"
 rayon = "1"
+fontdue = "0.9"
 
 [profile.release]
 debug = false

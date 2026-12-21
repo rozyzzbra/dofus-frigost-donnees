@@ -50,7 +50,13 @@ def voile(gfx):
     a = np.asarray(Image.open(os.path.join(D, 'sprites', '%d.png' % gfx)).resize((64, 64))); v = a[a[..., 3] > 10][:, :3]
     return len(v) > 0 and a[..., 3].mean() > 200 and v.std(0).max() < 6
 
-def exporter(nom, t):
+def voisins(t, idx):
+    # haut, bas, gauche, droite ; 0 = pas de passage. mapChangeData = bords par ou l'on sort (E 1, SE 2, S 4, SO 8, O 16, NO 32, N 64, NE 128)
+    b = 0
+    for c in t['cellsData']: b |= c.get('mapChangeData') or 0
+    return [v if b & m and str(v) in idx else 0 for v, m in zip((t[k + 'NeighbourId'] for k in ('top', 'bottom', 'left', 'right')), (224, 14, 56, 131))]
+
+def exporter(nom, t, idx):
     R = {r['rid']: r for r in t['references']['RefIds']}; L = []; manque = brume = 0
     for couche, c in enumerate(COUCHES):
         for e in (e for g in t[c] for e in g['mapElements']):
@@ -63,7 +69,7 @@ def exporter(nom, t):
             k = [1, 1, 1] if k == [255] * 3 else [round(x / 127, 4) for x in k]
             L.append(dict(gfx=d['gfxId'], couche=couche, x=d['position']['x'], y=d['position']['y'], sx=d['scale']['x'], sy=d['scale']['y'], rot=d.get('rotation') or 0,
                           px=inf['px'], py=inf['py'], w=inf['w'], h=inf['h'], teinte=k, alpha=round(a / 255, 4), mode=d.get('displayBehaviour') or 0))
-    json.dump(dict(nom=nom, d3=t.get('id'), elements=L), open(os.path.join(D, 'cartes', nom + '.json'), 'w'))
+    json.dump(dict(nom=nom, d3=t.get('id'), voisins=voisins(t, idx), elements=L), open(os.path.join(D, 'cartes', nom + '.json'), 'w'))
     print(nom, ':', len(L), 'elements,', len({e['gfx'] for e in L}), 'images, manquants', manque, ', brumes', brume, flush=True)
 
 if __name__ == '__main__':
@@ -77,5 +83,5 @@ if __name__ == '__main__':
     for n, i in V:
         t = charger(I, i)
         if t is None: rates.append(i); print('carte', i, 'introuvable'); continue
-        exporter(n, t)
+        exporter(n, t, I)
     sys.exit(1 if rates else 0)

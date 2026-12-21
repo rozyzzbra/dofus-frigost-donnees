@@ -32,6 +32,7 @@ Codes de sortie : 0 = ok, 1 = échec, 2 = mauvaise commande.
 - **Demande sur les lumières ou la pluie (couleur, force, nuit, lampe en plus) : modifier seulement `eclairage.json`**, voir `REGLER-LES-LUMIERES.md`. JSON strict, sans commentaire ; un nom inconnu est refusé. Vérifier avec `./frigost.exe capture <carte> essai.png --nuit 1` (code 1 = fichier invalide) et regarder l'image. Aucune recompilation
 - Pluie : `vs_pluie` / `fs_pluie` dans `shader.wgsl` ; `capture ... --pluie 1 --temps 3`. Elle tombe aussi dans les salles fermées : à couper avec R ou `active`
 - Formules des lumières, si `eclairage.json` ne suffit pas : `src/shader.wgsl` : `eclaire` (sol et murs), `fs_halo`, `fs_rayon` ; partage entre fenêtres proches à la fin de `scene.rs` (sans lui, les façades deviennent blanches). Option `--lumiere 0..2`, touches + et -
+- `src/voyage.rs` : cartes voisines (champ `voisins` du JSON : haut, bas, gauche, droite ; 0 = pas de passage), ouvrier en arrière-plan (export, puis HD, puis conversion), dessin des flèches. La fenêtre lance `python exporter.py` et `agrandir_ia.py` elle-même
 - `src/fenetre.rs` : souris et clavier ; `src/main.rs` : commandes
 - `donnees/debout.json` (facultatif) : corrections, ex. `{"403533": true, "21593": false}` (true = debout, projette une ombre)
 

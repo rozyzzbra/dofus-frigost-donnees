@@ -12,11 +12,13 @@ pub struct Vue { pub centre: [f32; 2], pub zoom: f32, pub nuit: f32, pub ombre: 
 
 struct Cibles { msaa: TextureView, masque: [TextureView; 2], g_plein: BindGroup, g_flou: [BindGroup; 2] }
 struct Donnees { inst: Buffer, som: Buffer, ind: Buffer, tex: Vec<(BindGroup, Option<BindGroup>)>, scene: Scene }
+pub struct Hud { tex: BindGroup, pub zone: [f32; 4], pub alpha: f32 }    // zone en pixels de l'ecran : x, y, l, h
 pub struct Rendu {
     pub dev: Device, pub file: Queue, pub format: TextureFormat, pub taille: [u32; 2],
     uni: Buffer, ech: Sampler, l0: BindGroupLayout, l1: BindGroupLayout, g_vide: BindGroup,
     p_image: RenderPipeline, p_forme: RenderPipeline, p_ombre: RenderPipeline, p_flou: [RenderPipeline; 2], p_halo: RenderPipeline, p_rayon: RenderPipeline, p_pluie: RenderPipeline,
     cib: Cibles, don: Option<Donnees>,
+    pub hud: Vec<Hud>,
 }
 
 fn texture(d: &Device, t: [u32; 2], f: TextureFormat, n: u32, u: TextureUsages) -> Texture {
@@ -59,7 +61,7 @@ impl Rendu {
         let vide = texture(&dev, [1, 1], r8, 1, TextureUsages::TEXTURE_BINDING).create_view(&Default::default());
         let g_vide = Self::g0(&dev, &l0, &uni, &vide, &ech);
         let cib = Self::cibles(&dev, format, taille, &l0, &l1, &uni, &ech);
-        Self { dev, file, format, taille, uni, ech, l0, l1, g_vide, p_image, p_forme, p_ombre, p_flou, p_halo, p_rayon, p_pluie, cib, don: None }
+        Self { dev, file, format, taille, uni, ech, l0, l1, g_vide, p_image, p_forme, p_ombre, p_flou, p_halo, p_rayon, p_pluie, cib, don: None, hud: vec![] }
     }
     fn g0(d: &Device, l: &BindGroupLayout, u: &Buffer, v: &TextureView, s: &Sampler) -> BindGroup {
         d.create_bind_group(&BindGroupDescriptor { label: None, layout: l, entries: &[BindGroupEntry { binding: 0, resource: u.as_entire_binding() }, BindGroupEntry { binding: 1, resource: BindingResource::TextureView(v) }, BindGroupEntry { binding: 2, resource: BindingResource::Sampler(s) }] })
@@ -80,6 +82,7 @@ impl Rendu {
         let t = self.dev.create_texture_with_data(&self.file, &TextureDescriptor { label: None, size: Extent3d { width: w, height: h, depth_or_array_layers: 1 }, mip_level_count: n, sample_count: 1, dimension: TextureDimension::D2, format: TextureFormat::Rgba8Unorm, usage: TextureUsages::TEXTURE_BINDING, view_formats: &[] }, util::TextureDataOrder::LayerMajor, &d);
         Self::g1(&self.dev, &self.l1, &t.create_view(&Default::default()))
     }
+    pub fn afficher(&self, im: &image::RgbaImage, x: f32, y: f32, alpha: f32) -> Hud { Hud { tex: self.envoyer(im), zone: [x.round(), y.round(), im.width() as f32, im.height() as f32], alpha } }
     pub fn poser(&mut self, scene: Scene) {
         let b = |c: &[u8], u| self.dev.create_buffer_init(&util::BufferInitDescriptor { label: None, contents: if c.is_empty() { &[0; 16] } else { c }, usage: u });
         let tex = scene.sprites.iter().map(|s| (self.envoyer(&s.image), s.reste.as_ref().map(|r| self.envoyer(r)))).collect();
@@ -106,6 +109,9 @@ impl Rendu {
         }
         let n = v.reg.couleur_nuit; let nb = l.len() as u32; l.resize(64, zero);
         self.file.write_buffer(&self.uni, 0, bytemuck::bytes_of(&Uni { centre: v.centre, ecran: self.taille.map(|x| x as f32), zoom: v.zoom, nuit: v.nuit, ombre: v.ombre, nb, pente: v.pente, lumiere: v.lumiere, temps: v.temps, coul_nuit: [n[0], n[1], n[2], v.reg.halos_du_jeu], fen: [v.reg.fenetres.sol, v.reg.fenetres.halo, v.reg.fenetres.rayons, v.reg.lucioles.force], coul_halo: v.reg.couleur_halos_du_jeu.map_or([0.0; 4], |c| [c[0], c[1], c[2], 1.0]), pluie: [v.pluie.min(1.0), v.reg.pluie.vitesse, v.reg.pluie.inclinaison, v.reg.pluie.eclaboussures], coul_pluie: { let c = v.reg.pluie.couleur; [c[0], c[1], c[2], 0.0] }, lum: l.try_into().ok().unwrap() }));
+        let hi: Vec<Inst> = self.hud.iter().map(|h| { let z = v.zoom; let p = |k: usize| v.centre[k] + (h.zone[k] - self.taille[k] as f32 / 2.0) / z;
+            Inst { m: [1.0, 0.0, 0.0, 1.0], t: [p(0), p(1)], taille: [h.zone[2] / z, h.zone[3] / z], teinte: [1.0, 1.0, 1.0, h.alpha], base: 0.0, drap: 16, _p: [0.0; 2] } }).collect();
+        let hb = self.dev.create_buffer_init(&util::BufferInitDescriptor { label: None, contents: if hi.is_empty() { &[0; 16] } else { bytemuck::cast_slice(&hi) }, usage: BufferUsages::VERTEX });
         let mut e = self.dev.create_command_encoder(&Default::default());
         fn passe<'a>(e: &'a mut CommandEncoder, v: &TextureView, r: Option<&TextureView>) -> RenderPass<'a> {
             e.begin_render_pass(&RenderPassDescriptor { label: None, color_attachments: &[Some(RenderPassColorAttachment { view: v, resolve_target: r, ops: Operations { load: LoadOp::Clear(Color::BLACK), store: StoreOp::Store } })], depth_stencil_attachment: None, timestamp_writes: None, occlusion_query_set: None })
@@ -123,7 +129,8 @@ impl Rendu {
             if vec { p.set_pipeline(&self.p_forme); p.set_bind_group(1, &d.tex[k].0, &[]); p.draw_indexed(s.indices.clone(), 0, n); }
           }
           if halos > 0 { p.set_pipeline(&self.p_rayon); p.set_bind_group(1, &d.tex[0].0, &[]); p.draw(0..4, 0..halos); p.set_pipeline(&self.p_halo); p.draw(0..4, 0..halos); }
-          if v.pluie > 0.0 { p.set_pipeline(&self.p_pluie); p.set_bind_group(1, &d.tex[0].0, &[]); p.draw(0..4, 0..(560.0 * v.pluie.min(3.0)) as u32 * 2); } }
+          if v.pluie > 0.0 { p.set_pipeline(&self.p_pluie); p.set_bind_group(1, &d.tex[0].0, &[]); p.draw(0..4, 0..(560.0 * v.pluie.min(3.0)) as u32 * 2); }
+          if !hi.is_empty() { p.set_pipeline(&self.p_image); p.set_vertex_buffer(0, hb.slice(..)); for (i, h) in self.hud.iter().enumerate() { if h.alpha > 0.0 { p.set_bind_group(1, &h.tex, &[]); p.draw(0..4, i as u32..i as u32 + 1); } } } }
         e.finish()
     }
     pub fn capture(&self, v: &Vue) -> image::RgbaImage {

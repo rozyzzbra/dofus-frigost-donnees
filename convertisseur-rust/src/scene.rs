@@ -25,7 +25,7 @@ pub fn charger(d: &Path, nom: &str, hd: bool, eteintes: &[u32]) -> Result<Scene,
     for e in &c.elements {
         let k = if let Some(&k) = vu.get(&e.gfx) { k } else {
             let ph = d.join("sprites_hd").join(format!("{}.png", e.gfx));
-            let image = image::open(if hd && ph.exists() { ph } else { d.join("sprites").join(format!("{}.png", e.gfx)) }).map_err(|x| format!("sprite {} : {x}", e.gfx))?.to_rgba8();
+            let image = Some(ph).filter(|p| hd && p.exists()).and_then(|p| image::open(p).ok()).map_or_else(|| image::open(d.join("sprites").join(format!("{}.png", e.gfx))), Ok).map_err(|x| format!("sprite {} : {x}", e.gfx))?.to_rgba8();
             let (mut plage, mut tete, mut reste) = (0..0, convertir::Entete::default(), None);
             if let Some(f) = convertir::lire(&d.join("formes").join(format!("{}.bin", e.gfx))) {
                 let (v0, i0) = (s.sommets.len() as u32, s.indices.len() as u32);
