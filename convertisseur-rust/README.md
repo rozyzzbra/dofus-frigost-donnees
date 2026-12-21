@@ -1,39 +1,50 @@
-# Convertisseur et visionneuse de décors (Rust)
+# Décors de Frigost en HD (Rust)
 
-Prend les cartes de **ton** Dofus 3 installé, agrandit les images en HD, les convertit en vectoriel et les affiche avec ombres, nuit et lumières.
+Affiche les cartes de **ton** Dofus 3 en HD, avec ombres, nuit, fenêtres allumées, rayons de lumière et lucioles.
 
-**C'est une visionneuse de décors, pas un jeu** : ni personnages, ni combats, ni lien avec un serveur. Aucune image de Dofus n'est fournie ici ; elles appartiennent à Ankama. Garde celles que tu extrais pour ton usage personnel.
+**C'est une visionneuse de décors, pas un jeu** : ni personnages, ni combats, ni lien avec un serveur. Aucune image de Dofus n'est fournie ; elles appartiennent à Ankama. Garde celles que tu extrais pour ton usage personnel.
 
 ## Il te faut
 - Windows 64 bits et une carte graphique récente.
 - Dofus 3 installé avec l'Ankama Launcher.
-- [Python 3](https://www.python.org/downloads/) et [Rust](https://rustup.rs) (Visual Studio n'est pas nécessaire).
+- [Python 3](https://www.python.org/downloads/) : coche « Add python.exe to PATH » pendant l'installation.
 
-## Installer
-Dans PowerShell, depuis ce dossier :
+Le programme (`frigost.exe`) et l'outil HD sont déjà dans ce dossier. Rust n'est pas nécessaire.
+
+## Utiliser
+1. Une seule fois, ouvre PowerShell dans ce dossier et lance :
 
 ```powershell
 python -m pip install -r requirements.txt
-cargo build --release
 ```
 
-Pour la HD (conseillé), télécharge [Real-ESRGAN pour Windows](https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.5.0/realesrgan-ncnn-vulkan-20220424-windows.zip) (45 Mo) et décompresse-le dans `outils\realesrgan\`. Le fichier `realesrgan-ncnn-vulkan.exe` doit être directement dans ce dossier. Sans lui, saute l'étape `agrandir_ia.py` : ça marche, en moins beau.
+2. Double-clique sur **`Voir-Frigost.bat`**, puis appuie sur Entrée pour voir le village.
 
-## Afficher une carte
+La première fois, compte une à quelques minutes : le programme dresse la liste des cartes du jeu. Ensuite, une carte déjà préparée s'ouvre vite.
 
-```powershell
-python exporter.py 16000=54176047
-python agrandir_ia.py
-.\target\release\frigost.exe convertir
-.\target\release\frigost.exe voir 16000
-```
+Pour une autre carte, tape son id : ceux de Frigost sont dans `../donnees/cartes.csv`.
 
-- `16000` est un nom libre, `54176047` l'id de la carte dans Dofus 3. Les ids de Frigost sont dans `../donnees/cartes.csv`.
-- Le premier export dresse la liste des cartes du jeu : compte quelques minutes.
-- Plusieurs cartes d'une zone : `python exporter.py --zone 602 --max 20`
-- Dofus installé ailleurs : `$env:DOFUS3 = "D:\Jeux\dofus"` (le dossier qui contient `Dofus_Data`).
+## Régler les lumières avec ChatGPT
+Tout est dans `eclairage.json` : couleurs, intensité, rayons, nuit, lampes en plus. Donne ce fichier à ChatGPT, enregistre sa réponse, et la fenêtre change aussitôt. Mode d'emploi et message prêt à copier : [REGLER-LES-LUMIERES.md](REGLER-LES-LUMIERES.md).
 
-Touches : N nuit, O ombres, L lumières, V mode d'affichage, Page préc./suiv. pour changer de carte, Échap pour quitter.
+## Touches
+| Touche | Effet |
+|---|---|
+| Glisser, molette | Se déplacer, zoomer |
+| **N** | Jour / nuit |
+| **+** et **-** | Intensité des lumières |
+| L | Lucioles et lampe de la souris |
+| O | Ombres |
+| P | Position de la souris, pour ajouter une lampe |
+| V | HD, image d'origine ou vectoriel |
+| Page préc. / suiv. | Changer de carte |
+| Échap | Quitter |
 
-## État
-Essayé sur un seul PC, avec quatre cartes. La brume plein écran est retirée. Les ombres sont parfois approximatives. `AGENTS.md` donne les détails techniques à ChatGPT ou Codex.
+## En cas de problème
+- **Windows bloque le programme** : il n'est pas signé. Tu peux le recompiler toi-même avec [Rust](https://rustup.rs) : `cargo build --release`, le résultat est dans `target\release`.
+- **« Dofus 3 introuvable »** : le jeu est ailleurs. Dans PowerShell : `$env:DOFUS3 = "D:\Jeux\dofus"` (le dossier qui contient `Dofus_Data`), puis `.\Voir-Frigost.bat`.
+- **Une fleur ou un fruit s'allume comme une lampe** : ajoute son numéro d'image dans `images_eteintes` de `eclairage.json`.
+
+Essayé sur un seul PC, avec quatre cartes. Les ombres sont parfois approximatives. `AGENTS.md` donne les détails techniques à ChatGPT ou Codex.
+
+`outils/realesrgan` contient Real-ESRGAN, de Xintao Wang (licences jointes).

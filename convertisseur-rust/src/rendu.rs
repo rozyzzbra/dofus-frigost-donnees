@@ -3,19 +3,19 @@ use crate::{convertir::Sommet, scene::{Inst, Scene}};
 use wgpu::{util::DeviceExt, *};
 
 #[repr(C)] #[derive(Clone, Copy, bytemuck::Pod, bytemuck::Zeroable)]
-struct Lum { pos: [f32; 2], rayon: f32, force: f32, coul: [f32; 4] }
+struct Lum { pos: [f32; 2], rayon: f32, force: f32, coul: [f32; 4], dir: f32, taille: f32, genre: u32, _p: u32 }
 #[repr(C)] #[derive(Clone, Copy, bytemuck::Pod, bytemuck::Zeroable)]
-struct Uni { centre: [f32; 2], ecran: [f32; 2], zoom: f32, nuit: f32, ombre: f32, nb: u32, pente: [f32; 2], halo: f32, _p: f32, lum: [Lum; 48] }
+struct Uni { centre: [f32; 2], ecran: [f32; 2], zoom: f32, nuit: f32, ombre: f32, nb: u32, pente: [f32; 2], lumiere: f32, temps: f32, coul_nuit: [f32; 4], fen: [f32; 4], coul_halo: [f32; 4], lum: [Lum; 64] }
 
 #[derive(Clone)]
-pub struct Vue { pub centre: [f32; 2], pub zoom: f32, pub nuit: f32, pub ombre: f32, pub pente: [f32; 2], pub vecteur: bool, pub lucioles: u32, pub souris: Option<[f32; 2]>, pub temps: f32 }
+pub struct Vue { pub centre: [f32; 2], pub zoom: f32, pub nuit: f32, pub ombre: f32, pub pente: [f32; 2], pub vecteur: bool, pub lucioles: u32, pub lumiere: f32, pub reg: crate::lumiere::Reglages, pub carte: String, pub souris: Option<[f32; 2]>, pub temps: f32 }
 
 struct Cibles { msaa: TextureView, masque: [TextureView; 2], g_plein: BindGroup, g_flou: [BindGroup; 2] }
 struct Donnees { inst: Buffer, som: Buffer, ind: Buffer, tex: Vec<(BindGroup, Option<BindGroup>)>, scene: Scene }
 pub struct Rendu {
     pub dev: Device, pub file: Queue, pub format: TextureFormat, pub taille: [u32; 2],
     uni: Buffer, ech: Sampler, l0: BindGroupLayout, l1: BindGroupLayout, g_vide: BindGroup,
-    p_image: RenderPipeline, p_forme: RenderPipeline, p_ombre: RenderPipeline, p_flou: [RenderPipeline; 2], p_halo: RenderPipeline,
+    p_image: RenderPipeline, p_forme: RenderPipeline, p_ombre: RenderPipeline, p_flou: [RenderPipeline; 2], p_halo: RenderPipeline, p_rayon: RenderPipeline,
     cib: Cibles, don: Option<Donnees>,
 }
 
@@ -54,10 +54,11 @@ impl Rendu {
         let p_ombre = pipe("vs_ombre", "fs_ombre", &[bi], true, r8, 1, Some(BlendState { color: mx, alpha: mx }));
         let p_flou = [pipe("vs_plein", "fs_flou_h", &[], false, r8, 1, None), pipe("vs_plein", "fs_flou_v", &[], false, r8, 1, None)];
         let p_halo = pipe("vs_halo", "fs_halo", &[], true, format, 4, pre);
+        let p_rayon = pipe("vs_rayon", "fs_rayon", &[], true, format, 4, pre);
         let vide = texture(&dev, [1, 1], r8, 1, TextureUsages::TEXTURE_BINDING).create_view(&Default::default());
         let g_vide = Self::g0(&dev, &l0, &uni, &vide, &ech);
         let cib = Self::cibles(&dev, format, taille, &l0, &l1, &uni, &ech);
-        Self { dev, file, format, taille, uni, ech, l0, l1, g_vide, p_image, p_forme, p_ombre, p_flou, p_halo, cib, don: None }
+        Self { dev, file, format, taille, uni, ech, l0, l1, g_vide, p_image, p_forme, p_ombre, p_flou, p_halo, p_rayon, cib, don: None }
     }
     fn g0(d: &Device, l: &BindGroupLayout, u: &Buffer, v: &TextureView, s: &Sampler) -> BindGroup {
         d.create_bind_group(&BindGroupDescriptor { label: None, layout: l, entries: &[BindGroupEntry { binding: 0, resource: u.as_entire_binding() }, BindGroupEntry { binding: 1, resource: BindingResource::TextureView(v) }, BindGroupEntry { binding: 2, resource: BindingResource::Sampler(s) }] })
@@ -84,17 +85,26 @@ impl Rendu {
         self.don = Some(Donnees { inst: b(bytemuck::cast_slice(&scene.inst), BufferUsages::VERTEX), som: b(bytemuck::cast_slice::<Sommet, u8>(&scene.sommets), BufferUsages::VERTEX), ind: b(bytemuck::cast_slice(&scene.indices), BufferUsages::INDEX), tex, scene });
     }
     pub fn dessiner(&self, but: &TextureView, v: &Vue) -> CommandBuffer {
-        let d = self.don.as_ref().unwrap(); let zero = Lum { pos: [0.0; 2], rayon: 1.0, force: 0.0, coul: [0.0; 4] };
-        let mut l = vec![];
-        for i in 0..v.lucioles.min(14) {                            // lucioles : elles derivent doucement
+        let d = self.don.as_ref().unwrap(); let zero = Lum { pos: [0.0; 2], rayon: 1.0, force: 0.0, coul: [0.0; 4], dir: 0.0, taille: 0.0, genre: 0, _p: 0 };
+        let mut l = vec![]; let (lu, fe) = (v.reg.lucioles.couleur, &v.reg.fenetres);
+        for i in 0..v.lucioles.min(24) {                            // lucioles : elles derivent doucement
             let (k, t) = (i as f32, v.temps * 0.25); let a = k * 2.399;
-            l.push(Lum { pos: [a.cos() * (120.0 + 33.0 * k) + (t + k * 1.7).sin() * 45.0, a.sin() * (70.0 + 20.0 * k) + (t * 1.3 + k).cos() * 28.0], rayon: 105.0, force: 0.38 + 0.08 * (v.temps * 2.0 + k * 3.0).sin(), coul: [1.0, 0.85, 0.35, 1.0] });
+            l.push(Lum { pos: [a.cos() * (120.0 + 33.0 * k) + (t + k * 1.7).sin() * 45.0, a.sin() * (70.0 + 20.0 * k) + (t * 1.3 + k).cos() * 28.0], rayon: 46.0, force: 0.17 + 0.04 * (v.temps * 2.0 + k * 3.0).sin(), coul: [lu[0], lu[1], lu[2], 1.0], genre: 1, ..zero });
         }
-        if let Some(p) = v.souris { l.push(Lum { pos: p, rayon: 230.0, force: 0.7, coul: [1.0, 0.80, 0.45, 1.0] }); }
-        let halos = l.len() as u32;
-        for (p, _, r) in d.scene.lueurs.iter().take(48 - l.len()) { l.push(Lum { pos: *p, rayon: r.clamp(60.0, 260.0), force: 0.16, coul: [0.45, 0.85, 1.0, 1.0] }); }
-        let nb = l.len() as u32; l.resize(48, zero);
-        self.file.write_buffer(&self.uni, 0, bytemuck::bytes_of(&Uni { centre: v.centre, ecran: self.taille.map(|x| x as f32), zoom: v.zoom, nuit: v.nuit, ombre: v.ombre, nb, pente: v.pente, halo: 0.0, _p: 0.0, lum: l.try_into().ok().unwrap() }));
+        if let Some(p) = v.souris { l.push(Lum { pos: p, rayon: 230.0, force: 0.7, coul: [1.0, 0.72, 0.34, 1.0], genre: 1, ..zero }); }
+        for a in v.reg.lampes_ajoutees.iter().filter(|a| a.carte == v.carte).take(20) { l.push(Lum { pos: [a.x, a.y], rayon: a.portee.clamp(20.0, 900.0), force: a.force, coul: [a.couleur[0], a.couleur[1], a.couleur[2], 1.0], genre: 3, ..zero }); }
+        // lampes du decor visibles a l'ecran, fenetres d'abord
+        let vues = |g: u32| d.scene.lampes.iter().filter(move |p| p.genre == g && (0..2).all(|k| (p.pos[k] - v.centre[k]).abs() < self.taille[k] as f32 * 0.5 / v.zoom + p.rayon * 1.3));
+        let mut halos = l.len() as u32;
+        for (g, max) in [(2, 56), (0, 64)] {
+            for (i, p) in vues(g).enumerate() { if l.len() >= max { break; }
+                let feu = if g == 2 { 1.0 + fe.scintillement * (0.05 * (v.temps * 5.0 + i as f32 * 2.1).sin() + 0.03 * (v.temps * 11.0 + i as f32).sin()) } else { 1.0 };
+                let c = if g == 2 { fe.couleur } else { v.reg.couleur_halos_du_jeu.unwrap_or(p.coul) };
+                l.push(Lum { pos: p.pos, rayon: p.rayon.clamp(70.0, 420.0) * if g == 2 { fe.portee } else { 1.0 }, force: feu * p.force, coul: [c[0], c[1], c[2], 1.0], dir: p.dir, taille: p.taille, genre: g, _p: 0 }); }
+            if g == 2 { halos = l.len() as u32; }
+        }
+        let n = v.reg.couleur_nuit; let nb = l.len() as u32; l.resize(64, zero);
+        self.file.write_buffer(&self.uni, 0, bytemuck::bytes_of(&Uni { centre: v.centre, ecran: self.taille.map(|x| x as f32), zoom: v.zoom, nuit: v.nuit, ombre: v.ombre, nb, pente: v.pente, lumiere: v.lumiere, temps: v.temps, coul_nuit: [n[0], n[1], n[2], v.reg.halos_du_jeu], fen: [v.reg.fenetres.sol, v.reg.fenetres.halo, v.reg.fenetres.rayons, v.reg.lucioles.force], coul_halo: v.reg.couleur_halos_du_jeu.map_or([0.0; 4], |c| [c[0], c[1], c[2], 1.0]), lum: l.try_into().ok().unwrap() }));
         let mut e = self.dev.create_command_encoder(&Default::default());
         fn passe<'a>(e: &'a mut CommandEncoder, v: &TextureView, r: Option<&TextureView>) -> RenderPass<'a> {
             e.begin_render_pass(&RenderPassDescriptor { label: None, color_attachments: &[Some(RenderPassColorAttachment { view: v, resolve_target: r, ops: Operations { load: LoadOp::Clear(Color::BLACK), store: StoreOp::Store } })], depth_stencil_attachment: None, timestamp_writes: None, occlusion_query_set: None })
@@ -111,7 +121,7 @@ impl Rendu {
             if !vec || hd.is_some() { p.set_pipeline(&self.p_image); p.set_bind_group(1, hd.unwrap_or(&d.tex[k].0), &[]); p.draw(0..4, n.clone()); }
             if vec { p.set_pipeline(&self.p_forme); p.set_bind_group(1, &d.tex[k].0, &[]); p.draw_indexed(s.indices.clone(), 0, n); }
           }
-          if v.nuit > 0.0 && halos > 0 { p.set_pipeline(&self.p_halo); p.set_bind_group(1, &d.tex[0].0, &[]); p.draw(0..4, 0..halos); } }
+          if halos > 0 { p.set_pipeline(&self.p_rayon); p.set_bind_group(1, &d.tex[0].0, &[]); p.draw(0..4, 0..halos); p.set_pipeline(&self.p_halo); p.draw(0..4, 0..halos); } }
         e.finish()
     }
     pub fn capture(&self, v: &Vue) -> image::RgbaImage {

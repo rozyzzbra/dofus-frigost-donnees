@@ -1,0 +1,19 @@
+{
+  "intensite": 1.0,
+  "nuit_au_demarrage": false,
+  "couleur_nuit": [0.17, 0.26, 0.47],
+  "fenetres": {
+    "couleur": [1.0, 0.60, 0.22],
+    "portee": 1.0,
+    "sol": 1.0,
+    "halo": 1.0,
+    "rayons": 1.0,
+    "scintillement": 1.0
+  },
+  "halos_du_jeu": 1.0,
+  "couleur_halos_du_jeu": null,
+  "ombres": 1.0,
+  "lucioles": { "nombre": 14, "couleur": [1.0, 0.80, 0.25], "force": 1.0 },
+  "images_eteintes": [],
+  "lampes_ajoutees": []
+}

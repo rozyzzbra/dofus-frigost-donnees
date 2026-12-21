@@ -1,1 +1,6 @@
 * text=auto eol=lf
+*.bat text eol=crlf
+*.exe binary
+*.dll binary
+*.bin binary
+*.a binary
