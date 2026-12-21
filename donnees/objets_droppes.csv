@@ -1,0 +1,573 @@
+﻿id;nom;type;niveau;pods;recettes_de
+6962;Cadeau Dofusien;Cadeau;1;1;0
+6963;Boules du Minotoboule;Friandise;1;1;0
+9577;Malédiction de la Fin Patraque;Malédiction;1;0;0
+10329;Cœur de Dramanite;Alignement;182;0;0
+10917;Petite caisse de cadeaux;Île de Nowel;1;0;0
+10918;Caisse de cadeaux;Île de Nowel;1;0;0
+10919;Grosse caisse de cadeaux;Île de Nowel;1;0;0
+11110;Obsidienne;Minerai;200;5;6
+11117;Laine de Boufmouth;Laine;112;2;13
+11118;Clavicule de Boufmouth;Os;112;1;12
+11119;Oreille de Bouftonmouth;Oreille;112;1;8
+11120;Cuir de Bouftonmouth;Cuir;112;3;14
+11121;Œil de Boufmouth de guerre;Œil;112;1;11
+11122;Corne de Boufmouth de guerre;Os;112;1;10
+11123;Dent de sagesse de Boufmouth;Île de Frigost;1;0;0
+11124;Viscères congelés;Île de Frigost;1;0;0
+11125;Pied de Mansot;Île de Frigost;1;0;0
+11126;Crâne éthéré;Île de Frigost;1;0;0
+11127;Larme au Rikain;Île de Frigost;1;0;0
+11128;Larme magmatique;Île de Frigost;1;0;0
+11129;Givranchy;Île de Frigost;1;0;0
+11130;Lichen pétrifié;Île de Frigost;1;0;0
+11131;Objet bizarre;Île de Frigost;1;0;0
+11132;Cuillère;Île de Frigost;1;0;0
+11133;Plume Vibrante de mansot;Objet utilisable;100;1;0
+11135;Queue du Boufmouth légendaire;Queue;112;1;8
+11136;Laine de Boufmouth légendaire;Laine;112;2;7
+11138;Graine de Pois;Île de Frigost;1;0;0
+11140;Graine Ola;Île de Frigost;1;0;0
+11142;Graine de Lentille;Île de Frigost;1;0;0
+11143;Grain de Sel;Île de Frigost;1;0;0
+11144;Graine Hade;Île de Frigost;1;0;0
+11146;Graine de Basalte;Île de Frigost;1;0;0
+11148;Grain de Malice;Île de Frigost;1;0;0
+11150;Graine de Ricin;Île de Frigost;1;0;0
+11152;Graine de Comique;Île de Frigost;1;0;0
+11154;Graine Pops;Île de Frigost;1;0;0
+11156;Yucca Lélé;Île de Frigost;1;0;0
+11158;Rose Nelson;Île de Frigost;1;0;0
+11160;Rhubarbe à papa;Île de Frigost;1;0;0
+11161;Saule en si;Île de Frigost;1;0;0
+11162;Rose à lys Cullen;Île de Frigost;1;0;0
+11164;Ellébore d'Hel;Île de Frigost;1;0;0
+11166;Lys Ander;Île de Frigost;1;0;0
+11168;Ortyde;Île de Frigost;1;0;0
+11170;Muguet Ridon;Île de Frigost;1;0;0
+11172;Pétunia Fron;Île de Frigost;1;0;0
+11182;Moumoute du Royalmouth;Île de Frigost;1;0;0
+11183;Poisskaille royal;Île de Frigost;1;0;0
+11184;Prothèse de Ben le Ripate;Île de Frigost;1;0;0
+11185;Crâne enfoncé;Île de Frigost;1;0;0
+11195;Le rube;Malédiction;1;0;0
+11196;Kama de glace;Jetons;1;0;0
+11197;La Zinuzide;Malédiction;1;0;0
+11201;Echantillon de sang de Boufmouth;Île de Frigost;1;0;0
+11204;Echantillon de sang de La Bête;Île de Frigost;1;0;0
+11213;Tiques de Boufmouth;Île de Frigost;1;0;0
+11214;Sang de Boufmouth parasité;Île de Frigost;1;0;0
+11215;Sang de Boufmouth de guerre parasité;Île de Frigost;1;0;0
+11216;Sang de Boufmouth légendaire parasité;Île de Frigost;1;0;0
+11217;Sang de Bouftonmouth parasité;Île de Frigost;1;0;0
+11219;Queue du Royalmouth;Queue;120;1;28
+11221;Laine du Royalmouth;Laine;120;2;34
+11222;Bec du Timansot;Os;132;1;10
+11223;Plume du Timansot;Plume;132;1;15
+11224;Aile de Mansobèse;Aile;132;1;7
+11225;Peau de Mansobèse;Peau;132;1;15
+11226;Huile de Mamansot;Huile;132;1;12
+11227;Duvet de Mamansot;Poil;132;1;15
+11228;Arête géante du Shamansot;Os;132;1;12
+11229;Poil de barbe du Shamansot;Poil;132;1;17
+11230;Queue du Fu Mansot;Queue;132;1;18
+11231;Oreille du Fu Mansot;Oreille;132;1;12
+11232;Plume du Mansot Royal;Plume;140;1;38
+11233;Œuf du Mansot Royal;Œuf;140;5;32
+11238;Queue d'Écumouth;Queue;130;1;14
+11239;Gland de l'Écumouth;Graine;130;1;11
+11240;Dent de Smilomouth;Os;130;1;11
+11241;Poils de Smilomouth;Poil;130;1;16
+11242;Défense du Sanglacier;Os;130;1;8
+11243;Cuir du Sanglacier;Cuir;130;3;10
+11245;Bijoux de famille de Gérard;Île de Frigost;1;0;0
+11246;Œil torve de Fricochère;Œil;130;1;9
+11247;Oreille percée du Fricochère;Oreille;130;1;10
+11248;Oreille de Kaniglou;Oreille;130;1;16
+11249;Étoffe de Kaniglou;Étoffe;130;2;11
+11250;Poil de Chachachovage;Poil;82;1;30
+11251;Sternum de Chachachovage;Os;82;1;6
+11252;Patte de Rat Bougri;Patte;82;1;6
+11253;Étoffe de Rat Bougri;Étoffe;82;2;30
+11254;Pince de Crabe Hijacob;Os;82;1;29
+11255;Œil de Crabe Hijacob;Œil;82;1;7
+11256;Bec de Gélikan;Os;82;1;7
+11257;Plume de Gélikan;Plume;82;1;28
+11260;Graisse de mansot;Île de Frigost;1;0;0
+11262;Alliance de Damar;Île de Frigost;1;0;0
+11264;Peau déchiquetée de Mansot;Île de Frigost;1;0;0
+11268;Vieille peluche Féca;Île de Frigost;1;0;0
+11269;Gomme à mâcher;Île de Frigost;1;0;0
+11270;Coffre familial;Île de Frigost;1;0;0
+11271;Livre scellé;Île de Frigost;1;0;0
+11272;Clef végétale pétrifiée;Île de Frigost;1;0;0
+11273;Crystal de résonance;Île de Frigost;1;0;0
+11274;Broche en nacre;Île de Frigost;1;0;0
+11275;Œuf de larve;Île de Frigost;1;0;0
+11278;Écumouth Collant;Malédiction;1;0;0
+11298;Bouflouth;Personnage suiveur;1;0;0
+11299;Monsieur Pingouin;Personnage suiveur;1;0;0
+11300;Katigrou;Personnage suiveur;1;0;0
+11301;Fantômayte;Personnage suiveur;1;0;0
+11302;Vengeuse Masquée;Personnage suiveur;1;0;0
+11303;YeCh'Ti;Personnage suiveur;1;0;0
+11304;Fuji Givrefoux;Personnage suiveur;1;0;0
+11305;Dremoan;Personnage suiveur;1;0;0
+11307;Trésor maudit d'Az le Tech;Objet utilisable;1;1;0
+11309;Pince du Fancrôme;Os;140;1;14
+11310;Corde du Fancrôme;Ressource diverse;140;1;11
+11311;Bouée de Fantomalamère;Ressource diverse;140;1;15
+11312;Queue de Fantomalamère;Queue;140;1;14
+11313;Huile de Fantimonier;Huile;140;1;11
+11314;Coquille de Fantimonier;Coquille;140;2;19
+11315;Mât de Fantômat;Bois;140;5;17
+11316;Dent de Fantômat;Os;140;1;10
+11317;Coquille de Harpirate;Coquille;140;2;9
+11318;Écaille de Harpirate;Peau;140;1;15
+11319;Étoffe de Vigie Pirate;Étoffe;140;2;13
+11320;Œil de Vigie Pirate;Œil;140;1;12
+11321;Poil de Ben le Ripate;Poil;150;1;33
+11322;Scapula de Ben le Ripate;Os;150;1;25
+11323;Pierre d'Atomystique;Pierre brute;150;5;16
+11324;Téphra d'Atomystique;Pierre brute;150;5;13
+11325;Résidu de Solfataré;Pierre brute;150;5;18
+11326;Ulna de Solfataré;Os;150;1;12
+11327;Cœur de Crapeur;Pierre brute;150;5;17
+11328;Œuf de Crapeur;Œuf;150;5;12
+11329;Pierre de Fumrirolle;Pierre brute;150;5;14
+11330;Artefact de Fumrirolle;Pierre précieuse;150;5;11
+11331;Pierre de Mofette;Pierre brute;150;5;13
+11332;Tuf de Mofette;Pierre brute;150;5;10
+11333;Scorie d'Obsidiantre;Pierre brute;160;5;34
+11334;Vertèbre d'Obsidiantre;Os;160;1;25
+11335;Patte de Soryo Givrefoux;Patte;160;1;10
+11336;Oreille de Soryo Givrefoux;Oreille;160;1;14
+11337;Cuir de Maho Givrefoux;Cuir;160;3;14
+11338;Laine de Maho Givrefoux;Laine;160;2;16
+11339;Laine de Yokaï Givrefoux;Laine;160;2;13
+11340;Crâne de Yokaï Givrefoux;Os;160;1;10
+11341;Laine de Tengu Givrefoux;Laine;170;2;40
+11342;Cuir de Tengu Givrefoux;Cuir;170;3;32
+11368;Mamansot;Personnage suiveur;1;0;0
+11385;Fourrure intacte de Givrefoux;Île de Frigost;1;0;0
+11403;Mal de mer;Île de Frigost;1;0;0
+11461;Atomystique intrigant;Île de Frigost;1;0;0
+11462;Rose à Lysa;Île de Frigost;1;0;0
+11465;Long poil de Kaniglou;Île de Frigost;1;0;0
+11466;Sève de Mycos;Île de Frigost;1;0;0
+11475;Eau calme;Liquide;1;1;34
+11498;Viande d'aventurier;Objet utilisable;1;0;0
+11697;Echantillon de Sang du Royalmouth;Île de Frigost;1;0;0
+11877;Clef secrète de l'Hypogée de l'Obsidiantre;Île de Frigost;1;0;0
+11878;Clef secrète de la crevasse Perge;Île de Frigost;1;0;0
+11879;Clef secrète de la forêt pétrifiée;Île de Frigost;1;0;0
+11880;Malléole de Yomi Givrefoux;Os;160;1;13
+11881;Clef secrète des crocs de verre;Île de Frigost;1;0;0
+11882;Queue de Yomi Givrefoux;Queue;160;1;11
+11883;Condyle de Fuji Givrefoux;Os;190;1;21
+11884;Cuir de Fuji Givrefoux;Cuir;190;3;39
+11885;Lamelle de Dramanite;Champignon;170;1;18
+11886;Œil de Dramanite;Œil;170;1;11
+11887;Oreille de Fistulor;Oreille;170;1;16
+11888;Volve de Fistulor;Champignon;170;1;19
+11889;Pédoncule de Fongeur;Champignon;170;1;13
+11890;Volve de Fongeur;Champignon;170;1;15
+11891;Écorce d'Abrazif;Écorce;170;1;19
+11892;Racine d'Abrazif;Racine;170;1;14
+11893;Lamelle de Mérulette;Champignon;170;1;17
+11894;Pédoncule de Mérulette;Champignon;170;1;17
+11895;Patte de Korriandre;Patte;180;1;52
+11896;Œil de Korriandre;Œil;180;1;29
+11901;Flasho;Personnage suiveur;1;0;0
+11902;Viti Glourson;Personnage suiveur;1;0;0
+11903;Dentier de Givrefoux;Île de Frigost;1;0;0
+11919;Œil de Fleuro;Œil;180;1;11
+11920;Oreille de Fleuro;Oreille;180;1;14
+11921;Queue de Wolvero;Queue;180;1;14
+11922;Manubrium de Wolvero;Os;180;1;10
+11923;Griffe de Blérauve;Os;180;1;13
+11924;Poil de Blérauve;Poil;180;1;9
+11925;Étoffe de Croleur;Étoffe;180;2;8
+11926;Oreille de Croleur;Oreille;180;1;10
+11927;Molaire de Blérice;Os;180;1;17
+11928;Oreille de Blérice;Oreille;180;1;12
+11929;Queue de Blérom;Queue;180;1;9
+11930;Omoplate de Blérom;Os;180;1;11
+11931;Griffe de Kolosso;Os;190;1;33
+11932;Étoffe de Kolosso;Étoffe;190;2;28
+11933;Vomer d'Apériglours;Os;180;1;8
+11934;Oreille d'Apériglours;Oreille;180;1;15
+11935;Iris de Boulglours;Œil;190;1;9
+11936;Poils de Boulglours;Poil;190;1;12
+11937;Laine de Glouragan;Laine;190;2;8
+11938;Cuir de Glouragan;Cuir;190;3;14
+11939;Incisive de Glourmand;Os;190;1;10
+11940;Étoffe de Glourmand;Étoffe;190;2;10
+11941;Aile de Gloursaya;Aile;190;1;12
+11942;Antenne de Gloursaya;Ressource diverse;190;1;13
+11943;Queue de Glourséleste;Queue;190;1;37
+11944;Hamatum de Glourséleste;Os;190;1;25
+11945;Queue de Meliglours;Queue;190;1;11
+11946;Calcanéus de Meliglours;Os;190;1;11
+11948;Cornée de Kami Givrefoux;Œil;160;1;16
+11949;Incisive de Kami Givrefoux;Os;160;1;19
+11960;Relique de Blérice;Île de Frigost;1;0;0
+11961;Relique de Blérom;Île de Frigost;1;0;0
+11963;Relique de Blérauve;Île de Frigost;1;0;0
+11964;Relique de Fleuro;Île de Frigost;1;0;0
+11984;Prélèvement de Blérauve;Île de Frigost;1;0;0
+11985;Prélèvement de Blérice;Île de Frigost;1;0;0
+11986;Prélèvement de Blérom;Île de Frigost;1;0;0
+11987;Prélèvement de Croleur;Île de Frigost;1;0;0
+11988;Prélèvement de Fleuro;Île de Frigost;1;0;0
+11989;Prélèvement de Wolvero;Île de Frigost;1;0;0
+11990;Prélèvement de Kolosso;Île de Frigost;1;0;0
+12001;Larme de Givrefoux;Liquide;170;1;32
+12047;Cuir de Wolvero;Île de Frigost;1;0;0
+12048;Sang de Wolvero;Île de Frigost;1;0;0
+12049;Poil de Blérom;Île de Frigost;1;0;0
+12050;Cervelle de Fleuro;Île de Frigost;1;0;0
+12051;Corne de Blérice;Île de Frigost;1;0;0
+12052;Museau de Blérauve;Île de Frigost;1;0;0
+12053;Museau de Croleur;Île de Frigost;1;0;0
+12131;Bouclier qui pète;Bouclier d'apparat;1;1;0
+12233;Énorme Boîte de Cœur;Événements;1;0;0
+12234;Gigantesque Boîte de Cœur;Événements;1;0;0
+12840;Kama Doré en Chocolat;Jetons événementiels;1;0;0
+12892;Rondache qui pète;Bouclier d'apparat;1;1;0
+12893;Écu qui pète;Bouclier d'apparat;1;1;0
+12970;Paquet Cadeau du Minotoboule de Nowel;Nowel;197;1;1
+13112;Viande fraîche;Île de Frigost;100;0;0
+13424;Troma du Vieux John;Chapeau;10;5;0
+13526;Barre Rabmarac au Nougat;Friandise;1;1;0
+13847;Perle d'Âme;Objet utilisable;1;1;0
+13913;Œil de Harrogant;Œil;200;1;5
+13914;Culotte de Harrogant;Vêtement;200;2;7
+13915;Cuir de Grodruche;Cuir;200;3;6
+13916;Étoffe de Grodruche;Étoffe;200;2;7
+13917;Cervelle de Peunch;Ressource diverse;200;5;6
+13918;Cuir de Peunch;Cuir;200;3;6
+13919;Cuir d'Empaillé;Cuir;200;3;6
+13920;Cœur d'Empaillé;Ressource diverse;200;1;6
+13921;Cuir de Cuirboule;Cuir;200;3;5
+13922;Dent de Cuirboule;Os;200;1;8
+13923;Moustache de Klime;Poil;200;1;41
+13924;Scalp de Klime;Ressource diverse;200;1;31
+13925;Sang de Ventrublion;Liquide;200;1;7
+13926;Molaire de Ventrublion;Os;200;1;7
+13927;Incisive de Stalak;Os;200;1;5
+13928;Ethmoïde de Stalak;Os;200;1;8
+13929;Sang de Karkanik;Liquide;200;1;6
+13930;Malleus de Karkanik;Ressource diverse;200;1;8
+13931;Incus de Verglasseur;Os;200;1;6
+13932;Cervelle de Verglasseur;Ressource diverse;200;5;8
+13933;Stapes de Frimar;Os;200;1;5
+13934;Moustache de Frimar;Poil;200;1;6
+13935;Poil d'aisselle de Missiz Frizz;Poil;200;1;43
+13936;Culotte de Missiz Frizz;Vêtement;200;2;28
+13937;Bave de Nessil;Liquide;200;1;6
+13938;Molaire de Nessil;Os;200;1;6
+13939;Canine de Krakal;Os;200;1;7
+13940;Crinière de Krakal;Poil;200;1;8
+13941;Plume de Dodox;Plume;200;1;7
+13942;Bec de Dodox;Os;200;1;8
+13943;Patte de Termystique;Patte;200;1;6
+13944;Carapace de Termystique;Carapace;200;2;7
+13945;Bractée de Drosérâle;Plante;200;1;7
+13946;Sépale de Drosérâle;Plante;200;1;8
+13947;Broderie de Nileza;Vêtement;200;2;38
+13948;Braguette de Nileza;Vêtement;200;2;30
+13949;Canine de Kanimate;Os;200;1;6
+13950;Griffe de Kanimate;Os;200;1;7
+13951;Lailait de Mamansot;Île de Frigost;140;0;0
+13953;Graisse de Mansobèse;Île de Frigost;140;0;0
+13955;Graisse de Fricochère;Île de Frigost;140;0;0
+13957;Poils de Sanglacier;Île de Frigost;140;0;0
+13959;Griffes de Smilomouth;Île de Frigost;140;0;0
+13971;Maxillaire de Brikoglours;Os;200;1;3
+13972;Queue de Brikoglours;Queue;200;1;5
+13973;Bec de Mansordide;Os;200;1;5
+13974;Sternum de Mansordide;Os;200;1;7
+13975;Astragale de Mécanofoux;Os;200;1;6
+13976;Oreille de Mécanofoux;Oreille;200;1;5
+13977;Volve de Mérulor;Champignon;200;1;5
+13978;Pédoncule de Mérulor;Champignon;200;1;7
+13982;Laine de Sylargh;Laine;200;2;38
+13983;Incisive de Sylargh;Os;200;1;26
+13984;Plume de Granduk;Plume;200;1;6
+13985;Bec de Granduk;Os;200;1;11
+13986;Griffe de Strigide;Os;200;1;8
+13987;Bec de Strigide;Os;200;1;8
+13988;Œil de Cycloïde;Œil;200;1;6
+13989;Plume de Cycloïde;Plume;200;1;8
+13990;Aile de Sinistrofu;Aile;200;1;6
+13991;Queue de Sinistrofu;Queue;200;1;9
+13992;Aile de Nocturlabe;Aile;200;1;8
+13993;Pic du Nocturlabe;Os;200;1;12
+13994;Scapula du Comte Harebourg;Os;200;1;45
+13995;Bandelette du Comte Harebourg;Ressource diverse;200;1;33
+14019;Bave de Kaniglou;Île de Frigost;140;0;0
+14021;Écho du Passé;Île de Frigost;150;0;0
+14022;Morceau de Futur;Île de Frigost;170;0;0
+14023;Cœur de Blérice;Île de Frigost;190;0;0
+14031;Valve Étanche de Mansordide;Île de Frigost;200;0;0
+14032;Cuir Huileux de Grodruche;Île de Frigost;200;0;0
+14033;Casque de Stalak;Île de Frigost;200;0;0
+14039;Sang Glacé de Klime;Île de Frigost;200;0;0
+14040;Larme de Missiz Frizz;Île de Frigost;200;0;0
+14041;Huile Antigel de Sylargh;Île de Frigost;200;0;0
+14136;Cendres élémentaires;Île de Frigost;200;0;0
+14137;Planche renforcée;Île de Frigost;200;0;0
+14138;Cuir épais;Île de Frigost;200;0;0
+14139;Frosplasme;Île de Frigost;200;0;0
+14140;Mécanisme cassé;Île de Frigost;200;0;0
+14150;Bouteille de Cocalane;Boisson;200;0;0
+14151;Serviette égarée;Objet utilisable;200;0;0
+14152;String en poils de nez;Objet utilisable;200;0;0
+14153;Vieux magazine;Document;200;0;0
+14154;Lettre de noblesse;Document;200;0;0
+14174;Résidu d'alchillusion;Île de Frigost;200;0;0
+14188;Glourdorak;Personnage suiveur;1;0;0
+14189;Mekamouth;Personnage suiveur;1;0;0
+14190;Psikopompe;Personnage suiveur;1;0;0
+14191;Chevalier de Glace;Personnage suiveur;1;0;0
+14192;Culbutœuf;Personnage suiveur;1;0;0
+14215;Plan d'Invasion du village Enseveli;Île de Frigost;200;0;0
+14237;Rouage en Or;Île de Frigost;200;0;0
+14238;Métal Éternel;Île de Frigost;200;0;0
+14920;Feuille de formation remplie;Justiciers;200;0;0
+14938;Fiche de la recrue explosive;Justiciers;0;0;0
+14939;Fiche de la recrue brigandine;Justiciers;0;0;0
+14940;Fiche de la recrue assoiffée;Justiciers;0;0;0
+14941;Fiche de la recrue lugubre;Justiciers;0;0;0
+14942;Fiche de la recrue emballée;Justiciers;0;0;0
+14943;Fiche de la recrue princière;Justiciers;0;0;0
+15092;Fuji Givrefoux;Personnage suiveur;1;0;0
+15480;Fragment de carte de Dremoan 1/5;Fragment de carte;180;1;1
+15481;Fragment de carte de Dremoan 2/5;Fragment de carte;180;1;1
+15482;Fragment de carte de Dremoan 3/5;Fragment de carte;180;1;1
+15483;Fragment de carte de Dremoan 4/5;Fragment de carte;180;1;1
+15484;Fragment de carte de Dremoan 5/5;Fragment de carte;180;1;1
+15669;Boursouflure de Protozorreur;Île de Frigost;200;0;0
+15673;Kroboplasme de Virustine;Île de Frigost;200;0;0
+15674;Kroboplasme de Bacterrib;Île de Frigost;200;0;0
+15675;Kroboplasme de Verminocule;Île de Frigost;200;0;0
+15676;Kroboplasme de Tabacille;Île de Frigost;200;0;0
+15684;Œil de Verminocule;Œil;200;1;7
+15685;Patte de Tabacille;Patte;200;1;6
+15686;Antenne de Bacterrib;Ressource diverse;200;1;7
+15687;Coquille de Virustine;Coquille;200;1;7
+15688;Peau de Pataugerme;Peau;200;1;6
+15689;Noyau de Protozorreur;Ressource diverse;200;1;26
+15691;Sel de Baleine;Poudre;200;1;14
+16233;Guerrier du K.O.;Personnage suiveur;1;0;0
+16819;Sachet d'Aubergines;Conteneur;1;10;0
+16820;Sachet de Cendres Éternelles;Conteneur;1;10;0
+16824;Tonneau d'Eau Potable;Conteneur;1;10;0
+16825;Sachet d'Épices;Conteneur;1;10;0
+16826;Sachet de Feuilles de salace;Conteneur;1;10;0
+16827;Sachet de Graisse Gélatineuse;Conteneur;1;10;0
+16829;Tonneau d'Huile à Frire;Conteneur;1;10;0
+16830;Sachet de Poivre;Conteneur;1;10;0
+16831;Sachet de Sel;Conteneur;1;10;0
+16832;Sachet d'Oignons;Conteneur;1;10;0
+16835;Sachet de Résine;Conteneur;1;10;0
+16900;Globe Mystique;Quêtes mondiales;1;0;0
+17140;Viande Exsudative;Viande;100;3;16
+17144;Viande Saignante;Viande;120;3;12
+17145;Bidoche Saignante;Viande;120;3;3
+17146;Viande Persillée;Viande;130;3;12
+17148;Viande Macérée;Viande;140;3;12
+17149;Bidoche Macérée;Viande;140;3;3
+17150;Viande de Brousse;Viande;150;3;9
+17151;Bidoche de Brousse;Viande;150;3;3
+17152;Viande Fraîche;Viande;160;3;14
+17153;Bidoche Fraîche;Viande;160;3;3
+17154;Viande Maigre;Viande;170;3;11
+17155;Bidoche Maigre;Viande;170;3;3
+17156;Viande Gâtée;Viande;180;3;18
+17157;Bidoche Gâtée;Viande;180;3;3
+17158;Viande Noire;Viande;190;3;10
+17159;Bidoche Noire;Viande;190;3;2
+17160;Viande Goûtue;Viande;200;3;28
+17161;Bidoche Goûtue;Viande;200;3;1
+17242;Fragment de carte du Guerrier du K.O. 1/5;Fragment de carte;180;1;1
+17243;Fragment de carte du Guerrier du K.O. 2/5;Fragment de carte;180;1;1
+17244;Fragment de carte du Guerrier du K.O. 3/5;Fragment de carte;180;1;1
+17245;Fragment de carte du Guerrier du K.O. 4/5;Fragment de carte;180;1;1
+17246;Fragment de carte du Guerrier du K.O. 5/5;Fragment de carte;180;1;1
+17780;Fleur de Korriandre;Fleur;180;1;6
+18096;Bouclier du Korriandre;Bouclier d'apparat;1;1;0
+18267;Nectar céleste;Quêtes mondiales;1;0;0
+19107;Fragment de carte du Chevalier de Glace 1/8;Fragment de carte;200;1;1
+19108;Fragment de carte du Chevalier de Glace 2/8;Fragment de carte;200;1;1
+19109;Fragment de carte du Chevalier de Glace 3/8;Fragment de carte;200;1;1
+19110;Fragment de carte du Chevalier de Glace 4/8;Fragment de carte;200;1;1
+19111;Fragment de carte du Chevalier de Glace 5/8;Fragment de carte;200;1;1
+19112;Fragment de carte du Chevalier de Glace 6/8;Fragment de carte;200;1;1
+19113;Fragment de carte du Chevalier de Glace 7/8;Fragment de carte;200;1;1
+19114;Fragment de carte du Chevalier de Glace 8/8;Fragment de carte;200;1;1
+19193;Crâne de centoror gelé;Quêtes mondiales;1;0;0
+19231;Œil de Feutôme;Œil;200;1;11
+19232;Pince de Crâme;Os;200;1;9
+19233;Brûlâme encapsulé;Ressource diverse;200;1;33
+19234;Cendres de Chause;Ressource diverse;200;1;9
+19235;Fragment d'Ectorche;Ressource diverse;200;1;9
+19236;Restes d'Esprigné;Ressource diverse;200;1;10
+19237;Plume d'Ilyzaelle;Plume;200;1;47
+19336;Le Fantôme Braïdeur;Personnage suiveur;1;0;0
+19391;Bouclier du Comte Harebourg;Bouclier d'apparat;1;1;0
+19406;Chair de Zombruth;Ressource diverse;200;2;5
+19407;Pointe de Lance de Tournoyé;Os;200;1;8
+19408;Protection de Funespadon;Vêtement;200;2;7
+19409;Aquarakne de Crânonier;Coquille;200;2;7
+19410;Bout d'Armure de Macrab;Vêtement;200;2;7
+19411;Queue de Bethel Akarna;Queue;200;1;30
+19412;Coquille de Submergé;Coquille;200;2;14
+19414;Mycose Infectieuse;Tours de la Fratrie;200;0;0
+19417;Parasite de Tournoyé;Tours de la Fratrie;200;0;0
+19418;Parasite de Funespadon;Tours de la Fratrie;200;0;0
+19419;Parasite de Crânonier;Tours de la Fratrie;200;0;0
+19420;Parasite de Macrab;Tours de la Fratrie;200;0;0
+19491;Cendres de Brûlâme;Tours de la Fratrie;200;0;0
+19517;Sacrifice d'Armutins;Tours de la Fratrie;180;0;0
+19519;Sacrifice de Brûlâmes;Tours de la Fratrie;200;0;0
+19562;Éclat d'océan;Tours de la Fratrie;1;0;0
+19679;Fée d'artifice Trèfle;Fée d'artifice;1;1;0
+19936;Métal maudit;Île de Frigost;200;0;0
+19942;Morceau de Brikoléreux;Île de Frigost;200;0;0
+19948;Miel de Boulglours;Île de Frigost;200;0;0
+19961;Chauffe;Bière;1;1;0
+19962;Morve Subite;Bière;1;1;0
+19968;Chope de Bière;Ressource diverse;200;1;18
+19969;Épaulière de Dazak Martegel;Vêtement;200;2;30
+19970;Armure de Tanklume;Vêtement;200;2;5
+19971;Fronde de Boufbos;Pierre brute;200;5;6
+19972;Poils de barbe de Barbélier;Poil;200;1;7
+19973;Jambière de Kasrok;Vêtement;200;2;8
+19974;Dent de Vatenbière;Os;200;1;9
+20020;Krièk;Bière;1;1;0
+20052;Minowang;Familier d'apparat;1;1;0
+20071;Bouclier de l'Obsidiantre;Bouclier d'apparat;1;1;0
+20078;Coquille d'âme corrompue;Quêtes mondiales;1;0;0
+20136;Bouloute d'Halouine;Familier d'apparat;1;1;0
+20219;Destin brisé de Harebourg;Quêtes mondiales;1;0;0
+20257;Bouclier du Protozorreur;Bouclier d'apparat;1;1;0
+20702;Pelleforte;Bière;1;1;0
+20739;Couwonne du Wa Dunow;Chapeau d'apparat;1;1;0
+20984;Œuf de Pwâk commun;Île de Pwâk;1;0;0
+20985;Œuf de Pwâk rare;Île de Pwâk;1;0;0
+20999;Bouclier de la Congère;Bouclier d'apparat;1;1;0
+21001;Essence glaciale d'armutin;Quêtes mondiales;200;0;0
+21147;Lagon-dinde;Monture d'apparat;60;1;0
+21148;Muldo d'eau;Monture d'apparat;60;1;0
+21171;Pollenectar;Événements;1;0;0
+21189;Parangon de puissance;Quêtes mondiales;1;0;0
+21618;Oueille;Événements;1;0;0
+22318;Fève Woyale;Événements;1;0;0
+22322;Cape du Wa Dunow;Cape d'apparat;1;1;0
+22449;Feu dévoreur;Quêtes mondiales;1;0;0
+23543;Kentergob;Bière;1;1;0
+24188;Épée du Wa Dunow;Arme d'apparat;1;1;0
+25281;Bière du Pandamonium;Bière;1;1;0
+25778;Shushette;Bière;1;1;0
+26076;Totem de la joie;Quêtes mondiales;1;0;0
+26077;Totem de la tristesse;Quêtes mondiales;1;0;0
+26078;Totem de la peur;Quêtes mondiales;1;0;0
+26079;Totem de la colère;Quêtes mondiales;1;0;0
+26080;Totem du dégoût;Quêtes mondiales;1;0;0
+26081;Totem de la surprise;Quêtes mondiales;1;0;0
+26256;Boucliew du Wa Dunow;Bouclier d'apparat;1;1;0
+27848;Boucliew de la Weine Dussud;Bouclier d'apparat;1;1;0
+29003;Douleur de Brûlâme;Royaume d'Amakna;1;0;0
+29498;Couwonne de la Weine Dussud;Chapeau d'apparat;1;1;0
+30076;Nileclier;Bouclier d'apparat;1;1;0
+31042;Cape de la Weine Dussud;Cape d'apparat;1;1;0
+31437;Bouclier givré du Comte Harebourg;Bouclier d'apparat;1;1;0
+31439;Royalmouclier;Bouclier d'apparat;1;1;0
+31441;Glourclier;Bouclier d'apparat;1;1;0
+31953;Tenguclier;Bouclier d'apparat;1;1;0
+32059;Noyau de Protozorreur boursoufflé;Dimensions Divines;200;1;0
+32295;Fragment de carte de Bouflouth 1/5;Fragment de carte;120;1;1
+32296;Fragment de carte de Bouflouth 2/5;Fragment de carte;120;1;1
+32297;Fragment de carte de Bouflouth 3/5;Fragment de carte;120;1;1
+32298;Fragment de carte de Bouflouth 4/5;Fragment de carte;120;1;1
+32299;Fragment de carte de Bouflouth 5/5;Fragment de carte;120;1;1
+32300;Fragment de carte de Monsieur Pingouin 1/5;Fragment de carte;130;1;1
+32301;Fragment de carte de Monsieur Pingouin 2/5;Fragment de carte;130;1;1
+32302;Fragment de carte de Monsieur Pingouin 3/5;Fragment de carte;130;1;1
+32303;Fragment de carte de Monsieur Pingouin 4/5;Fragment de carte;130;1;1
+32304;Fragment de carte de Monsieur Pingouin 5/5;Fragment de carte;130;1;1
+32305;Fragment de carte de Katigrou 1/5;Fragment de carte;140;1;1
+32306;Fragment de carte de Katigrou 2/5;Fragment de carte;140;1;1
+32307;Fragment de carte de Katigrou 3/5;Fragment de carte;140;1;1
+32308;Fragment de carte de Katigrou 4/5;Fragment de carte;140;1;1
+32309;Fragment de carte de Katigrou 5/5;Fragment de carte;140;1;1
+32310;Fragment de carte de Fantômayte 1/5;Fragment de carte;150;1;1
+32311;Fragment de carte de Fantômayte 2/5;Fragment de carte;150;1;1
+32312;Fragment de carte de Fantômayte 3/5;Fragment de carte;150;1;1
+32313;Fragment de carte de Fantômayte 4/5;Fragment de carte;150;1;1
+32314;Fragment de carte de Fantômayte 5/5;Fragment de carte;150;1;1
+32315;Fragment de carte de la Vengeuse Masquée 1/5;Fragment de carte;160;1;1
+32316;Fragment de carte de la Vengeuse Masquée 2/5;Fragment de carte;160;1;1
+32317;Fragment de carte de la Vengeuse Masquée 3/5;Fragment de carte;160;1;1
+32318;Fragment de carte de la Vengeuse Masquée 4/5;Fragment de carte;160;1;1
+32319;Fragment de carte de la Vengeuse Masquée 5/5;Fragment de carte;160;1;1
+32320;Fragment de carte du YeCh'Ti 1/5;Fragment de carte;170;1;1
+32321;Fragment de carte du YeCh'Ti 2/5;Fragment de carte;170;1;1
+32322;Fragment de carte du YeCh'Ti 3/5;Fragment de carte;170;1;1
+32323;Fragment de carte du YeCh'Ti 4/5;Fragment de carte;170;1;1
+32324;Fragment de carte du YeCh'Ti 5/5;Fragment de carte;170;1;1
+32325;Fragment de carte de la Fuji Givrefoux 1/5;Fragment de carte;190;1;1
+32326;Fragment de carte de la Fuji Givrefoux 2/5;Fragment de carte;190;1;1
+32327;Fragment de carte de la Fuji Givrefoux 3/5;Fragment de carte;190;1;1
+32328;Fragment de carte de la Fuji Givrefoux 4/5;Fragment de carte;190;1;1
+32329;Fragment de carte de la Fuji Givrefoux 5/5;Fragment de carte;190;1;1
+32330;Fragment de carte de Flasho 1/5;Fragment de carte;190;1;1
+32331;Fragment de carte de Flasho 2/5;Fragment de carte;190;1;1
+32332;Fragment de carte de Flasho 3/5;Fragment de carte;190;1;1
+32333;Fragment de carte de Flasho 4/5;Fragment de carte;190;1;1
+32334;Fragment de carte de Flasho 5/5;Fragment de carte;190;1;1
+32340;Fragment de carte de Viti Glourson 1/5;Fragment de carte;190;1;1
+32341;Fragment de carte de Viti Glourson 2/5;Fragment de carte;190;1;1
+32342;Fragment de carte de Viti Glourson 3/5;Fragment de carte;190;1;1
+32343;Fragment de carte de Viti Glourson 4/5;Fragment de carte;190;1;1
+32344;Fragment de carte de Viti Glourson 5/5;Fragment de carte;200;1;1
+32345;Fragment de carte de Culbutœuf 1/8;Fragment de carte;200;1;1
+32346;Fragment de carte de Culbutœuf 2/8;Fragment de carte;200;1;1
+32347;Fragment de carte de Culbutœuf 3/8;Fragment de carte;200;1;1
+32348;Fragment de carte de Culbutœuf 4/8;Fragment de carte;200;1;1
+32349;Fragment de carte de Culbutœuf 5/8;Fragment de carte;200;1;1
+32350;Fragment de carte de Culbutœuf 6/8;Fragment de carte;200;1;1
+32351;Fragment de carte de Culbutœuf 7/8;Fragment de carte;200;1;1
+32352;Fragment de carte de Culbutœuf 8/8;Fragment de carte;200;1;1
+32353;Fragment de carte de Glourdorak 1/8;Fragment de carte;200;1;1
+32354;Fragment de carte de Glourdorak 2/8;Fragment de carte;200;1;1
+32355;Fragment de carte de Glourdorak 3/8;Fragment de carte;200;1;1
+32356;Fragment de carte de Glourdorak 4/8;Fragment de carte;200;1;1
+32357;Fragment de carte de Glourdorak 5/8;Fragment de carte;200;1;1
+32358;Fragment de carte de Glourdorak 6/8;Fragment de carte;200;1;1
+32359;Fragment de carte de Glourdorak 7/8;Fragment de carte;200;1;1
+32360;Fragment de carte de Glourdorak 8/8;Fragment de carte;200;1;1
+32361;Fragment de carte de Mekamouth 1/8;Fragment de carte;200;1;1
+32362;Fragment de carte de Mekamouth 2/8;Fragment de carte;200;1;1
+32363;Fragment de carte de Mekamouth 3/8;Fragment de carte;200;1;1
+32364;Fragment de carte de Mekamouth 4/8;Fragment de carte;200;1;1
+32365;Fragment de carte de Mekamouth 5/8;Fragment de carte;200;1;1
+32366;Fragment de carte de Mekamouth 6/8;Fragment de carte;200;1;1
+32367;Fragment de carte de Mekamouth 7/8;Fragment de carte;200;1;1
+32368;Fragment de carte de Mekamouth 8/8;Fragment de carte;200;1;1
+32369;Fragment de carte de Psikopompe 1/8;Fragment de carte;200;1;1
+32370;Fragment de carte de Psikopompe 2/8;Fragment de carte;200;1;1
+32371;Fragment de carte de Psikopompe 3/8;Fragment de carte;200;1;1
+32372;Fragment de carte de Psikopompe 4/8;Fragment de carte;200;1;1
+32373;Fragment de carte de Psikopompe 5/8;Fragment de carte;200;1;1
+32374;Fragment de carte de Psikopompe 6/8;Fragment de carte;200;1;1
+32375;Fragment de carte de Psikopompe 7/8;Fragment de carte;200;1;1
+32376;Fragment de carte de Psikopompe 8/8;Fragment de carte;200;1;1
+32378;Trésor archéologique;Jetons;1;0;0
+32985;Baguette de la Weine Dussud;Arme d'apparat;1;1;0
+34272;Mansoclier Royal;Bouclier d'apparat;1;1;0
+34276;Kaniglou apprivoisé;Île de Frigost;1;0;0
+34375;Diplôme de Rempart de Frigost;Parchemin de titre;1;1;0
+35058;Arc du Wa Dunow;Arme d'apparat;1;1;0

@@ -1,0 +1,2433 @@
+﻿sort;nom;grade;critique;action;caracteristique;element;de_min;de_max;valeur;tours;delai;chance;cibles;zone;zone_p1;zone_p2;declencheur
+616;Souffle Hivernal;1;0;169;-movementPoints;-1;10;0;0;2;0;0.0;A;C;63;0;I
+616;Souffle Hivernal;1;0;950;/fakeSkillForStates;-1;0;0;7;2;0;0.0;A;A;1;0;I
+616;Souffle Hivernal;1;0;141;;-1;1;0;0;0;0;0.0;s,S;C;2;0;I
+616;Souffle Hivernal;2;0;169;-movementPoints;-1;10;0;0;2;0;0.0;A;C;63;0;I
+616;Souffle Hivernal;2;0;950;/fakeSkillForStates;-1;0;0;7;2;0;0.0;A;A;1;0;I
+616;Souffle Hivernal;2;0;141;;-1;1;0;0;0;0;0.0;s,S;C;2;0;I
+616;Souffle Hivernal;3;0;169;-movementPoints;-1;10;0;0;2;0;0.0;A;C;63;0;I
+616;Souffle Hivernal;3;0;950;/fakeSkillForStates;-1;0;0;7;2;0;0.0;A;A;1;0;I
+616;Souffle Hivernal;3;0;141;;-1;1;0;0;0;0;0.0;s,S;C;2;0;I
+616;Souffle Hivernal;4;0;169;-movementPoints;-1;10;0;0;2;0;0.0;A;C;63;0;I
+616;Souffle Hivernal;4;0;950;/fakeSkillForStates;-1;0;0;7;2;0;0.0;A;A;1;0;I
+616;Souffle Hivernal;4;0;141;;-1;1;0;0;0;0;0.0;s,S;C;2;0;I
+616;Souffle Hivernal;5;0;169;-movementPoints;-1;10;0;0;2;0;0.0;A;C;63;0;I
+616;Souffle Hivernal;5;0;950;/fakeSkillForStates;-1;0;0;7;2;0;0.0;A;A;1;0;I
+616;Souffle Hivernal;5;0;141;;-1;1;0;0;0;0;0.0;s,S;C;2;0;I
+666;Fourre-tout;1;0;275;;3;15;0;0;0;0;0.0;A;L;2;0;I
+666;Fourre-tout;1;1;275;;3;20;0;0;0;0;0.0;A;L;2;0;I
+667;Foutaise;1;0;99;;2;31;40;0;0;0;0.0;A;X;1;0;I
+667;Foutaise;1;0;4;;-1;3;0;0;0;0;0.0;A;P;1;0;I
+667;Foutaise;1;1;99;;2;41;50;0;0;0;0.0;A;X;1;0;I
+667;Foutaise;1;1;4;;-1;3;0;0;0;0;0.0;A;P;1;0;I
+670;Fourrage;1;0;6;;-1;3;0;0;0;0;0.0;A;P;1;0;I
+671;Fouguefoux;1;0;100;;0;56;65;0;0;0;0.0;A;P;1;0;I
+671;Fouguefoux;1;0;169;-movementPoints;-1;10;0;0;1;0;0.0;A;P;1;0;I
+671;Fouguefoux;1;1;100;;0;66;75;0;0;0;0.0;A;P;1;0;I
+671;Fouguefoux;1;1;169;-movementPoints;-1;10;0;0;2;0;0.0;A;P;1;0;I
+674;Fouille;1;0;108;;2;50;0;0;0;0;0.0;a;P;1;0;I
+674;Fouille;1;1;108;;2;60;0;0;0;0;0.0;a;P;1;0;I
+675;Mérule Tihme;1;0;99;;2;56;65;0;0;0;0.0;A;L;63;0;I
+675;Mérule Tihme;1;1;99;;2;66;75;0;0;0;0.0;A;L;63;0;I
+678;Objection;1;0;94;;2;56;65;0;0;0;0.0;A;P;1;0;I
+678;Objection;1;1;94;;2;66;75;0;0;0;0.0;A;P;1;0;I
+679;Spore d'oeuvre;1;0;97;;1;56;65;0;0;0;0.0;A;T;5;0;I
+679;Spore d'oeuvre;1;0;1079;-actionPoints;-1;2;0;0;1;0;0.0;A;T;5;0;I
+679;Spore d'oeuvre;1;1;97;;1;66;75;0;0;0;0.0;A;T;5;0;I
+679;Spore d'oeuvre;1;1;1079;-actionPoints;-1;3;0;0;1;0;0.0;A;T;5;0;I
+680;Spore Tafaux;1;0;278;;2;10;0;0;0;0;0.0;A;I;4;0;I
+680;Spore Tafaux;1;1;278;;2;15;0;0;0;0;0.0;A;I;4;0;I
+681;Fournée;1;0;753;+tackleBlock;-1;100;0;0;3;0;0.0;a,c;X;1;0;I
+681;Fournée;1;0;752;+tackleEvade;-1;100;0;0;3;0;0.0;a,c;X;1;0;I
+681;Fournée;1;1;753;+tackleBlock;-1;200;0;0;3;0;0.0;a,c;X;1;0;I
+681;Fournée;1;1;752;+tackleEvade;-1;200;0;0;3;0;0.0;a,c;X;1;0;I
+683;Fourapin;1;0;92;;1;91;110;0;0;0;0.0;a,A;T;1;0;I
+683;Fourapin;1;1;92;;1;111;130;0;0;0;0.0;a,A;T;1;0;I
+684;Cèpe Tique;1;0;91;;3;46;55;0;0;0;0.0;A;P;1;0;I
+684;Cèpe Tique;1;1;91;;3;56;65;0;0;0;0.0;A;P;1;0;I
+685;Fouraille;1;0;98;;4;31;40;0;0;0;0.0;A;P;1;0;I
+685;Fouraille;1;0;162;-DodgeApLostProbability;-1;20;0;0;3;0;0.0;A;P;1;0;I
+685;Fouraille;1;1;98;;4;41;50;0;0;0;0.0;A;P;1;0;I
+685;Fouraille;1;1;162;-DodgeApLostProbability;-1;40;0;0;3;0;0.0;A;P;1;0;I
+843;Spore Képic;1;0;98;;4;56;65;0;0;0;0.0;A;P;1;0;I
+843;Spore Képic;1;0;77;;-1;6;0;0;0;0;0.0;A;P;1;0;I
+843;Spore Képic;1;1;98;;4;66;75;0;0;0;0.0;A;P;1;0;I
+843;Spore Képic;1;1;77;;-1;8;0;0;0;0;0.0;A;P;1;0;I
+844;Torgnole givrée;1;0;776;-permanentDamagePercent;-1;30;0;0;1;0;0.0;A;C;63;0;I
+845;Mornifle;1;0;141;;-1;1;0;0;0;0;0.0;A;P;1;0;I
+846;Câlin frigorifique;1;0;6;;-1;3;0;0;0;0;0.0;A;P;1;0;I
+931;Moursure;1;0;98;;4;31;40;0;0;0;0.0;A;P;1;0;I
+931;Moursure;1;0;268;agility;-1;200;0;0;2;0;0.0;A;P;1;0;I
+931;Moursure;1;1;98;;4;46;55;0;0;0;0.0;A;P;1;0;I
+931;Moursure;1;1;268;agility;-1;400;0;0;2;0;0.0;A;P;1;0;I
+1943;Aplatissage;1;0;950;/fakeSkillForStates;-1;0;0;26;1;0;0.0;I,L,M;P;1;0;I
+1943;Aplatissage;1;0;140;passTurn;-1;0;0;0;1;0;0.0;I,L,M;P;1;0;I
+1943;Aplatissage;1;0;100;;0;151;300;0;0;0;0.0;I,L,M;C;2;0;I
+1943;Aplatissage;1;0;792;;-1;2534;1;0;1;0;0.0;I,L,M;P;1;0;I
+1943;Aplatissage;1;1;950;/fakeSkillForStates;-1;0;0;26;1;0;0.0;I,L,M;P;1;0;I
+1943;Aplatissage;1;1;140;passTurn;-1;0;0;0;1;0;0.0;I,L,M;P;1;0;I
+1943;Aplatissage;1;1;100;;0;350;0;0;0;0;0.0;I,L,M;C;2;0;I
+1943;Aplatissage;1;1;792;;-1;2534;1;0;1;0;0.0;I,L,M;P;1;0;I
+1943;Aplatissage;2;0;950;/fakeSkillForStates;-1;0;0;26;1;0;0.0;I,L,M;P;1;0;I
+1943;Aplatissage;2;0;140;passTurn;-1;0;0;0;1;0;0.0;I,L,M;P;1;0;I
+1943;Aplatissage;2;0;100;;0;151;300;0;0;0;0.0;I,L,M;C;2;0;I
+1943;Aplatissage;2;0;792;;-1;2534;2;0;1;0;0.0;I,L,M;P;1;0;I
+1943;Aplatissage;2;1;950;/fakeSkillForStates;-1;0;0;26;1;0;0.0;I,L,M;P;1;0;I
+1943;Aplatissage;2;1;140;passTurn;-1;0;0;0;1;0;0.0;I,L,M;P;1;0;I
+1943;Aplatissage;2;1;100;;0;350;0;0;0;0;0.0;I,L,M;C;2;0;I
+1943;Aplatissage;2;1;792;;-1;2534;2;0;1;0;0.0;I,L,M;P;1;0;I
+1943;Aplatissage;3;0;950;/fakeSkillForStates;-1;0;0;26;1;0;0.0;I,L,M;P;1;0;I
+1943;Aplatissage;3;0;140;passTurn;-1;0;0;0;1;0;0.0;I,L,M;P;1;0;I
+1943;Aplatissage;3;0;100;;0;151;300;0;0;0;0.0;I,L,M;C;2;0;I
+1943;Aplatissage;3;0;792;;-1;2534;3;0;1;0;0.0;I,L,M;P;1;0;I
+1943;Aplatissage;3;1;950;/fakeSkillForStates;-1;0;0;26;1;0;0.0;I,L,M;P;1;0;I
+1943;Aplatissage;3;1;140;passTurn;-1;0;0;0;1;0;0.0;I,L,M;P;1;0;I
+1943;Aplatissage;3;1;100;;0;350;0;0;0;0;0.0;I,L,M;C;2;0;I
+1943;Aplatissage;3;1;792;;-1;2534;3;0;1;0;0.0;I,L,M;P;1;0;I
+1943;Aplatissage;4;0;950;/fakeSkillForStates;-1;0;0;26;1;0;0.0;I,L,M;P;1;0;I
+1943;Aplatissage;4;0;140;passTurn;-1;0;0;0;1;0;0.0;I,L,M;P;1;0;I
+1943;Aplatissage;4;0;100;;0;151;300;0;0;0;0.0;I,L,M;C;2;0;I
+1943;Aplatissage;4;0;792;;-1;2534;4;0;1;0;0.0;I,L,M;P;1;0;I
+1943;Aplatissage;4;1;950;/fakeSkillForStates;-1;0;0;26;1;0;0.0;I,L,M;P;1;0;I
+1943;Aplatissage;4;1;140;passTurn;-1;0;0;0;1;0;0.0;I,L,M;P;1;0;I
+1943;Aplatissage;4;1;100;;0;350;0;0;0;0;0.0;I,L,M;C;2;0;I
+1943;Aplatissage;4;1;792;;-1;2534;4;0;1;0;0.0;I,L,M;P;1;0;I
+1943;Aplatissage;5;0;950;/fakeSkillForStates;-1;0;0;26;1;0;0.0;I,L,M;P;1;0;I
+1943;Aplatissage;5;0;140;passTurn;-1;0;0;0;1;0;0.0;I,L,M;P;1;0;I
+1943;Aplatissage;5;0;100;;0;151;300;0;0;0;0.0;I,L,M;C;2;0;I
+1943;Aplatissage;5;0;792;;-1;2534;5;0;1;0;0.0;I,L,M;P;1;0;I
+1943;Aplatissage;5;1;950;/fakeSkillForStates;-1;0;0;26;1;0;0.0;I,L,M;P;1;0;I
+1943;Aplatissage;5;1;140;passTurn;-1;0;0;0;1;0;0.0;I,L,M;P;1;0;I
+1943;Aplatissage;5;1;100;;0;350;0;0;0;0;0.0;I,L,M;C;2;0;I
+1943;Aplatissage;5;1;792;;-1;2534;5;0;1;0;0.0;I,L,M;P;1;0;I
+1944;Boule de Neige;1;0;406;;-1;0;0;440;0;0;0.0;A;P;1;0;I
+1944;Boule de Neige;1;0;1080;-movementPoints;-1;1;0;0;1;0;0.0;A;P;1;0;M
+1944;Boule de Neige;1;0;1079;-actionPoints;-1;2;0;0;3;0;0.0;A;P;1;0;I
+1944;Boule de Neige;1;0;96;;3;151;200;0;0;0;0.0;A;P;1;0;I
+1944;Boule de Neige;2;0;406;;-1;0;0;440;0;0;0.0;A;P;1;0;I
+1944;Boule de Neige;2;0;1080;-movementPoints;-1;1;0;0;1;0;0.0;A;P;1;0;M
+1944;Boule de Neige;2;0;1079;-actionPoints;-1;2;0;0;3;0;0.0;A;P;1;0;I
+1944;Boule de Neige;2;0;96;;3;151;200;0;0;0;0.0;A;P;1;0;I
+1944;Boule de Neige;3;0;406;;-1;0;0;440;0;0;0.0;A;P;1;0;I
+1944;Boule de Neige;3;0;1080;-movementPoints;-1;1;0;0;1;0;0.0;A;P;1;0;M
+1944;Boule de Neige;3;0;1079;-actionPoints;-1;2;0;0;4;0;0.0;A;P;1;0;I
+1944;Boule de Neige;3;0;96;;3;151;200;0;0;0;0.0;A;P;1;0;I
+1944;Boule de Neige;4;0;406;;-1;0;0;440;0;0;0.0;A;P;1;0;I
+1944;Boule de Neige;4;0;1080;-movementPoints;-1;1;0;0;1;0;0.0;A;P;1;0;M
+1944;Boule de Neige;4;0;1079;-actionPoints;-1;2;0;0;4;0;0.0;A;P;1;0;I
+1944;Boule de Neige;4;0;96;;3;151;200;0;0;0;0.0;A;P;1;0;I
+1944;Boule de Neige;5;0;406;;-1;0;0;440;0;0;0.0;A;P;1;0;I
+1944;Boule de Neige;5;0;1080;-movementPoints;-1;1;0;0;1;0;0.0;A;P;1;0;M
+1944;Boule de Neige;5;0;1079;-actionPoints;-1;2;0;0;5;0;0.0;A;P;1;0;I
+1944;Boule de Neige;5;0;96;;3;151;200;0;0;0;0.0;A;P;1;0;I
+1945;Chaleur Polaire;1;0;132;;-1;0;0;0;0;0;0.0;a,A;P;1;0;I
+1945;Chaleur Polaire;1;0;108;;2;201;300;0;0;0;0.0;a,A;P;1;0;I
+1945;Chaleur Polaire;1;0;141;;-1;1;0;0;0;0;0.0;J,j;Q;1;0;I
+1945;Chaleur Polaire;1;1;132;;-1;0;0;0;0;0;0.0;a,A;P;1;0;I
+1945;Chaleur Polaire;1;1;108;;2;350;0;0;0;0;0.0;a,A;P;1;0;I
+1945;Chaleur Polaire;1;1;141;;-1;1;0;0;0;0;0.0;J,j;Q;1;0;I
+1945;Chaleur Polaire;2;0;132;;-1;0;0;0;0;0;0.0;a,A;P;1;0;I
+1945;Chaleur Polaire;2;0;108;;2;201;300;0;0;0;0.0;a,A;P;1;0;I
+1945;Chaleur Polaire;2;0;141;;-1;1;0;0;0;0;0.0;J,j;Q;1;0;I
+1945;Chaleur Polaire;2;1;132;;-1;0;0;0;0;0;0.0;a,A;P;1;0;I
+1945;Chaleur Polaire;2;1;108;;2;350;0;0;0;0;0.0;a,A;P;1;0;I
+1945;Chaleur Polaire;2;1;141;;-1;1;0;0;0;0;0.0;J,j;Q;1;0;I
+1945;Chaleur Polaire;3;0;132;;-1;0;0;0;0;0;0.0;a,A;P;1;0;I
+1945;Chaleur Polaire;3;0;108;;2;201;300;0;0;0;0.0;a,A;P;1;0;I
+1945;Chaleur Polaire;3;0;141;;-1;1;0;0;0;0;0.0;J,j;Q;1;0;I
+1945;Chaleur Polaire;3;1;132;;-1;0;0;0;0;0;0.0;a,A;P;1;0;I
+1945;Chaleur Polaire;3;1;108;;2;350;0;0;0;0;0.0;a,A;P;1;0;I
+1945;Chaleur Polaire;3;1;141;;-1;1;0;0;0;0;0.0;J,j;Q;1;0;I
+1945;Chaleur Polaire;4;0;132;;-1;0;0;0;0;0;0.0;a,A;P;1;0;I
+1945;Chaleur Polaire;4;0;108;;2;201;300;0;0;0;0.0;a,A;P;1;0;I
+1945;Chaleur Polaire;4;0;141;;-1;1;0;0;0;0;0.0;J,j;Q;1;0;I
+1945;Chaleur Polaire;4;1;132;;-1;0;0;0;0;0;0.0;a,A;P;1;0;I
+1945;Chaleur Polaire;4;1;108;;2;350;0;0;0;0;0.0;a,A;P;1;0;I
+1945;Chaleur Polaire;4;1;141;;-1;1;0;0;0;0;0.0;J,j;Q;1;0;I
+1945;Chaleur Polaire;5;0;132;;-1;0;0;0;0;0;0.0;a,A;P;1;0;I
+1945;Chaleur Polaire;5;0;108;;2;201;300;0;0;0;0.0;a,A;P;1;0;I
+1945;Chaleur Polaire;5;0;141;;-1;1;0;0;0;0;0.0;J,j;Q;1;0;I
+1945;Chaleur Polaire;5;1;132;;-1;0;0;0;0;0;0.0;a,A;P;1;0;I
+1945;Chaleur Polaire;5;1;108;;2;350;0;0;0;0;0.0;a,A;P;1;0;I
+1945;Chaleur Polaire;5;1;141;;-1;1;0;0;0;0;0.0;J,j;Q;1;0;I
+2191;Goulaf';1;0;141;;-1;1;0;0;0;0;0.0;A;P;1;0;I
+2191;Goulaf';1;0;108;;2;100;0;0;0;0;0.0;C;P;1;0;I
+2191;Goulaf';1;0;950;/fakeSkillForStates;-1;0;0;6;1;0;0.0;C;P;1;0;I
+2191;Goulaf';1;0;952;/fakeSkillForStates;-1;0;0;56;1;0;0.0;C;P;1;0;I
+2191;Goulaf';2;0;141;;-1;1;0;0;0;0;0.0;A;P;1;0;I
+2191;Goulaf';2;0;108;;2;200;0;0;0;0;0.0;C;P;1;0;I
+2191;Goulaf';2;0;950;/fakeSkillForStates;-1;0;0;6;1;0;0.0;C;P;1;0;I
+2191;Goulaf';2;0;952;/fakeSkillForStates;-1;0;0;56;1;0;0.0;C;P;1;0;I
+2193;Che tout fraîque;1;0;96;;3;26;50;0;0;0;0.0;L,M;L;63;0;I
+2193;Che tout fraîque;1;0;5;;-1;3;0;0;0;0;0.0;A;L;63;0;I
+2193;Che tout fraîque;1;0;950;/fakeSkillForStates;-1;0;0;7;1;0;0.0;A;L;63;0;I
+2193;Che tout fraîque;1;0;96;;3;13;25;0;0;0;0.0;I;L;63;0;I
+2193;Che tout fraîque;1;1;96;;3;50;0;0;0;0;0.0;L,M;L;63;0;I
+2193;Che tout fraîque;1;1;5;;-1;3;0;0;0;0;0.0;A;L;63;0;I
+2193;Che tout fraîque;1;1;950;/fakeSkillForStates;-1;0;0;7;1;0;0.0;A;L;63;0;I
+2193;Che tout fraîque;1;1;96;;3;25;0;0;0;0;0.0;I;L;63;0;I
+2193;Che tout fraîque;2;0;96;;3;76;150;0;0;0;0.0;L,M;L;63;0;I
+2193;Che tout fraîque;2;0;5;;-1;3;0;0;0;0;0.0;A;L;63;0;I
+2193;Che tout fraîque;2;0;950;/fakeSkillForStates;-1;0;0;7;1;0;0.0;A;L;63;0;I
+2193;Che tout fraîque;2;0;96;;3;41;75;0;0;0;0.0;I;L;63;0;I
+2193;Che tout fraîque;2;1;96;;3;150;0;0;0;0;0.0;L,M;L;63;0;I
+2193;Che tout fraîque;2;1;5;;-1;3;0;0;0;0;0.0;A;L;63;0;I
+2193;Che tout fraîque;2;1;950;/fakeSkillForStates;-1;0;0;7;1;0;0.0;A;L;63;0;I
+2193;Che tout fraîque;2;1;96;;3;75;0;0;0;0;0.0;I;L;63;0;I
+2194;Ch'est du lèque mes louppes;1;0;186;-damagePercent;5;10;0;0;4;0;0.0;A;P;1;0;I
+2194;Ch'est du lèque mes louppes;1;0;138;+damagePercent;5;10;0;0;4;0;0.0;C;P;1;0;I
+2194;Ch'est du lèque mes louppes;1;1;186;-damagePercent;5;15;0;0;4;0;0.0;A;P;1;0;I
+2194;Ch'est du lèque mes louppes;1;1;138;+damagePercent;5;15;0;0;4;0;0.0;C;P;1;0;I
+2194;Ch'est du lèque mes louppes;2;0;186;-damagePercent;5;20;0;0;4;0;0.0;A;P;1;0;I
+2194;Ch'est du lèque mes louppes;2;0;138;+damagePercent;5;20;0;0;4;0;0.0;C;P;1;0;I
+2194;Ch'est du lèque mes louppes;2;1;186;-damagePercent;5;30;0;0;4;0;0.0;A;P;1;0;I
+2194;Ch'est du lèque mes louppes;2;1;138;+damagePercent;5;30;0;0;4;0;0.0;C;P;1;0;I
+2195;Ti t'as bou;1;0;100;;0;51;75;0;0;0;0.0;L,M;P;1;0;I
+2195;Ti t'as bou;1;0;1079;-actionPoints;-1;2;4;0;1;0;0.0;A;P;1;0;I
+2195;Ti t'as bou;1;0;1080;-movementPoints;-1;1;3;0;1;0;0.0;A;P;1;0;I
+2195;Ti t'as bou;1;0;112;+allDamageBonus;5;50;0;0;1;0;0.0;C;P;1;0;I
+2195;Ti t'as bou;1;0;100;;0;26;40;0;0;0;0.0;I;P;1;0;I
+2195;Ti t'as bou;1;1;100;;0;75;0;0;0;0;0.0;L,M;P;1;0;I
+2195;Ti t'as bou;1;1;1079;-actionPoints;-1;3;4;0;1;0;0.0;A;P;1;0;I
+2195;Ti t'as bou;1;1;1080;-movementPoints;-1;2;3;0;1;0;0.0;A;P;1;0;I
+2195;Ti t'as bou;1;1;112;+allDamageBonus;5;50;0;0;1;0;0.0;C;P;1;0;I
+2195;Ti t'as bou;1;1;100;;0;40;0;0;0;0;0.0;I;P;1;0;I
+2195;Ti t'as bou;2;0;100;;0;151;225;0;0;0;0.0;L,M;P;1;0;I
+2195;Ti t'as bou;2;0;1079;-actionPoints;-1;2;4;0;1;0;0.0;A;P;1;0;I
+2195;Ti t'as bou;2;0;1080;-movementPoints;-1;1;3;0;1;0;0.0;A;P;1;0;I
+2195;Ti t'as bou;2;0;112;+allDamageBonus;5;50;0;0;1;0;0.0;C;P;1;0;I
+2195;Ti t'as bou;2;0;100;;0;76;120;0;0;0;0.0;I;P;1;0;I
+2195;Ti t'as bou;2;1;100;;0;225;0;0;0;0;0.0;L,M;P;1;0;I
+2195;Ti t'as bou;2;1;1079;-actionPoints;-1;3;4;0;1;0;0.0;A;P;1;0;I
+2195;Ti t'as bou;2;1;1080;-movementPoints;-1;2;3;0;1;0;0.0;A;P;1;0;I
+2195;Ti t'as bou;2;1;112;+allDamageBonus;5;50;0;0;1;0;0.0;C;P;1;0;I
+2195;Ti t'as bou;2;1;100;;0;120;0;0;0;0;0.0;I;P;1;0;I
+2197;Ch'est vraimint abominap';1;0;96;;3;21;40;0;0;0;0.0;L,M;X;1;0;I
+2197;Ch'est vraimint abominap';1;0;132;;-1;0;0;0;0;0;0.0;A;P;1;0;I
+2197;Ch'est vraimint abominap';1;0;5;;-1;2;0;0;0;0;0.0;A;X;1;0;I
+2197;Ch'est vraimint abominap';1;0;96;;3;11;20;0;0;0;0.0;I;X;1;0;I
+2197;Ch'est vraimint abominap';1;1;96;;3;40;0;0;0;0;0.0;L,M;X;1;0;I
+2197;Ch'est vraimint abominap';1;1;132;;-1;0;0;0;0;0;0.0;A;P;1;0;I
+2197;Ch'est vraimint abominap';1;1;5;;-1;2;0;0;0;0;0.0;A;X;1;0;I
+2197;Ch'est vraimint abominap';1;1;96;;3;20;0;0;0;0;0.0;I;X;1;0;I
+2197;Ch'est vraimint abominap';2;0;96;;3;61;120;0;0;0;0.0;L,M;X;1;0;I
+2197;Ch'est vraimint abominap';2;0;132;;-1;0;0;0;0;0;0.0;A;P;1;0;I
+2197;Ch'est vraimint abominap';2;0;5;;-1;2;0;0;0;0;0.0;A;X;1;0;I
+2197;Ch'est vraimint abominap';2;0;96;;3;31;60;0;0;0;0.0;I;X;1;0;I
+2197;Ch'est vraimint abominap';2;1;96;;3;120;0;0;0;0;0.0;L,M;X;1;0;I
+2197;Ch'est vraimint abominap';2;1;132;;-1;0;0;0;0;0;0.0;A;P;1;0;I
+2197;Ch'est vraimint abominap';2;1;5;;-1;2;0;0;0;0;0.0;A;X;1;0;I
+2197;Ch'est vraimint abominap';2;1;96;;3;60;0;0;0;0;0.0;I;X;1;0;I
+2198;I fait cru;1;0;116;-range;-1;3;0;0;2;0;0.0;A;C;63;0;I
+2198;I fait cru;1;0;162;-DodgeApLostProbability;-1;25;0;0;2;0;0.0;A;C;63;0;I
+2198;I fait cru;1;0;163;-DodgeMpLostProbability;-1;25;0;0;2;0;0.0;A;C;63;0;I
+2198;I fait cru;1;0;96;;3;51;100;0;0;0;0.0;A;C;63;0;I
+2198;I fait cru;1;0;96;;3;6;10;0;2;0;0.0;A;C;63;0;TB
+2198;I fait cru;1;1;116;-range;-1;3;0;0;2;0;0.0;A;C;63;0;I
+2198;I fait cru;1;1;162;-DodgeApLostProbability;-1;25;0;0;2;0;0.0;A;C;63;0;I
+2198;I fait cru;1;1;163;-DodgeMpLostProbability;-1;25;0;0;2;0;0.0;A;C;63;0;I
+2198;I fait cru;1;1;96;;3;100;0;0;0;0;0.0;A;C;63;0;I
+2198;I fait cru;1;1;96;;3;10;0;0;2;0;0.0;A;C;63;0;TB
+2198;I fait cru;2;0;116;-range;-1;3;0;0;2;0;0.0;A;C;63;0;I
+2198;I fait cru;2;0;162;-DodgeApLostProbability;-1;25;0;0;2;0;0.0;A;C;63;0;I
+2198;I fait cru;2;0;163;-DodgeMpLostProbability;-1;25;0;0;2;0;0.0;A;C;63;0;I
+2198;I fait cru;2;0;96;;3;151;200;0;0;0;0.0;A;C;63;0;I
+2198;I fait cru;2;0;96;;3;16;30;0;2;0;0.0;A;C;63;0;TB
+2198;I fait cru;2;1;116;-range;-1;3;0;0;2;0;0.0;A;C;63;0;I
+2198;I fait cru;2;1;162;-DodgeApLostProbability;-1;25;0;0;2;0;0.0;A;C;63;0;I
+2198;I fait cru;2;1;163;-DodgeMpLostProbability;-1;25;0;0;2;0;0.0;A;C;63;0;I
+2198;I fait cru;2;1;96;;3;200;0;0;0;0;0.0;A;C;63;0;I
+2198;I fait cru;2;1;96;;3;30;0;0;2;0;0.0;A;C;63;0;TB
+2202;Sanglancornage;1;0;99;;2;36;45;0;0;0;0.0;A;P;1;0;I
+2202;Sanglancornage;1;0;5;;-1;2;0;0;0;0;0.0;A;P;1;0;I
+2202;Sanglancornage;1;1;99;;2;46;55;0;0;0;0.0;A;P;1;0;I
+2202;Sanglancornage;1;1;5;;-1;4;0;0;0;0;0.0;A;P;1;0;I
+2203;Sanglobouste;1;0;112;+allDamageBonus;5;51;60;0;1;0;0.0;g;P;1;0;I
+2203;Sanglobouste;1;0;5;;-1;2;0;0;0;0;0.0;g;P;1;0;I
+2203;Sanglobouste;1;1;112;+allDamageBonus;5;61;70;0;1;0;0.0;g;P;1;0;I
+2203;Sanglobouste;1;1;5;;-1;2;0;0;0;0;0.0;g;P;1;0;I
+2204;Sanglosoin;1;0;108;;2;46;55;0;0;0;0.0;g;X;1;0;I
+2204;Sanglosoin;1;0;108;;2;46;55;0;1;0;0.0;g;X;1;0;DCAC
+2204;Sanglosoin;1;1;108;;2;56;65;0;0;0;0.0;g;X;1;0;I
+2204;Sanglosoin;1;1;108;;2;56;65;0;1;0;0.0;g;X;1;0;DCAC
+2205;Fricochonceté;1;0;96;;3;36;45;0;0;0;0.0;A;P;1;0;I
+2205;Fricochonceté;1;0;5;;-1;3;0;0;0;0;0.0;A;P;1;0;I
+2205;Fricochonceté;1;1;96;;3;46;55;0;0;0;0.0;A;P;1;0;I
+2205;Fricochonceté;1;1;5;;-1;3;0;0;0;0;0.0;A;P;1;0;I
+2206;Fricadelle;1;0;212;+airElementResistPercent;4;50;0;0;1;0;0.0;g;P;1;0;I
+2206;Fricadelle;1;0;211;+waterElementResistPercent;3;50;0;0;1;0;0.0;g;P;1;0;I
+2206;Fricadelle;1;0;213;+fireElementResistPercent;2;50;0;0;1;0;0.0;g;P;1;0;I
+2206;Fricadelle;1;0;210;+earthElementResistPercent;1;50;0;0;1;0;0.0;g;P;1;0;I
+2206;Fricadelle;1;0;5;;-1;2;0;0;0;0;0.0;g;P;1;0;I
+2206;Fricadelle;1;1;212;+airElementResistPercent;4;75;0;0;1;0;0.0;g;P;1;0;I
+2206;Fricadelle;1;1;211;+waterElementResistPercent;3;75;0;0;1;0;0.0;g;P;1;0;I
+2206;Fricadelle;1;1;213;+fireElementResistPercent;2;75;0;0;1;0;0.0;g;P;1;0;I
+2206;Fricadelle;1;1;210;+earthElementResistPercent;1;75;0;0;1;0;0.0;g;P;1;0;I
+2206;Fricadelle;1;1;5;;-1;2;0;0;0;0;0.0;g;P;1;0;I
+2207;Fricotage;1;0;8;;-1;0;0;0;0;0;0.0;g;P;1;0;I
+2207;Fricotage;1;0;96;;3;26;35;0;0;0;0.0;A;X;1;0;I
+2207;Fricotage;1;1;8;;-1;0;0;0;0;0;0.0;g;P;1;0;I
+2207;Fricotage;1;1;96;;3;36;45;0;0;0;0.0;A;X;1;0;I
+2208;Glouglou;1;0;100;;0;16;25;0;0;0;0.0;A;P;1;0;I
+2208;Glouglou;1;0;276;;1;20;0;0;0;0;0.0;A;P;1;0;I
+2208;Glouglou;1;1;100;;0;26;35;0;0;0;0.0;A;P;1;0;I
+2208;Glouglou;1;1;276;;1;25;0;0;0;0;0.0;A;P;1;0;I
+2209;Kaniglouton;1;0;6;;-1;2;0;0;0;0;0.0;A;X;3;0;I
+2209;Kaniglouton;1;0;776;-permanentDamagePercent;-1;100;0;0;1;0;0.0;A;X;3;0;I
+2209;Kaniglouton;1;1;6;;-1;2;0;0;0;0;0.0;A;X;3;0;I
+2209;Kaniglouton;1;1;776;-permanentDamagePercent;-1;100;0;0;2;0;0.0;A;X;3;0;I
+2210;Frigogol;1;0;115;+criticalHit;-1;40;0;0;2;0;0.0;a;X;1;0;I
+2210;Frigogol;1;1;115;+criticalHit;-1;40;0;0;3;0;0.0;a;X;1;0;I
+2211;Mansoluble;1;0;91;;3;46;55;0;0;0;0.0;A;P;1;0;I
+2211;Mansoluble;1;0;8;;-1;0;0;0;0;0;0.0;a,A;P;1;0;I
+2211;Mansoluble;1;1;91;;3;56;65;0;0;0;0.0;A;P;1;0;I
+2211;Mansoluble;1;1;8;;-1;0;0;0;0;0;0.0;a,A;P;1;0;I
+2213;Mansolénoïde;1;0;278;;2;10;0;0;0;0;0.0;A;P;1;0;I
+2213;Mansolénoïde;1;1;278;;2;13;0;0;0;0;0.0;A;P;1;0;I
+2214;Mansonnette;1;0;96;;3;31;40;0;0;0;0.0;A;P;1;0;I
+2214;Mansonnette;1;0;5;;-1;2;0;0;0;0;0.0;A;P;1;0;I
+2214;Mansonnette;1;1;96;;3;41;50;0;0;0;0.0;A;P;1;0;I
+2214;Mansonnette;1;1;5;;-1;2;0;0;0;0;0.0;A;P;1;0;I
+2215;Mansotise;1;0;99;;2;26;35;0;0;0;0.0;A;L;10;0;I
+2215;Mansotise;1;0;145;-allDamageBonus;5;31;40;0;1;0;0.0;A;L;10;0;I
+2215;Mansotise;1;1;99;;2;36;45;0;0;0;0.0;A;L;10;0;I
+2215;Mansotise;1;1;145;-allDamageBonus;5;61;70;0;1;0;0.0;A;L;10;0;I
+2216;Mansovetage;1;0;108;;2;31;40;0;0;0;0.0;g;P;1;0;I
+2216;Mansovetage;1;0;8;;-1;0;0;0;0;0;0.0;g;P;1;0;I
+2216;Mansovetage;1;1;108;;2;41;50;0;0;0;0.0;g;P;1;0;I
+2216;Mansovetage;1;1;8;;-1;0;0;0;0;0;0.0;g;P;1;0;I
+2217;Krouth;1;0;92;;1;31;40;0;0;0;0.0;A;P;1;0;I
+2217;Krouth;1;1;92;;1;41;50;0;0;0;0.0;A;P;1;0;I
+2218;Klougmouth;1;0;96;;3;26;35;0;0;0;0.0;A;P;1;0;I
+2218;Klougmouth;1;0;320;;-1;2;0;0;2;0;0.0;A;P;1;0;I
+2218;Klougmouth;1;1;96;;3;36;45;0;0;0;0.0;A;P;1;0;I
+2218;Klougmouth;1;1;320;;-1;4;0;0;4;0;0.0;A;P;1;0;I
+2219;Moumouth;1;0;107;weaponDamagePercent;-1;1;50;0;1;0;0.0;g;P;1;0;D
+2219;Moumouth;1;1;107;weaponDamagePercent;-1;70;0;0;1;0;0.0;g;P;1;0;D
+2220;Koudblouze;1;0;112;+allDamageBonus;5;50;0;0;1;0;0.0;A;P;1;0;D
+2220;Koudblouze;1;0;217;-airElementResistPercent;4;50;0;0;1;0;0.0;A;P;1;0;I
+2220;Koudblouze;1;0;216;-waterElementResistPercent;3;50;0;0;1;0;0.0;A;P;1;0;I
+2220;Koudblouze;1;0;218;-fireElementResistPercent;2;50;0;0;1;0;0.0;A;P;1;0;I
+2220;Koudblouze;1;0;215;-earthElementResistPercent;1;50;0;0;1;0;0.0;A;P;1;0;I
+2220;Koudblouze;1;0;219;-neutralElementResistPercent;0;50;0;0;1;0;0.0;A;P;1;0;I
+2220;Koudblouze;1;1;112;+allDamageBonus;5;60;0;0;1;0;0.0;A;P;1;0;D
+2220;Koudblouze;1;1;217;-airElementResistPercent;4;60;0;0;1;0;0.0;A;P;1;0;I
+2220;Koudblouze;1;1;216;-waterElementResistPercent;3;60;0;0;1;0;0.0;A;P;1;0;I
+2220;Koudblouze;1;1;218;-fireElementResistPercent;2;60;0;0;1;0;0.0;A;P;1;0;I
+2220;Koudblouze;1;1;215;-earthElementResistPercent;1;60;0;0;1;0;0.0;A;P;1;0;I
+2221;Boufbaffe;1;0;100;;0;26;35;0;0;0;0.0;A;P;1;0;I
+2221;Boufbaffe;1;0;77;;-1;1;0;0;0;0;0.0;A;P;1;0;I
+2221;Boufbaffe;1;1;100;;0;36;45;0;0;0;0.0;A;P;1;0;I
+2221;Boufbaffe;1;1;77;;-1;2;0;0;0;0;0.0;A;P;1;0;I
+2222;Hubermouth;1;0;112;+allDamageBonus;5;51;60;0;2;0;0.0;a;C;2;0;I
+2222;Hubermouth;1;1;112;+allDamageBonus;5;61;70;0;2;0;0.0;a;C;2;0;I
+2223;Koudkorn;1;0;96;;3;41;50;0;0;0;0.0;A;T;1;0;I
+2223;Koudkorn;1;0;1079;-actionPoints;-1;2;0;0;1;0;0.0;A;T;1;0;I
+2223;Koudkorn;1;1;96;;3;51;60;0;0;0;0.0;A;T;1;0;I
+2223;Koudkorn;1;1;1079;-actionPoints;-1;4;0;0;1;0;0.0;A;T;1;0;I
+2224;Moutharde;1;0;98;;4;31;40;0;0;0;0.0;A;P;1;0;I
+2224;Moutharde;1;0;5;;-1;4;0;0;0;0;0.0;A;P;1;0;I
+2224;Moutharde;1;1;98;;4;41;50;0;0;0;0.0;A;P;1;0;I
+2224;Moutharde;1;1;5;;-1;4;0;0;0;0;0.0;A;P;1;0;I
+2225;Moubilité;1;0;128;+movementPoints;-1;3;0;0;2;0;0.0;g;P;1;0;I
+2225;Moubilité;1;1;128;+movementPoints;-1;6;0;0;2;0;0.0;g;P;1;0;I
+2226;Bizmouth;1;0;108;;2;51;60;0;0;0;0.0;g;P;1;0;I
+2226;Bizmouth;1;1;108;;2;51;60;0;0;0;0.0;g;P;1;0;I
+2230;Regroupmouth;1;0;6;;-1;3;0;0;0;0;0.0;A;X;3;0;I
+2230;Regroupmouth;1;0;1080;-movementPoints;-1;1;0;0;1;0;0.0;A;X;3;0;I
+2230;Regroupmouth;1;0;96;;3;57;67;0;0;0;0.0;A;X;3;1;I
+2230;Regroupmouth;1;1;6;;-1;3;0;0;0;0;0.0;A;X;3;0;I
+2230;Regroupmouth;1;1;1080;-movementPoints;-1;3;0;0;1;0;0.0;A;X;3;0;I
+2230;Regroupmouth;1;1;96;;3;69;80;0;0;0;0.0;A;X;3;1;I
+2230;Regroupmouth;2;0;6;;-1;3;0;0;0;0;0.0;A;X;3;0;I
+2230;Regroupmouth;2;0;1080;-movementPoints;-1;1;0;0;1;0;0.0;A;X;3;0;I
+2230;Regroupmouth;2;0;96;;3;57;67;0;0;0;0.0;A;X;3;1;I
+2230;Regroupmouth;2;1;6;;-1;3;0;0;0;0;0.0;A;X;3;0;I
+2230;Regroupmouth;2;1;1080;-movementPoints;-1;3;0;0;1;0;0.0;A;X;3;0;I
+2230;Regroupmouth;2;1;96;;3;69;80;0;0;0;0.0;A;X;3;1;I
+2230;Regroupmouth;3;0;6;;-1;3;0;0;0;0;0.0;A;X;3;0;I
+2230;Regroupmouth;3;0;1080;-movementPoints;-1;1;0;0;1;0;0.0;A;X;3;0;I
+2230;Regroupmouth;3;0;96;;3;57;67;0;0;0;0.0;A;X;3;1;I
+2230;Regroupmouth;3;1;6;;-1;3;0;0;0;0;0.0;A;X;3;0;I
+2230;Regroupmouth;3;1;1080;-movementPoints;-1;3;0;0;1;0;0.0;A;X;3;0;I
+2230;Regroupmouth;3;1;96;;3;69;80;0;0;0;0.0;A;X;3;1;I
+2230;Regroupmouth;4;0;6;;-1;3;0;0;0;0;0.0;A;X;3;0;I
+2230;Regroupmouth;4;0;1080;-movementPoints;-1;1;0;0;1;0;0.0;A;X;3;0;I
+2230;Regroupmouth;4;0;96;;3;57;67;0;0;0;0.0;A;X;3;1;I
+2230;Regroupmouth;4;1;6;;-1;3;0;0;0;0;0.0;A;X;3;0;I
+2230;Regroupmouth;4;1;1080;-movementPoints;-1;3;0;0;1;0;0.0;A;X;3;0;I
+2230;Regroupmouth;4;1;96;;3;69;80;0;0;0;0.0;A;X;3;1;I
+2230;Regroupmouth;5;0;6;;-1;3;0;0;0;0;0.0;A;X;3;0;I
+2230;Regroupmouth;5;0;1080;-movementPoints;-1;1;0;0;1;0;0.0;A;X;3;0;I
+2230;Regroupmouth;5;0;96;;3;57;67;0;0;0;0.0;A;X;3;1;I
+2230;Regroupmouth;5;1;6;;-1;3;0;0;0;0;0.0;A;X;3;0;I
+2230;Regroupmouth;5;1;1080;-movementPoints;-1;3;0;0;1;0;0.0;A;X;3;0;I
+2230;Regroupmouth;5;1;96;;3;69;80;0;0;0;0.0;A;X;3;1;I
+2231;Lichemouth;1;0;94;;2;66;75;0;0;0;0.0;A;X;1;0;I
+2231;Lichemouth;1;1;94;;2;76;85;0;0;0;0.0;A;X;1;0;I
+2232;Mansote-mouton;1;0;98;;4;36;45;0;0;0;0.0;A;P;1;0;I
+2232;Mansote-mouton;1;0;950;/fakeSkillForStates;-1;0;0;42;1;0;0.0;A;P;1;0;I
+2232;Mansote-mouton;1;0;8;;-1;0;0;0;0;0;0.0;A;P;1;0;I
+2232;Mansote-mouton;1;1;98;;4;46;55;0;0;0;0.0;A;P;1;0;I
+2232;Mansote-mouton;1;1;950;/fakeSkillForStates;-1;0;0;42;1;0;0.0;A;P;1;0;I
+2232;Mansote-mouton;1;1;8;;-1;0;0;0;0;0;0.0;A;P;1;0;I
+2233;Mansovage;1;0;98;;4;36;45;0;0;0;0.0;A;X;1;0;I
+2233;Mansovage;1;0;320;;-1;2;0;0;2;0;0.0;A;X;1;0;I
+2233;Mansovage;1;1;98;;4;46;55;0;0;0;0.0;A;X;1;0;I
+2233;Mansovage;1;1;320;;-1;4;0;0;2;0;0.0;A;X;1;0;I
+2234;Mansorcier;1;0;168;-actionPoints;-1;2;0;0;1;0;14.289999961853027;A;C;2;0;I
+2234;Mansorcier;1;0;169;-movementPoints;-1;2;0;0;1;0;14.289999961853027;A;C;2;0;I
+2234;Mansorcier;1;0;186;-damagePercent;5;200;0;0;1;0;14.289999961853027;A;C;2;0;I
+2234;Mansorcier;1;0;171;-criticalHit;-1;10;0;0;1;0;14.289999961853027;A;C;2;0;I
+2234;Mansorcier;1;0;179;-healBonus;-1;100;0;0;1;0;14.289999961853027;A;C;2;0;I
+2234;Mansorcier;1;0;145;-allDamageBonus;5;100;0;0;1;0;14.289999961853027;A;C;2;0;I
+2234;Mansorcier;1;0;116;-range;-1;3;0;0;1;0;14.289999961853027;A;C;2;0;I
+2234;Mansorcier;1;1;168;-actionPoints;-1;4;0;0;1;0;14.289999961853027;A;C;2;0;I
+2234;Mansorcier;1;1;169;-movementPoints;-1;4;0;0;1;0;14.289999961853027;A;C;2;0;I
+2234;Mansorcier;1;1;186;-damagePercent;5;400;0;0;1;0;14.289999961853027;A;C;2;0;I
+2234;Mansorcier;1;1;171;-criticalHit;-1;20;0;0;1;0;14.289999961853027;A;C;2;0;I
+2234;Mansorcier;1;1;179;-healBonus;-1;200;0;0;1;0;14.289999961853027;A;C;2;0;I
+2234;Mansorcier;1;1;145;-allDamageBonus;5;200;0;0;1;0;14.289999961853027;A;C;2;0;I
+2234;Mansorcier;1;1;116;-range;-1;6;0;0;1;0;14.289999961853027;A;C;2;0;I
+2235;Mansolotage;1;0;97;;1;51;60;0;0;0;0.0;A;P;1;0;I
+2235;Mansolotage;1;0;6;;-1;1;0;0;0;0;0.0;A;P;1;0;I
+2235;Mansolotage;1;1;97;;1;61;70;0;0;0;0.0;A;P;1;0;I
+2235;Mansolotage;1;1;6;;-1;1;0;0;0;0;0.0;A;P;1;0;I
+2236;Mansogrenu;1;0;91;;3;46;55;0;0;0;0.0;A;C;2;0;I
+2236;Mansogrenu;1;1;91;;3;56;65;0;0;0;0.0;A;C;2;0;I
+2237;Mansoldat;1;0;1020;;-1;200;0;0;2;0;0.0;g,C;P;1;0;I
+2237;Mansoldat;1;0;8;;-1;0;0;0;0;0;0.0;g;P;1;0;I
+2237;Mansoldat;1;1;1020;;-1;250;0;0;2;0;0.0;g,C;P;1;0;I
+2237;Mansoldat;1;1;8;;-1;0;0;0;0;0;0.0;g;P;1;0;I
+2238;Mansolex;1;0;99;;2;41;50;0;0;0;0.0;A;P;1;0;I
+2238;Mansolex;1;0;77;;-1;2;0;0;0;0;0.0;A;P;1;0;I
+2238;Mansolex;1;1;99;;2;51;60;0;0;0;0.0;A;P;1;0;I
+2238;Mansolex;1;1;77;;-1;4;0;0;0;0;0.0;A;P;1;0;I
+2239;Mansoviétik;1;0;128;+movementPoints;-1;2;0;0;1;0;25.0;a;C;4;0;I
+2239;Mansoviétik;1;0;115;+criticalHit;-1;20;0;0;1;0;25.0;a;C;4;0;I
+2239;Mansoviétik;1;0;112;+allDamageBonus;5;50;0;0;1;0;25.0;a;C;4;0;I
+2239;Mansoviétik;1;0;178;+healBonus;-1;100;0;0;1;0;25.0;a;C;4;0;I
+2239;Mansoviétik;1;1;128;+movementPoints;-1;3;0;0;1;0;25.0;a;C;4;0;I
+2239;Mansoviétik;1;1;115;+criticalHit;-1;30;0;0;1;0;25.0;a;C;4;0;I
+2239;Mansoviétik;1;1;112;+allDamageBonus;5;60;0;0;1;0;25.0;a;C;4;0;I
+2239;Mansoviétik;1;1;178;+healBonus;-1;120;0;0;1;0;25.0;a;C;4;0;I
+2240;Mansovegarde;1;0;780;;-1;10;0;0;0;0;0.0;a,A;P;1;0;I
+2240;Mansovegarde;1;0;79;;-1;2;1;50;1;0;0.0;a;P;1;0;D
+2240;Mansovegarde;1;1;780;;-1;20;0;0;0;0;0.0;a,A;P;1;0;I
+2240;Mansovegarde;1;1;79;;-1;4;2;50;1;0;0.0;a;P;1;0;D
+2241;Mansoron;1;0;100;;0;36;45;0;0;0;0.0;A;P;1;0;I
+2241;Mansoron;1;0;8;;-1;0;0;0;0;0;0.0;A;P;1;0;I
+2241;Mansoron;1;0;950;/fakeSkillForStates;-1;0;0;7;1;0;0.0;A;P;1;0;I
+2241;Mansoron;1;1;100;;0;46;55;0;0;0;0.0;A;P;1;0;I
+2241;Mansoron;1;1;8;;-1;0;0;0;0;0;0.0;A;P;1;0;I
+2241;Mansoron;1;1;950;/fakeSkillForStates;-1;0;0;7;1;0;0.0;A;P;1;0;I
+2242;Mansolfatare;1;0;4;;-1;5;0;0;1;0;0.0;a,A;P;1;0;I
+2242;Mansolfatare;1;0;99;;2;31;35;0;0;0;0.0;A;X;1;0;I
+2242;Mansolfatare;1;1;4;;-1;5;0;0;1;0;0.0;a,A;P;1;0;I
+2242;Mansolfatare;1;1;99;;2;41;45;0;0;0;0.0;A;X;1;0;I
+2243;Mansoja;1;0;79;;-1;2;1;50;1;0;0.0;a;X;1;0;D
+2243;Mansoja;1;0;112;+allDamageBonus;5;51;60;0;2;0;0.0;a;X;1;0;I
+2243;Mansoja;1;1;79;;-1;4;2;50;1;0;0.0;a;X;1;0;D
+2243;Mansoja;1;1;112;+allDamageBonus;5;61;70;0;2;0;0.0;a;X;1;0;I
+2244;Châtaigne glacée;1;0;98;;4;26;35;0;0;0;0.0;A;P;1;0;I
+2244;Châtaigne glacée;1;0;8;;-1;0;0;0;0;0;0.0;A;P;1;0;I
+2244;Châtaigne glacée;1;1;98;;4;36;45;0;0;0;0.0;A;P;1;0;I
+2244;Châtaigne glacée;1;1;8;;-1;0;0;0;0;0;0.0;A;P;1;0;I
+2245;Propulsogland;1;0;99;;2;21;30;0;0;0;0.0;A;P;1;0;I
+2245;Propulsogland;1;0;5;;-1;3;0;0;0;0;0.0;A;P;1;0;I
+2245;Propulsogland;1;1;99;;2;31;40;0;0;0;0.0;A;P;1;0;I
+2245;Propulsogland;1;1;5;;-1;3;0;0;0;0;0.0;A;P;1;0;I
+2246;Equilibrogland;1;0;77;;-1;2;0;0;0;0;0.0;A;X;1;0;I
+2246;Equilibrogland;1;0;5;;-1;4;0;0;0;0;0.0;A;X;1;0;I
+2246;Equilibrogland;1;1;77;;-1;4;0;0;0;0;0.0;A;X;1;0;I
+2246;Equilibrogland;1;1;5;;-1;4;0;0;0;0;0.0;A;X;1;0;I
+2247;Griffemouth;1;0;97;;1;36;45;0;0;0;0.0;A;P;1;0;I
+2247;Griffemouth;1;0;215;-earthElementResistPercent;1;50;0;0;2;0;0.0;A;P;1;0;I
+2247;Griffemouth;1;1;97;;1;46;55;0;0;0;0.0;A;P;1;0;I
+2247;Griffemouth;1;1;215;-earthElementResistPercent;1;60;0;0;2;0;0.0;A;P;1;0;I
+2248;Ramolimouth;1;0;781;;-1;0;0;1;1;0;0.0;A;P;1;0;I
+2248;Ramolimouth;1;0;96;;3;16;25;0;0;0;0.0;A;P;1;0;I
+2248;Ramolimouth;1;1;781;;-1;0;0;1;1;0;0.0;A;P;1;0;I
+2248;Ramolimouth;1;1;96;;3;26;35;0;0;0;0.0;A;P;1;0;I
+2249;Hurlomouth;1;0;112;+allDamageBonus;5;51;60;0;2;0;0.0;a;C;2;0;I
+2249;Hurlomouth;1;1;112;+allDamageBonus;5;61;70;0;2;0;0.0;a;C;2;0;I
+2250;Miellat;1;0;776;-permanentDamagePercent;-1;10;0;0;1;0;0.0;A;P;1;0;I
+2250;Miellat;1;0;99;;2;71;80;0;0;0;0.0;A;P;1;0;I
+2250;Miellat;1;0;179;-healBonus;-1;500;0;0;1;0;0.0;A;P;1;0;I
+2250;Miellat;1;1;776;-permanentDamagePercent;-1;15;0;0;1;0;0.0;A;P;1;0;I
+2250;Miellat;1;1;99;;2;81;90;0;0;0;0.0;A;P;1;0;I
+2250;Miellat;1;1;179;-healBonus;-1;700;0;0;1;0;0.0;A;P;1;0;I
+2251;Nectar;1;0;108;;2;36;45;0;0;0;0.0;a;C;4;0;I
+2251;Nectar;1;1;108;;2;46;55;0;0;0;0.0;a;C;4;0;I
+2252;Pollen;1;0;792;;-1;2484;1;0;0;0;0.0;C;P;1;0;DCAC
+2253;Fructose;1;0;92;;1;86;95;0;0;0;0.0;A;T;1;0;I
+2253;Fructose;1;0;1079;-actionPoints;-1;4;0;0;1;0;0.0;A;T;1;0;I
+2253;Fructose;1;1;92;;1;96;105;0;0;0;0.0;A;T;1;0;I
+2253;Fructose;1;1;1079;-actionPoints;-1;6;0;0;1;0;0.0;A;T;1;0;I
+2254;Glucause perdue;1;0;91;;3;66;75;0;0;0;0.0;A;X;4;0;I
+2254;Glucause perdue;1;1;91;;3;76;85;0;0;0;0.0;A;X;4;0;I
+2255;Saccharose;1;0;792;;-1;2485;1;0;0;0;0.0;C;P;1;0;MPA
+2256;Butinage;1;0;93;;4;66;75;0;0;0;0.0;A;P;1;0;I
+2256;Butinage;1;0;950;/fakeSkillForStates;-1;0;0;7;1;0;0.0;A;P;1;0;I
+2256;Butinage;1;1;93;;4;76;85;0;0;0;0.0;A;P;1;0;I
+2256;Butinage;1;1;950;/fakeSkillForStates;-1;0;0;7;1;0;0.0;A;P;1;0;I
+2257;Trophallaxie;1;0;77;;-1;4;0;0;0;0;0.0;A;X;1;0;I
+2257;Trophallaxie;1;1;77;;-1;5;0;0;0;0;0.0;A;X;1;0;I
+2258;Propolis;1;0;112;+allDamageBonus;5;100;0;0;1;0;0.0;C;P;1;0;DR
+2258;Propolis;1;1;112;+allDamageBonus;5;120;0;0;1;0;0.0;C;P;1;0;DR
+2259;Gloursondulation;1;0;93;;4;91;100;0;0;0;0.0;A;P;1;0;I
+2259;Gloursondulation;1;0;1023;;-1;0;0;0;0;0;0.0;A;P;1;0;I
+2259;Gloursondulation;1;1;93;;4;111;120;0;0;0;0.0;A;P;1;0;I
+2259;Gloursondulation;1;1;1023;;-1;0;0;0;0;0;0.0;A;P;1;0;I
+2260;Gloursombre;1;0;275;;3;10;0;0;0;0;0.0;A;P;1;0;I
+2260;Gloursombre;1;1;275;;3;13;0;0;0;0;0.0;A;P;1;0;I
+2261;Rattrapage;1;0;950;/fakeSkillForStates;-1;0;0;63;1;0;0.0;a;A;1;0;I
+2261;Rattrapage;1;0;792;;-1;2515;1;0;0;0;0.0;a;C;63;0;CT
+2261;Rattrapage;1;0;753;+tackleBlock;-1;100;0;0;1;0;0.0;a;C;63;0;I
+2262;Crapoute;1;0;92;;1;61;80;0;0;0;0.0;A;X;1;0;I
+2262;Crapoute;1;0;1079;-actionPoints;-1;2;0;0;1;0;0.0;A;X;1;0;I
+2262;Crapoute;1;1;92;;1;81;100;0;0;0;0.0;A;X;1;0;I
+2262;Crapoute;1;1;1079;-actionPoints;-1;4;0;0;1;0;0.0;A;X;1;0;I
+2263;Crapitulation;1;0;108;;2;41;60;0;0;0;0.0;g;P;1;0;I
+2263;Crapitulation;1;0;128;+movementPoints;-1;2;0;0;3;0;0.0;g;P;1;0;I
+2263;Crapitulation;1;0;112;+allDamageBonus;5;100;0;0;3;0;0.0;g;P;1;0;I
+2263;Crapitulation;1;0;6;;-1;8;0;0;0;0;0.0;g;P;1;0;I
+2263;Crapitulation;1;1;108;;2;61;80;0;0;0;0.0;g;P;1;0;I
+2263;Crapitulation;1;1;128;+movementPoints;-1;4;0;0;3;0;0.0;g;P;1;0;I
+2263;Crapitulation;1;1;112;+allDamageBonus;5;120;0;0;3;0;0.0;g;P;1;0;I
+2263;Crapitulation;1;1;6;;-1;8;0;0;0;0;0.0;g;P;1;0;I
+2264;Crapture;1;0;96;;3;41;60;0;0;3;0.0;A;P;1;0;I
+2264;Crapture;1;0;6;;-1;8;0;0;0;0;0.0;A;P;1;0;I
+2264;Crapture;1;1;96;;3;61;80;0;0;3;0.0;A;P;1;0;I
+2264;Crapture;1;1;6;;-1;8;0;0;0;0;0.0;A;P;1;0;I
+2265;Prothon;1;0;98;;4;71;80;0;0;0;0.0;A;P;1;0;I
+2265;Prothon;1;0;950;/fakeSkillForStates;-1;0;0;42;1;0;0.0;A;P;1;0;I
+2265;Prothon;1;1;98;;4;81;90;0;0;0;0.0;A;P;1;0;I
+2265;Prothon;1;1;950;/fakeSkillForStates;-1;0;0;42;1;0;0.0;A;P;1;0;I
+2266;Daimocritique;1;0;780;;-1;10;0;0;0;0;0.0;A;P;1;0;I
+2267;Neuthron;1;0;112;+allDamageBonus;5;200;0;0;4;0;0.0;E74,g;P;1;0;I
+2267;Neuthron;1;0;792;;-1;2600;1;0;2;0;0.0;E74,g;P;1;0;X
+2267;Neuthron;1;1;112;+allDamageBonus;5;240;0;0;4;0;0.0;E74,g;P;1;0;I
+2267;Neuthron;1;1;792;;-1;2600;1;0;2;0;0.0;E74,g;P;1;0;X
+2268;Duslipe;1;0;776;-permanentDamagePercent;-1;20;0;0;1;0;0.0;A;P;1;0;I
+2268;Duslipe;1;0;96;;3;51;70;0;0;0;0.0;A;P;1;0;I
+2268;Duslipe;1;1;776;-permanentDamagePercent;-1;30;0;0;1;0;0.0;A;P;1;0;I
+2268;Duslipe;1;1;96;;3;71;90;0;0;0;0.0;A;P;1;0;I
+2269;Démère;1;0;79;;-1;2;1;50;2;0;0.0;a;P;1;0;D
+2269;Démère;1;1;79;;-1;4;2;50;2;0;0.0;a;P;1;0;D
+2270;Dépère;1;0;4;;-1;6;0;0;0;0;0.0;a,A;P;1;0;I
+2270;Dépère;1;0;108;;2;31;50;0;0;0;0.0;a;X;1;0;I
+2270;Dépère;1;1;4;;-1;6;0;0;0;0;0.0;a,A;P;1;0;I
+2270;Dépère;1;1;108;;2;51;70;0;0;0;0.0;a;X;1;0;I
+2271;Fumisterie;1;0;100;;0;61;70;0;0;0;0.0;A;P;1;0;I
+2271;Fumisterie;1;0;754;-tackleEvade;-1;100;0;0;1;0;0.0;A;P;1;0;I
+2271;Fumisterie;1;1;100;;0;71;80;0;0;0;0.0;A;P;1;0;I
+2271;Fumisterie;1;1;754;-tackleEvade;-1;120;0;0;1;0;0.0;A;P;1;0;I
+2272;Fumigène;1;0;781;;-1;0;0;1;2;0;0.0;A;P;1;0;I
+2273;Fumoir;1;0;97;;1;41;50;0;0;0;0.0;A;P;1;0;I
+2273;Fumoir;1;0;320;;-1;2;0;0;4;0;0.0;A;P;1;0;I
+2273;Fumoir;1;1;97;;1;51;60;0;0;0;0.0;A;P;1;0;I
+2273;Fumoir;1;1;320;;-1;4;0;0;4;0;0.0;A;P;1;0;I
+2274;Soufre hance;1;0;93;;4;46;55;0;0;0;0.0;A;L;2;0;I
+2274;Soufre hance;1;1;93;;4;56;65;0;0;0;0.0;A;L;2;0;I
+2275;Soufre douleur;1;0;792;;-1;2599;1;0;1;0;0.0;C;P;1;0;D
+2276;Soufre latté;1;0;99;;2;31;40;0;0;0;0.0;A;P;1;0;I
+2276;Soufre latté;1;0;77;;-1;3;0;0;0;0;0.0;A;P;1;0;I
+2276;Soufre latté;1;1;99;;2;41;50;0;0;0;0.0;A;P;1;0;I
+2276;Soufre latté;1;1;77;;-1;3;0;0;0;0;0.0;A;P;1;0;I
+2292;Boulay;1;0;99;;2;61;100;0;0;0;0.0;A;P;1;0;I
+2292;Boulay;1;0;115;+criticalHit;-1;10;0;0;3;0;0.0;C;P;1;0;I
+2292;Boulay;1;1;99;;2;101;140;0;0;0;0.0;A;P;1;0;I
+2292;Boulay;1;1;115;+criticalHit;-1;10;0;0;6;0;0.0;C;P;1;0;I
+2293;Bouhay;1;0;108;;2;51;70;0;0;0;0.0;a;X;1;0;APA
+2293;Bouhay;1;0;108;;2;51;70;0;0;0;0.0;a;X;1;0;MPA
+2293;Bouhay;1;1;108;;2;71;90;0;0;0;0.0;a;X;1;0;APA
+2293;Bouhay;1;1;108;;2;71;90;0;0;0;0.0;a;X;1;0;MPA
+2294;Bertha;1;0;181;;-1;2950;1;0;0;0;0.0;A;P;1;0;I
+2295;Roce;1;0;276;;1;20;0;0;0;0;0.0;a,A,f2950;T;1;0;I
+2295;Roce;1;0;169;-movementPoints;-1;63;0;0;1;0;0.0;a,A,f2950;T;1;0;I
+2295;Roce;1;0;950;/fakeSkillForStates;-1;0;0;7;1;0;0.0;a,A,f2950;T;1;0;I
+2295;Roce;1;1;276;;1;24;0;0;0;0;0.0;a,A,f2950;T;1;0;I
+2295;Roce;1;1;169;-movementPoints;-1;63;0;0;1;0;0.0;a,A,f2950;T;1;0;I
+2295;Roce;1;1;950;/fakeSkillForStates;-1;0;0;7;1;0;0.0;a,A,f2950;T;1;0;I
+2296;Hardé;1;0;179;-healBonus;-1;1000;0;0;1;0;0.0;A;C;4;0;I
+2296;Hardé;1;0;776;-permanentDamagePercent;-1;20;0;0;1;0;0.0;A;C;4;0;I
+2296;Hardé;1;1;179;-healBonus;-1;1500;0;0;2;0;0.0;A;C;4;0;I
+2296;Hardé;1;1;776;-permanentDamagePercent;-1;30;0;0;2;0;0.0;A;C;4;0;I
+2297;Hérissage;1;0;279;;0;10;0;0;0;0;0.0;a,A,f2950;X;1;0;I
+2297;Hérissage;1;0;8;;-1;0;0;0;0;0;0.0;A;P;1;0;I
+2297;Hérissage;1;1;279;;0;12;0;0;0;0;0.0;a,A,f2950;X;1;0;I
+2297;Hérissage;1;1;8;;-1;0;0;0;0;0;0.0;A;P;1;0;I
+2298;Mousse Haillon;1;0;91;;3;56;65;0;0;0;0.0;A;L;4;0;I
+2298;Mousse Haillon;1;1;91;;3;66;75;0;0;0;0.0;A;L;4;0;I
+2299;Tore tue;1;0;181;;-1;2955;1;0;0;0;0.0;A;P;1;0;I
+2300;Frère de la côte;1;0;108;;2;41;50;0;0;0;0.0;g;P;1;0;I
+2300;Frère de la côte;1;0;138;+damagePercent;5;150;0;0;1;0;0.0;g;P;1;0;I
+2300;Frère de la côte;1;1;108;;2;51;60;0;0;0;0.0;g;P;1;0;I
+2300;Frère de la côte;1;1;138;+damagePercent;5;200;0;0;1;0;0.0;g;P;1;0;I
+2301;Hissage;1;0;93;;4;66;95;0;0;0;0.0;A;L;2;0;I
+2301;Hissage;1;0;268;agility;-1;100;0;0;4;0;0.0;A;L;2;0;I
+2301;Hissage;1;1;93;;4;96;125;0;0;0;0.0;A;L;2;0;I
+2301;Hissage;1;1;268;agility;-1;120;0;0;4;0;0.0;A;L;2;0;I
+2302;Hure;1;0;786;;-1;0;0;100;2;0;0.0;A;P;1;0;D
+2302;Hure;1;1;786;;-1;0;0;100;4;0;0.0;A;P;1;0;D
+2303;Homiseur;1;0;1133;;2;1;3;0;3;0;0.0;A;P;1;0;TE
+2303;Homiseur;1;1;1133;;2;1;6;0;3;0;0.0;A;P;1;0;TE
+2304;Cédoine;1;0;100;;0;76;105;0;0;0;0.0;A;L;3;0;I
+2304;Cédoine;1;1;100;;0;106;135;0;0;0;0.0;A;L;3;0;I
+2305;Boule;1;0;792;;-1;2598;1;0;0;0;0.0;c,a;X;1;0;D
+2306;Kake;1;0;96;;3;41;60;0;0;0;0.0;A;P;1;0;I
+2306;Kake;1;0;5;;-1;4;0;0;0;0;0.0;A;P;1;0;I
+2306;Kake;1;1;96;;3;61;80;0;0;0;0.0;A;P;1;0;I
+2306;Kake;1;1;5;;-1;4;0;0;0;0;0.0;A;P;1;0;I
+2307;Barre barre;1;0;91;;3;71;90;0;0;0;0.0;A;L;3;0;I
+2307;Barre barre;1;1;91;;3;91;110;0;0;0;0.0;A;L;3;0;I
+2308;Barre Hikade;1;0;117;+range;-1;4;0;0;3;0;0.0;a;C;3;0;I
+2308;Barre Hikade;1;0;116;-range;-1;4;0;0;2;0;0.0;A;C;3;0;I
+2308;Barre Hikade;1;1;117;+range;-1;8;0;0;3;0;0.0;a;C;3;0;I
+2308;Barre Hikade;1;1;116;-range;-1;8;0;0;2;0;0.0;A;C;3;0;I
+2309;Barre botage;1;0;108;;2;71;90;0;0;2;0.0;a;P;1;0;I
+2309;Barre botage;1;0;112;+allDamageBonus;5;100;0;0;3;2;0.0;a;P;1;0;I
+2309;Barre botage;1;1;108;;2;91;110;0;0;2;0.0;a;P;1;0;I
+2309;Barre botage;1;1;112;+allDamageBonus;5;120;0;0;3;2;0.0;a;P;1;0;I
+2310;Pyro;1;0;99;;2;26;35;0;0;0;0.0;A;P;1;0;TB
+2310;Pyro;1;1;99;;2;36;45;0;0;0;0.0;A;P;1;0;TB
+2311;Braise;1;0;792;;-1;2530;1;5;0;0;0.0;C;P;1;0;DM
+2312;Charbon;1;0;97;;1;46;55;0;0;0;0.0;A;P;1;0;I
+2312;Charbon;1;0;145;-allDamageBonus;5;200;0;0;1;0;0.0;A;P;1;0;I
+2312;Charbon;1;1;97;;1;56;65;0;0;0;0.0;A;P;1;0;I
+2312;Charbon;1;1;145;-allDamageBonus;5;240;0;0;1;0;0.0;A;P;1;0;I
+2313;Carnage;1;0;93;;4;66;75;0;0;0;0.0;A;L;3;0;I
+2313;Carnage;1;0;950;/fakeSkillForStates;-1;0;0;42;1;0;0.0;A;L;3;0;I
+2313;Carnage;1;1;93;;4;76;85;0;0;0;0.0;A;L;3;0;I
+2313;Carnage;1;1;950;/fakeSkillForStates;-1;0;0;42;1;0;0.0;A;L;3;0;I
+2314;Toxin;1;0;108;;2;500;0;0;0;0;0.0;C;P;1;0;CT
+2314;Toxin;1;1;108;;2;700;0;0;0;0;0.0;C;P;1;0;CT
+2315;Symbiote;1;0;765;;-1;0;0;0;1;0;0.0;a;C;63;0;D
+2316;Glouton;1;0;93;;4;66;75;0;0;0;0.0;A;P;1;0;I
+2316;Glouton;1;0;6;;-1;4;0;0;0;0;0.0;A;P;1;0;I
+2316;Glouton;1;1;93;;4;76;85;0;0;0;0.0;A;P;1;0;I
+2316;Glouton;1;1;6;;-1;4;0;0;0;0;0.0;A;P;1;0;I
+2317;Griffemort;1;0;275;;3;20;0;0;0;0;0.0;A;P;1;0;I
+2317;Griffemort;1;1;275;;3;25;0;0;0;0;0.0;A;P;1;0;I
+2318;Mantium;1;0;81;;5;150;0;0;0;0;0.0;C;P;1;0;D
+2318;Mantium;1;1;81;;5;200;0;0;0;0;0.0;C;P;1;0;D
+2319;Acrobatie;1;0;99;;2;76;85;0;0;0;0.0;A;P;1;0;I
+2319;Acrobatie;1;0;8;;-1;0;0;0;0;0;0.0;A;P;1;0;I
+2319;Acrobatie;1;1;99;;2;86;95;0;0;0;0.0;A;P;1;0;I
+2319;Acrobatie;1;1;8;;-1;0;0;0;0;0;0.0;A;P;1;0;I
+2320;Ombre;1;0;97;;1;46;55;0;0;0;0.0;A;P;1;0;I
+2320;Ombre;1;0;320;;-1;4;0;0;2;0;0.0;A;P;1;0;I
+2320;Ombre;1;1;97;;1;56;65;0;0;0;0.0;A;P;1;0;I
+2320;Ombre;1;1;320;;-1;6;0;0;2;0;0.0;A;P;1;0;I
+2321;Fugue;1;0;792;;-1;2420;1;0;0;0;0.0;C;P;1;0;D
+2321;Fugue;1;0;9;;-1;100;1;0;1;0;0.0;C;P;1;0;D
+2349;Nombre de La Bête;1;0;792;;-1;2350;1;1;1;0;0.0;A;P;1;0;TB
+2349;Nombre de La Bête;2;0;792;;-1;2350;2;1;1;0;0.0;A;P;1;0;TB
+2349;Nombre de La Bête;3;0;792;;-1;2350;3;1;1;0;0.0;A;P;1;0;TB
+2349;Nombre de La Bête;4;0;792;;-1;2350;4;1;1;0;0.0;A;P;1;0;TB
+2349;Nombre de La Bête;5;0;792;;-1;2350;5;1;1;0;0.0;A;P;1;0;TB
+2351;La Belle;1;0;792;;-1;2352;1;0;1;0;0.0;A;P;1;0;TE
+2351;La Belle;2;0;792;;-1;2352;2;0;1;0;0.0;A;P;1;0;TE
+2351;La Belle;3;0;792;;-1;2352;3;0;1;0;0.0;A;P;1;0;TE
+2351;La Belle;4;0;792;;-1;2352;4;0;1;0;0.0;A;P;1;0;TE
+2351;La Belle;5;0;792;;-1;2352;5;0;1;0;0.0;A;P;1;0;TE
+2353;Gévaudan;1;0;96;;3;21;30;0;0;0;0.0;A;P;1;0;I
+2353;Gévaudan;1;1;96;;3;35;0;0;0;0;0.0;A;P;1;0;I
+2353;Gévaudan;2;0;96;;3;21;30;0;0;0;0.0;A;P;1;0;I
+2353;Gévaudan;2;1;96;;3;35;0;0;0;0;0.0;A;P;1;0;I
+2353;Gévaudan;3;0;96;;3;21;30;0;0;0;0.0;A;P;1;0;I
+2353;Gévaudan;3;1;96;;3;35;0;0;0;0;0.0;A;P;1;0;I
+2353;Gévaudan;4;0;96;;3;21;30;0;0;0;0.0;A;P;1;0;I
+2353;Gévaudan;4;1;96;;3;35;0;0;0;0;0.0;A;P;1;0;I
+2353;Gévaudan;5;0;96;;3;21;30;0;0;0;0.0;A;P;1;0;I
+2353;Gévaudan;5;1;96;;3;35;0;0;0;0;0.0;A;P;1;0;I
+2354;Rave;1;0;132;;-1;0;0;0;0;0;0.0;C;P;1;0;I
+2354;Rave;2;0;132;;-1;0;0;0;0;0;0.0;C;P;1;0;I
+2354;Rave;3;0;132;;-1;0;0;0;0;0;0.0;C;P;1;0;I
+2354;Rave;4;0;132;;-1;0;0;0;0;0;0.0;C;P;1;0;I
+2354;Rave;5;0;132;;-1;0;0;0;0;0;0.0;C;P;1;0;I
+2355;Aléamouth;1;0;181;;-1;2850;1;0;0;0;25.0;A;P;1;0;I
+2355;Aléamouth;1;0;181;;-1;2851;1;0;0;0;25.0;A;P;1;0;I
+2355;Aléamouth;1;0;181;;-1;2852;1;0;0;0;25.0;A;P;1;0;I
+2355;Aléamouth;1;0;181;;-1;2853;1;0;0;0;25.0;A;P;1;0;I
+2355;Aléamouth;1;0;1160;;-1;32603;1;0;0;0;0.0;i,P,U;A;1;0;I
+2355;Aléamouth;2;0;181;;-1;2850;2;0;0;0;25.0;A;P;1;0;I
+2355;Aléamouth;2;0;181;;-1;2851;2;0;0;0;25.0;A;P;1;0;I
+2355;Aléamouth;2;0;181;;-1;2852;2;0;0;0;25.0;A;P;1;0;I
+2355;Aléamouth;2;0;181;;-1;2853;2;0;0;0;25.0;A;P;1;0;I
+2355;Aléamouth;2;0;1160;;-1;32603;1;0;0;0;0.0;i,P,U;A;1;0;I
+2355;Aléamouth;3;0;181;;-1;2850;3;0;0;0;25.0;A;P;1;0;I
+2355;Aléamouth;3;0;181;;-1;2851;3;0;0;0;25.0;A;P;1;0;I
+2355;Aléamouth;3;0;181;;-1;2852;3;0;0;0;25.0;A;P;1;0;I
+2355;Aléamouth;3;0;181;;-1;2853;3;0;0;0;25.0;A;P;1;0;I
+2355;Aléamouth;3;0;1160;;-1;32603;1;0;0;0;0.0;i,P,U;A;1;0;I
+2355;Aléamouth;4;0;181;;-1;2850;4;0;0;0;25.0;A;P;1;0;I
+2355;Aléamouth;4;0;181;;-1;2851;4;0;0;0;25.0;A;P;1;0;I
+2355;Aléamouth;4;0;181;;-1;2852;4;0;0;0;25.0;A;P;1;0;I
+2355;Aléamouth;4;0;181;;-1;2853;4;0;0;0;25.0;A;P;1;0;I
+2355;Aléamouth;4;0;1160;;-1;32603;1;0;0;0;0.0;i,P,U;A;1;0;I
+2355;Aléamouth;5;0;181;;-1;2850;5;0;0;0;25.0;A;P;1;0;I
+2355;Aléamouth;5;0;181;;-1;2851;5;0;0;0;25.0;A;P;1;0;I
+2355;Aléamouth;5;0;181;;-1;2852;5;0;0;0;25.0;A;P;1;0;I
+2355;Aléamouth;5;0;181;;-1;2853;5;0;0;0;25.0;A;P;1;0;I
+2357;Pincette;1;0;98;;4;26;35;0;0;0;0.0;A;P;1;0;I
+2357;Pincette;1;0;1079;-actionPoints;-1;1;0;0;1;0;0.0;A;P;1;0;I
+2357;Pincette;1;1;98;;4;51;70;0;0;0;0.0;A;P;1;0;I
+2357;Pincette;1;1;1079;-actionPoints;-1;2;0;0;1;0;0.0;A;P;1;0;I
+2358;Sucette;1;0;96;;3;16;20;0;0;0;0.0;A;P;1;0;I
+2358;Sucette;1;0;320;;-1;2;0;0;2;0;0.0;A;P;1;0;I
+2358;Sucette;1;1;96;;3;31;40;0;0;0;0.0;A;P;1;0;I
+2358;Sucette;1;1;320;;-1;4;0;0;2;0;0.0;A;P;1;0;I
+2359;Briquette;1;0;242;+airElementReduction;4;101;150;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;1;0;241;+waterElementReduction;3;101;150;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;1;0;243;+fireElementReduction;2;101;150;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;1;0;240;+earthElementReduction;1;101;150;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;1;0;244;+neutralElementReduction;0;101;150;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;1;1;242;+airElementReduction;4;201;300;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;1;1;241;+waterElementReduction;3;201;300;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;1;1;243;+fireElementReduction;2;201;300;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;1;1;240;+earthElementReduction;1;201;300;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;1;1;244;+neutralElementReduction;0;201;300;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;2;0;242;+airElementReduction;4;101;150;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;2;0;241;+waterElementReduction;3;101;150;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;2;0;243;+fireElementReduction;2;101;150;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;2;0;240;+earthElementReduction;1;101;150;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;2;0;244;+neutralElementReduction;0;101;150;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;2;1;242;+airElementReduction;4;201;300;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;2;1;241;+waterElementReduction;3;201;300;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;2;1;243;+fireElementReduction;2;201;300;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;2;1;240;+earthElementReduction;1;201;300;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;2;1;244;+neutralElementReduction;0;201;300;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;3;0;242;+airElementReduction;4;101;150;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;3;0;241;+waterElementReduction;3;101;150;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;3;0;243;+fireElementReduction;2;101;150;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;3;0;240;+earthElementReduction;1;101;150;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;3;0;244;+neutralElementReduction;0;101;150;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;3;1;242;+airElementReduction;4;201;300;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;3;1;241;+waterElementReduction;3;201;300;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;3;1;243;+fireElementReduction;2;201;300;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;3;1;240;+earthElementReduction;1;201;300;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;3;1;244;+neutralElementReduction;0;201;300;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;4;0;242;+airElementReduction;4;101;150;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;4;0;241;+waterElementReduction;3;101;150;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;4;0;243;+fireElementReduction;2;101;150;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;4;0;240;+earthElementReduction;1;101;150;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;4;0;244;+neutralElementReduction;0;101;150;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;4;1;242;+airElementReduction;4;201;300;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;4;1;241;+waterElementReduction;3;201;300;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;4;1;243;+fireElementReduction;2;201;300;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;4;1;240;+earthElementReduction;1;201;300;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;4;1;244;+neutralElementReduction;0;201;300;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;5;0;242;+airElementReduction;4;101;150;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;5;0;241;+waterElementReduction;3;101;150;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;5;0;243;+fireElementReduction;2;101;150;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;5;0;240;+earthElementReduction;1;101;150;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;5;0;244;+neutralElementReduction;0;101;150;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;5;1;242;+airElementReduction;4;201;300;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;5;1;241;+waterElementReduction;3;201;300;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;5;1;243;+fireElementReduction;2;201;300;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;5;1;240;+earthElementReduction;1;201;300;0;2;0;20.0;g;X;1;0;I
+2359;Briquette;5;1;244;+neutralElementReduction;0;201;300;0;2;0;20.0;g;X;1;0;I
+2360;Koudbec;1;0;97;;1;31;40;0;0;0;0.0;A;P;1;0;I
+2360;Koudbec;1;0;112;+allDamageBonus;5;26;35;0;3;0;0.0;C;P;1;0;I
+2360;Koudbec;1;1;97;;1;61;80;0;0;0;0.0;A;P;1;0;I
+2360;Koudbec;1;1;112;+allDamageBonus;5;51;70;0;3;0;0.0;C;P;1;0;I
+2361;Convoitise;1;0;6;;-1;4;0;0;0;0;0.0;A;P;1;0;I
+2362;Enthousiasme;1;0;128;+movementPoints;-1;2;0;0;2;0;0.0;a;X;1;0;I
+2362;Enthousiasme;1;1;128;+movementPoints;-1;4;0;0;2;0;0.0;a;X;1;0;I
+2363;Canine putride;1;0;99;;2;16;25;0;0;0;0.0;A;P;1;0;I
+2363;Canine putride;1;0;99;;2;6;10;0;1;0;0.0;A;P;1;0;D
+2363;Canine putride;1;1;99;;2;26;35;0;0;0;0.0;A;P;1;0;I
+2363;Canine putride;1;1;99;;2;16;20;0;1;0;0.0;A;P;1;0;D
+2364;Mousse tache;1;0;92;;1;21;30;0;0;0;0.0;A;P;1;0;I
+2364;Mousse tache;1;1;92;;1;31;40;0;0;0;0.0;A;P;1;0;I
+2365;Coussinet protecteur;1;0;107;weaponDamagePercent;-1;8;12;0;1;0;0.0;C;P;1;0;D
+2365;Coussinet protecteur;1;1;107;weaponDamagePercent;-1;18;22;0;1;0;0.0;C;P;1;0;D
+2366;Ratissage;1;0;96;;3;16;25;0;0;0;0.0;A;X;1;0;I
+2366;Ratissage;1;0;108;;2;16;25;0;0;0;0.0;g;X;1;0;I
+2366;Ratissage;1;1;96;;3;31;50;0;0;0;0.0;A;X;1;0;I
+2366;Ratissage;1;1;108;;2;31;50;0;0;0;0.0;g;X;1;0;I
+2367;Rabot;1;0;1080;-movementPoints;-1;2;0;0;1;0;0.0;A;P;1;0;I
+2367;Rabot;1;0;6;;-1;4;0;0;0;0;0.0;A;P;1;0;I
+2367;Rabot;1;1;1080;-movementPoints;-1;4;0;0;1;0;0.0;A;P;1;0;I
+2367;Rabot;1;1;6;;-1;4;0;0;0;0;0.0;A;P;1;0;I
+2368;Racolage;1;0;117;+range;-1;3;0;0;2;0;0.0;a;X;1;0;I
+2368;Racolage;1;0;115;+criticalHit;-1;50;0;0;2;0;0.0;a;X;1;0;I
+2368;Racolage;1;1;117;+range;-1;6;0;0;3;0;0.0;a;X;1;0;I
+2368;Racolage;1;1;115;+criticalHit;-1;50;0;0;3;0;0.0;a;X;1;0;I
+2375;Qui rit;1;0;4;;-1;15;0;0;1;0;0.0;a,A;P;1;0;I
+2375;Qui rit;1;0;98;;4;71;140;0;0;0;0.0;A;X;1;0;I
+2375;Qui rit;1;0;5;;-1;4;0;0;0;0;0.0;A;X;1;0;I
+2375;Qui rit;1;1;4;;-1;15;0;0;1;0;0.0;a,A;P;1;0;I
+2375;Qui rit;1;1;98;;4;165;0;0;0;0;0.0;A;X;1;0;I
+2375;Qui rit;1;1;5;;-1;4;0;0;0;0;0.0;A;X;1;0;I
+2376;Qui pète;1;0;181;;-1;2923;1;0;0;0;0.0;a,A;P;1;0;I
+2376;Qui pète;1;1;181;;-1;2923;1;0;0;0;0.0;a,A;P;1;0;I
+2376;Qui pète;1;1;108;;2;101;150;0;0;0;0.0;C;P;1;0;I
+2377;Littérature;1;0;107;weaponDamagePercent;-1;400;0;0;0;0;0.0;C;P;1;0;D
+2377;Littérature;1;1;107;weaponDamagePercent;-1;400;0;0;0;0;0.0;C;P;1;0;D
+2415;Graine de Dremoan;1;0;405;;-1;2971;1;0;0;0;33.33000183105469;A,E74,g;P;1;0;I
+2415;Graine de Dremoan;1;0;405;;-1;2971;2;0;0;0;33.33000183105469;A,E74,g;P;1;0;I
+2415;Graine de Dremoan;1;0;405;;-1;2971;3;0;0;0;33.33000183105469;A,E74,g;P;1;0;I
+2415;Graine de Dremoan;1;0;952;/fakeSkillForStates;-1;0;0;56;-1;0;0.0;C;P;1;0;I
+2416;Mains crochues;1;0;406;;-1;0;0;440;0;0;0.0;A;P;1;0;I
+2416;Mains crochues;1;0;91;;3;71;105;0;0;0;0.0;A;L;3;0;I
+2416;Mains crochues;1;0;1080;-movementPoints;-1;2;3;0;1;0;0.0;A;P;1;0;I
+2416;Mains crochues;1;0;950;/fakeSkillForStates;-1;0;0;40;2;0;0.0;A;L;3;0;I
+2416;Mains crochues;1;1;406;;-1;0;0;440;0;0;0.0;A;P;1;0;I
+2416;Mains crochues;1;1;91;;3;125;0;0;0;0;0.0;A;L;3;0;I
+2416;Mains crochues;1;1;1080;-movementPoints;-1;3;0;0;1;0;0.0;A;P;1;0;I
+2416;Mains crochues;1;1;950;/fakeSkillForStates;-1;0;0;40;2;0;0.0;A;L;3;0;I
+2417;Ronce de dépérissement;1;0;97;;1;71;90;0;4;0;0.0;A,E11;P;1;0;TB
+2417;Ronce de dépérissement;1;0;169;-movementPoints;-1;3;4;0;2;0;0.0;A,E11;P;1;0;I
+2417;Ronce de dépérissement;1;0;754;-tackleEvade;-1;50;0;0;2;0;0.0;A,E11;P;1;0;I
+2417;Ronce de dépérissement;1;0;755;-tackleBlock;-1;50;0;0;2;0;0.0;A,E11;P;1;0;I
+2417;Ronce de dépérissement;1;0;950;/fakeSkillForStates;-1;0;0;40;2;0;0.0;A,E11;P;1;0;I
+2417;Ronce de dépérissement;1;0;406;;-1;0;0;440;0;0;0.0;A,E11;P;1;0;I
+2418;Ronces de l'assassin;1;0;94;;2;176;350;0;0;0;0.0;l,m;P;1;0;I
+2418;Ronces de l'assassin;1;0;108;;2;251;500;0;2;0;0.0;C;P;1;0;TB
+2418;Ronces de l'assassin;1;1;94;;2;450;0;0;0;0;0.0;l,m;P;1;0;I
+2418;Ronces de l'assassin;1;1;108;;2;600;0;0;2;0;0.0;C;P;1;0;TB
+2419;Pourrissement accéléré;1;0;169;-movementPoints;-1;100;0;0;1;0;0.0;A;C;63;0;I
+2419;Pourrissement accéléré;1;0;950;/fakeSkillForStates;-1;0;0;7;1;0;0.0;A;A;1;0;I
+2419;Pourrissement accéléré;1;0;950;/fakeSkillForStates;-1;0;0;40;4;0;0.0;A;A;1;0;I
+2419;Pourrissement accéléré;1;0;950;/fakeSkillForStates;-1;0;0;74;3;0;0.0;J;A;1;0;I
+2419;Pourrissement accéléré;1;0;100;;0;90;0;0;0;1;0.0;A;C;63;0;I
+2421;Zombification putride;1;0;1034;;-1;50;0;0;0;0;0.0;a,A;A;1;0;I
+2421;Zombification putride;1;0;108;;2;50;0;0;0;0;0.0;C;P;1;0;I
+2427;Courant d'air;1;0;406;;-1;0;0;4;0;0;0.0;A;W;5;0;I
+2427;Courant d'air;1;0;98;;4;91;135;0;0;0;0.0;A;W;5;0;I
+2427;Courant d'air;1;0;116;-range;-1;3;0;0;2;0;0.0;A;W;5;0;I
+2427;Courant d'air;1;0;754;-tackleEvade;-1;20;0;0;2;0;0.0;A;W;5;0;I
+2427;Courant d'air;1;0;217;-airElementResistPercent;4;10;0;0;2;0;0.0;A;W;5;0;I
+2427;Courant d'air;1;1;406;;-1;0;0;4;0;0;0.0;A;W;5;0;I
+2427;Courant d'air;1;1;98;;4;180;0;0;0;0;0.0;A;W;5;0;I
+2427;Courant d'air;1;1;116;-range;-1;4;0;0;2;0;0.0;A;W;5;0;I
+2427;Courant d'air;1;1;754;-tackleEvade;-1;30;0;0;2;0;0.0;A;W;5;0;I
+2427;Courant d'air;1;1;217;-airElementResistPercent;4;15;0;0;2;0;0.0;A;W;5;0;I
+2428;Agitation moléculaire;1;0;406;;-1;0;0;4;0;0;0.0;A;P;1;0;I
+2428;Agitation moléculaire;1;0;406;;-1;0;0;4;2;0;0.0;A;P;1;0;TB
+2428;Agitation moléculaire;1;0;99;;2;126;175;0;0;0;0.0;A;P;1;0;I
+2428;Agitation moléculaire;1;0;99;;2;51;75;0;2;0;0.0;A;P;1;0;TB
+2428;Agitation moléculaire;1;0;218;-fireElementResistPercent;2;10;0;0;2;0;0.0;A;P;1;0;I
+2428;Agitation moléculaire;1;1;406;;-1;0;0;4;0;0;0.0;A;P;1;0;I
+2428;Agitation moléculaire;1;1;406;;-1;0;0;4;2;0;0.0;A;P;1;0;TB
+2428;Agitation moléculaire;1;1;99;;2;250;0;0;0;0;0.0;A;P;1;0;I
+2428;Agitation moléculaire;1;1;99;;2;100;0;0;2;0;0.0;A;P;1;0;TB
+2428;Agitation moléculaire;1;1;218;-fireElementResistPercent;2;15;0;0;2;0;0.0;A;P;1;0;I
+2429;Amende;1;0;951;/fakeSkillForStates;-1;0;0;218;0;0;0.0;C;P;1;0;I
+2429;Amende;1;0;132;;-1;0;0;0;0;0;0.0;A;C;63;0;I
+2429;Amende;1;0;95;;0;101;200;0;0;0;0.0;A;C;63;0;I
+2429;Amende;1;0;108;;2;201;300;0;0;0;0.0;g;C;63;0;I
+2429;Amende;1;1;951;/fakeSkillForStates;-1;0;0;218;0;0;0.0;C;P;1;0;I
+2429;Amende;1;1;132;;-1;0;0;0;0;0;0.0;A;C;63;0;I
+2429;Amende;1;1;95;;0;250;0;0;0;0;0.0;A;C;63;0;I
+2429;Amende;1;1;108;;2;400;0;0;0;0;0.0;g;C;63;0;I
+2430;Vibration moléculaire;1;0;406;;-1;0;0;4;0;0;0.0;S;P;1;0;I
+2430;Vibration moléculaire;1;0;8;;-1;0;0;0;0;0;0.0;S;P;1;0;I
+2430;Vibration moléculaire;1;0;94;;2;350;0;0;0;0;0.0;S;P;1;0;I
+2430;Vibration moléculaire;1;1;406;;-1;0;0;4;0;0;0.0;S;P;1;0;I
+2430;Vibration moléculaire;1;1;8;;-1;0;0;0;0;0;0.0;S;P;1;0;I
+2430;Vibration moléculaire;1;1;94;;2;525;0;0;0;0;0.0;S;P;1;0;I
+2436;Nettoyage;1;0;96;;3;8;10;0;0;0;0.0;A;P;1;0;I
+2436;Nettoyage;1;1;96;;3;11;0;0;0;0;0.0;A;P;1;0;I
+2436;Nettoyage;2;0;96;;3;8;10;0;0;0;0.0;A;P;1;0;I
+2436;Nettoyage;2;1;96;;3;11;0;0;0;0;0.0;A;P;1;0;I
+2436;Nettoyage;3;0;96;;3;8;10;0;0;0;0.0;A;P;1;0;I
+2436;Nettoyage;3;1;96;;3;11;0;0;0;0;0.0;A;P;1;0;I
+2436;Nettoyage;4;0;96;;3;8;10;0;0;0;0.0;A;P;1;0;I
+2436;Nettoyage;4;1;96;;3;11;0;0;0;0;0.0;A;P;1;0;I
+2436;Nettoyage;5;0;96;;3;7;9;0;0;0;0.0;A;P;1;0;I
+2436;Nettoyage;5;1;96;;3;11;0;0;0;0;0.0;A;P;1;0;I
+2437;Dégager le pont;1;0;91;;3;8;10;0;0;0;0.0;A;L;3;0;I
+2437;Dégager le pont;1;1;91;;3;11;0;0;0;0;0.0;A;L;3;0;I
+2437;Dégager le pont;2;0;91;;3;8;10;0;0;0;0.0;A;L;3;0;I
+2437;Dégager le pont;2;1;91;;3;11;0;0;0;0;0.0;A;L;3;0;I
+2437;Dégager le pont;3;0;91;;3;8;10;0;0;0;0.0;A;L;3;0;I
+2437;Dégager le pont;3;1;91;;3;11;0;0;0;0;0.0;A;L;3;0;I
+2437;Dégager le pont;4;0;91;;3;8;10;0;0;0;0.0;A;L;3;0;I
+2437;Dégager le pont;4;1;91;;3;11;0;0;0;0;0.0;A;L;3;0;I
+2437;Dégager le pont;5;0;91;;3;8;10;0;0;0;0.0;A;L;3;0;I
+2437;Dégager le pont;5;1;91;;3;11;0;0;0;0;0.0;A;L;3;0;I
+2438;Explosion astrubienne;1;0;99;;2;6;10;0;0;0;0.0;A,g;X;63;0;I
+2438;Explosion astrubienne;1;0;99;;2;6;10;0;0;0;0.0;A;X;63;0;I
+2438;Explosion astrubienne;1;0;99;;2;6;10;0;0;4;0.0;A,g;X;63;0;I
+2438;Explosion astrubienne;1;1;99;;2;11;0;0;0;0;0.0;A,g;X;63;0;I
+2438;Explosion astrubienne;1;1;99;;2;11;0;0;0;0;0.0;A;X;63;0;I
+2438;Explosion astrubienne;1;1;99;;2;11;0;0;0;4;0.0;A,g;X;63;0;I
+2438;Explosion astrubienne;2;0;99;;2;6;10;0;0;0;0.0;A,g;X;63;0;I
+2438;Explosion astrubienne;2;0;99;;2;6;10;0;0;0;0.0;A;X;63;0;I
+2438;Explosion astrubienne;2;0;99;;2;6;10;0;0;4;0.0;A,g;X;63;0;I
+2438;Explosion astrubienne;2;1;99;;2;11;0;0;0;0;0.0;A,g;X;63;0;I
+2438;Explosion astrubienne;2;1;99;;2;11;0;0;0;0;0.0;A;X;63;0;I
+2438;Explosion astrubienne;2;1;99;;2;11;0;0;0;4;0.0;A,g;X;63;0;I
+2438;Explosion astrubienne;3;0;99;;2;6;10;0;0;0;0.0;A,g;X;63;0;I
+2438;Explosion astrubienne;3;0;99;;2;6;10;0;0;0;0.0;A;X;63;0;I
+2438;Explosion astrubienne;3;0;99;;2;6;10;0;0;4;0.0;A,g;X;63;0;I
+2438;Explosion astrubienne;3;1;99;;2;11;0;0;0;0;0.0;A,g;X;63;0;I
+2438;Explosion astrubienne;3;1;99;;2;11;0;0;0;0;0.0;A;X;63;0;I
+2438;Explosion astrubienne;3;1;99;;2;11;0;0;0;4;0.0;A,g;X;63;0;I
+2438;Explosion astrubienne;4;0;99;;2;6;10;0;0;0;0.0;A,g;X;63;0;I
+2438;Explosion astrubienne;4;0;99;;2;6;10;0;0;0;0.0;A;X;63;0;I
+2438;Explosion astrubienne;4;0;99;;2;6;10;0;0;4;0.0;A,g;X;63;0;I
+2438;Explosion astrubienne;4;1;99;;2;11;0;0;0;0;0.0;A,g;X;63;0;I
+2438;Explosion astrubienne;4;1;99;;2;11;0;0;0;0;0.0;A;X;63;0;I
+2438;Explosion astrubienne;4;1;99;;2;11;0;0;0;4;0.0;A,g;X;63;0;I
+2438;Explosion astrubienne;5;0;99;;2;6;10;0;0;0;0.0;A,g;X;63;0;I
+2438;Explosion astrubienne;5;0;99;;2;6;10;0;0;0;0.0;A;X;63;0;I
+2438;Explosion astrubienne;5;0;99;;2;6;10;0;0;4;0.0;A,g;X;63;0;I
+2438;Explosion astrubienne;5;1;99;;2;11;0;0;0;0;0.0;A,g;X;63;0;I
+2438;Explosion astrubienne;5;1;99;;2;11;0;0;0;0;0.0;A;X;63;0;I
+2438;Explosion astrubienne;5;1;99;;2;11;0;0;0;6;0.0;A,g;X;63;0;I
+2439;Choc spirituel;1;0;1079;-actionPoints;-1;1;3;0;1;0;0.0;A;P;1;0;TB
+2439;Choc spirituel;1;1;1079;-actionPoints;-1;1;3;0;1;0;0.0;A;P;1;0;TB
+2439;Choc spirituel;2;0;1079;-actionPoints;-1;1;3;0;1;0;0.0;A;P;1;0;TB
+2439;Choc spirituel;2;1;1079;-actionPoints;-1;1;3;0;1;0;0.0;A;P;1;0;TB
+2439;Choc spirituel;3;0;1079;-actionPoints;-1;1;3;0;1;0;0.0;A;P;1;0;TB
+2439;Choc spirituel;3;1;1079;-actionPoints;-1;1;3;0;1;0;0.0;A;P;1;0;TB
+2439;Choc spirituel;4;0;1079;-actionPoints;-1;1;3;0;1;0;0.0;A;P;1;0;TB
+2439;Choc spirituel;4;1;1079;-actionPoints;-1;1;3;0;1;0;0.0;A;P;1;0;TB
+2439;Choc spirituel;5;0;1079;-actionPoints;-1;1;3;0;1;0;0.0;A;P;1;0;TB
+2439;Choc spirituel;5;1;1079;-actionPoints;-1;1;3;0;1;0;0.0;A;P;1;0;TB
+2440;Impact spirituel;1;0;1080;-movementPoints;-1;1;2;0;1;0;0.0;A;P;1;0;TB
+2440;Impact spirituel;1;1;1080;-movementPoints;-1;1;2;0;1;0;0.0;A;P;1;0;TB
+2440;Impact spirituel;2;0;1080;-movementPoints;-1;1;2;0;1;0;0.0;A;P;1;0;TB
+2440;Impact spirituel;2;1;1080;-movementPoints;-1;1;2;0;1;0;0.0;A;P;1;0;TB
+2440;Impact spirituel;3;0;1080;-movementPoints;-1;1;2;0;1;0;0.0;A;P;1;0;TB
+2440;Impact spirituel;3;1;1080;-movementPoints;-1;1;2;0;1;0;0.0;A;P;1;0;TB
+2440;Impact spirituel;4;0;1080;-movementPoints;-1;1;2;0;1;0;0.0;A;P;1;0;TB
+2440;Impact spirituel;4;1;1080;-movementPoints;-1;1;2;0;1;0;0.0;A;P;1;0;TB
+2440;Impact spirituel;5;0;1080;-movementPoints;-1;1;2;0;1;0;0.0;A;P;1;0;TB
+2440;Impact spirituel;5;1;1080;-movementPoints;-1;1;2;0;1;0;0.0;A;P;1;0;TB
+2441;Mammouth;1;0;181;;-1;2851;1;0;0;0;0.0;a,A;P;1;0;I
+2441;Mammouth;1;1;181;;-1;2852;1;0;0;0;0.0;a,A;P;1;0;I
+2441;Mammouth;2;0;181;;-1;2851;2;0;0;0;0.0;a,A;P;1;0;I
+2441;Mammouth;2;1;181;;-1;2852;2;0;0;0;0.0;a,A;P;1;0;I
+2441;Mammouth;3;0;181;;-1;2851;3;0;0;0;0.0;a,A;P;1;0;I
+2441;Mammouth;3;1;181;;-1;2852;3;0;0;0;0.0;a,A;P;1;0;I
+2441;Mammouth;4;0;181;;-1;2851;4;0;0;0;0.0;a,A;P;1;0;I
+2441;Mammouth;4;1;181;;-1;2852;4;0;0;0;0.0;a,A;P;1;0;I
+2441;Mammouth;5;0;181;;-1;2851;5;0;0;0;0.0;a,A;P;1;0;I
+2441;Mammouth;5;1;181;;-1;2852;5;0;0;0;0.0;a,A;P;1;0;I
+2442;Gloutmouth;1;0;405;;-1;2853;1;0;0;0;0.0;A;P;1;0;I
+2442;Gloutmouth;1;1;405;;-1;2850;1;0;0;0;0.0;A;P;1;0;I
+2442;Gloutmouth;2;0;405;;-1;2853;2;0;0;0;0.0;A;P;1;0;I
+2442;Gloutmouth;2;1;405;;-1;2850;2;0;0;0;0.0;A;P;1;0;I
+2442;Gloutmouth;3;0;405;;-1;2853;3;0;0;0;0.0;A;P;1;0;I
+2442;Gloutmouth;3;1;405;;-1;2850;3;0;0;0;0.0;A;P;1;0;I
+2442;Gloutmouth;4;0;405;;-1;2853;4;0;0;0;0.0;A;P;1;0;I
+2442;Gloutmouth;4;1;405;;-1;2850;4;0;0;0;0.0;A;P;1;0;I
+2442;Gloutmouth;5;0;405;;-1;2853;5;0;0;0;0.0;A;P;1;0;I
+2442;Gloutmouth;5;1;405;;-1;2850;5;0;0;0;0.0;A;P;1;0;I
+2449;Miel Cicatrisant;1;0;108;;2;501;600;0;0;0;0.0;g;P;1;0;I
+2449;Miel Cicatrisant;1;0;108;;2;151;300;0;3;0;0.0;g;P;1;0;TB
+2449;Miel Cicatrisant;1;0;108;;2;101;150;0;0;0;0.0;C;P;1;0;I
+2449;Miel Cicatrisant;1;1;108;;2;650;0;0;0;0;0.0;g;P;1;0;I
+2449;Miel Cicatrisant;1;1;108;;2;350;0;0;3;0;0.0;g;P;1;0;TB
+2449;Miel Cicatrisant;1;1;108;;2;150;0;0;0;0;0.0;C;P;1;0;I
+2458;Mielodie;1;0;111;+actionPoints;-1;4;6;0;3;0;0.0;g;C;2;0;I
+2458;Mielodie;1;1;111;+actionPoints;-1;6;0;0;3;0;0.0;g;C;2;0;I
+2460;Crêpe au Miel;1;0;96;;3;76;100;0;0;0;0.0;A;P;1;0;I
+2460;Crêpe au Miel;1;0;1080;-movementPoints;-1;2;3;0;1;0;0.0;A;P;1;0;TB
+2460;Crêpe au Miel;1;0;1079;-actionPoints;-1;2;3;0;1;0;0.0;A;P;1;0;TB
+2460;Crêpe au Miel;1;1;96;;3;125;0;0;0;0;0.0;A;P;1;0;I
+2460;Crêpe au Miel;1;1;1080;-movementPoints;-1;3;0;0;1;0;0.0;A;P;1;0;TB
+2460;Crêpe au Miel;1;1;1079;-actionPoints;-1;3;0;0;1;0;0.0;A;P;1;0;TB
+2461;Gloursonnerie;1;0;97;;1;91;100;0;0;0;0.0;A;T;3;0;I
+2461;Gloursonnerie;1;0;776;-permanentDamagePercent;-1;30;0;0;1;0;0.0;A;T;3;0;I
+2461;Gloursonnerie;1;1;97;;1;120;0;0;0;0;0.0;A;T;3;0;I
+2461;Gloursonnerie;1;1;776;-permanentDamagePercent;-1;35;0;0;1;0;0.0;A;T;3;0;I
+2464;Bond Improbable;1;0;4;;-1;12;0;0;0;0;0.0;a,A;P;1;0;I
+2464;Bond Improbable;1;0;100;;0;81;113;0;0;0;0.0;A;X;1;0;I
+2464;Bond Improbable;1;1;4;;-1;12;0;0;0;0;0.0;a,A;P;1;0;I
+2464;Bond Improbable;1;1;100;;0;125;0;0;0;0;0.0;A;X;1;0;I
+2465;Broukeul;1;0;782;;-1;0;0;1;2;0;0.0;A;P;1;0;I
+2465;Broukeul;1;1;782;;-1;0;0;1;3;0;0.0;A;P;1;0;I
+2470;Razepoutine;1;0;97;;1;86;95;0;0;0;0.0;A;V;63;0;I
+2470;Razepoutine;1;1;97;;1;96;105;0;0;0;0.0;A;V;63;0;I
+2479;Baïkal;1;0;1171;+dealtDamageMultiplier;-1;10;0;0;1;0;0.0;C;P;1;0;DM
+2479;Baïkal;1;1;1171;+dealtDamageMultiplier;-1;15;0;0;1;0;0.0;C;P;1;0;DM
+2480;Illyana;1;0;108;;2;86;95;0;0;0;0.0;a,*e7019;P;1;0;I
+2480;Illyana;1;0;6;;-1;2;0;0;0;0;0.0;a,A;P;1;0;I
+2480;Illyana;1;0;950;/fakeSkillForStates;-1;0;0;76;1;0;0.0;A,*E7019;P;1;0;I
+2480;Illyana;1;1;950;/fakeSkillForStates;-1;0;0;76;1;0;0.0;a,*E7019;P;1;0;I
+2480;Illyana;1;1;108;;2;96;105;0;0;0;0.0;a,*e7019;P;1;0;I
+2480;Illyana;1;1;6;;-1;2;0;0;0;0;0.0;a,A;P;1;0;I
+2481;Kirbili;1;0;792;;-1;2518;1;0;0;0;0.0;a;C;63;0;D
+2482;Acolyte;1;0;780;;-1;25;0;0;0;0;0.0;A;P;1;0;I
+2482;Acolyte;1;1;780;;-1;40;0;0;0;0;0.0;A;P;1;0;I
+2483;Cerebro;1;0;99;;2;66;75;0;0;0;0.0;A;L;2;0;I
+2483;Cerebro;1;0;1079;-actionPoints;-1;4;0;0;1;0;0.0;A;L;2;0;I
+2483;Cerebro;1;1;99;;2;76;85;0;0;0;0.0;A;L;2;0;I
+2483;Cerebro;1;1;1079;-actionPoints;-1;6;0;0;1;0;0.0;A;L;2;0;I
+2487;Gloursonde;1;0;100;;0;86;95;0;0;0;0.0;A;T;1;0;I
+2487;Gloursonde;1;0;128;+movementPoints;-1;2;0;0;1;0;0.0;a;T;1;0;I
+2487;Gloursonde;1;0;1071;;0;5;0;0;0;0;0.0;a;T;1;0;I
+2487;Gloursonde;1;1;100;;0;96;105;0;0;0;0.0;A;T;1;0;I
+2487;Gloursonde;1;1;128;+movementPoints;-1;2;0;0;1;0;0.0;a;T;1;0;I
+2487;Gloursonde;1;1;1071;;0;7;0;0;0;0;0.0;a;T;1;0;I
+2488;Glourdavu;1;0;97;;1;56;65;0;0;0;0.0;A;L;4;0;I
+2488;Glourdavu;1;0;1070;;1;3;0;0;0;0;0.0;a;L;4;0;I
+2488;Glourdavu;1;0;108;;2;16;25;0;0;0;0.0;a;L;4;0;I
+2488;Glourdavu;1;1;97;;1;66;75;0;0;0;0.0;A;L;4;0;I
+2488;Glourdavu;1;1;1070;;1;4;0;0;0;0;0.0;a;L;4;0;I
+2488;Glourdavu;1;1;108;;2;26;35;0;0;0;0.0;a;L;4;0;I
+2489;Glours poursuite;1;0;792;;-1;2490;1;0;0;0;0.0;C;P;1;0;D
+2491;Glours contre la montre;1;0;91;;3;76;85;0;0;0;0.0;A;X;1;0;I
+2491;Glours contre la montre;1;1;91;;3;86;95;0;0;0;0.0;A;X;1;0;I
+2492;Gloursombilical;1;0;765;;-1;0;0;0;1;0;0.0;a;P;1;0;D
+2492;Gloursombilical;1;0;125;+vitality;-1;1000;0;0;3;0;0.0;a;P;1;0;I
+2492;Gloursombilical;1;1;765;;-1;0;0;0;1;0;0.0;a;P;1;0;D
+2492;Gloursombilical;1;1;125;+vitality;-1;1200;0;0;3;0;0.0;a;P;1;0;I
+2493;Glourson de cloche;1;0;792;;-1;2494;1;0;0;0;0.0;C;P;1;0;D
+2496;Coup de bulle;1;0;96;;3;91;140;0;0;0;0.0;A;P;1;0;I
+2496;Coup de bulle;1;0;1080;-movementPoints;-1;2;3;0;1;0;0.0;A;P;1;0;I
+2496;Coup de bulle;1;1;96;;3;180;0;0;0;0;0.0;A;P;1;0;I
+2496;Coup de bulle;1;1;1080;-movementPoints;-1;3;0;0;1;0;0.0;A;P;1;0;I
+2497;Attaque Vengeresse;1;0;91;;3;91;140;0;0;0;0.0;A;P;1;0;I
+2497;Attaque Vengeresse;1;0;266;chance;-1;26;50;0;4;0;0.0;A;P;1;0;I
+2497;Attaque Vengeresse;1;1;91;;3;180;0;0;0;0;0.0;A;P;1;0;I
+2497;Attaque Vengeresse;1;1;266;chance;-1;75;0;0;4;0;0.0;A;P;1;0;I
+2498;Esprit de Vengeance;1;0;112;+allDamageBonus;5;50;0;0;4;0;0.0;a;C;63;0;I
+2498;Esprit de Vengeance;1;0;128;+movementPoints;-1;2;0;0;4;0;0.0;a;C;63;0;I
+2498;Esprit de Vengeance;1;0;115;+criticalHit;-1;10;0;0;4;0;0.0;a;C;63;0;I
+2498;Esprit de Vengeance;1;0;117;+range;-1;4;0;0;4;0;0.0;a;C;63;0;I
+2498;Esprit de Vengeance;1;1;112;+allDamageBonus;5;50;0;0;5;0;0.0;a;C;63;0;I
+2498;Esprit de Vengeance;1;1;128;+movementPoints;-1;2;0;0;5;0;0.0;a;C;63;0;I
+2498;Esprit de Vengeance;1;1;115;+criticalHit;-1;10;0;0;5;0;0.0;a;C;63;0;I
+2498;Esprit de Vengeance;1;1;117;+range;-1;4;0;0;5;0;0.0;a;C;63;0;I
+2499;Glourmandale;1;0;99;;2;86;95;0;0;0;0.0;A;P;1;0;I
+2499;Glourmandale;1;0;5;;-1;2;0;0;0;0;0.0;A;P;1;0;I
+2499;Glourmandale;1;1;99;;2;96;105;0;0;0;0.0;A;P;1;0;I
+2499;Glourmandale;1;1;5;;-1;2;0;0;0;0;0.0;A;P;1;0;I
+2500;Parapluie Gadget;1;0;96;;3;31;60;0;0;0;0.0;A;X;1;0;I
+2500;Parapluie Gadget;1;0;84;;-1;1;3;0;0;0;20.0;A;X;1;0;I
+2500;Parapluie Gadget;1;0;77;;-1;1;3;0;0;0;20.0;A;X;1;0;I
+2500;Parapluie Gadget;1;0;5;;-1;2;0;0;0;0;20.0;A;X;1;0;I
+2500;Parapluie Gadget;1;0;140;passTurn;-1;0;0;0;1;0;20.0;A;X;1;0;I
+2500;Parapluie Gadget;1;0;99;;2;39;53;0;0;0;20.0;A;X;1;0;I
+2500;Parapluie Gadget;1;1;96;;3;70;0;0;0;0;0.0;A;X;1;0;I
+2500;Parapluie Gadget;1;1;84;;-1;3;0;0;0;0;20.0;A;X;1;0;I
+2500;Parapluie Gadget;1;1;77;;-1;3;0;0;0;0;20.0;A;X;1;0;I
+2500;Parapluie Gadget;1;1;5;;-1;3;0;0;0;0;20.0;A;X;1;0;I
+2500;Parapluie Gadget;1;1;140;passTurn;-1;0;0;0;1;0;20.0;A;X;1;0;I
+2500;Parapluie Gadget;1;1;99;;2;60;0;0;0;0;20.0;A;X;1;0;I
+2501;Iceberg Saloon;1;0;108;;2;101;200;0;0;0;0.0;a;C;4;0;I
+2501;Iceberg Saloon;1;0;105;allDamageBonus;-1;0;0;5;3;0;0.0;a;C;4;0;D
+2501;Iceberg Saloon;1;0;150;invisibility;-1;0;0;0;3;0;0.0;g;C;4;0;I
+2501;Iceberg Saloon;1;1;108;;2;220;0;0;0;0;0.0;a;C;4;0;I
+2501;Iceberg Saloon;1;1;105;allDamageBonus;-1;0;0;20;3;0;0.0;a;C;4;0;D
+2501;Iceberg Saloon;1;1;150;invisibility;-1;0;0;0;3;0;0.0;g;C;4;0;I
+2502;Mascarade Rocambolesque;1;0;792;;-1;2503;1;0;1;0;0.0;A;P;1;0;I
+2502;Mascarade Rocambolesque;2;0;792;;-1;2503;1;0;1;0;0.0;A;P;1;0;I
+2502;Mascarade Rocambolesque;3;0;792;;-1;2503;1;0;1;0;0.0;A;P;1;0;I
+2502;Mascarade Rocambolesque;4;0;792;;-1;2503;1;0;1;0;0.0;A;P;1;0;I
+2502;Mascarade Rocambolesque;5;0;792;;-1;2503;1;0;1;0;0.0;A;P;1;0;I
+2509;Glourmandise;1;0;91;;3;56;65;0;0;0;0.0;A;X;1;0;I
+2509;Glourmandise;1;0;5;;-1;1;0;0;0;0;0.0;A;X;1;0;I
+2509;Glourmandise;1;0;4;;-1;3;0;0;0;0;0.0;A;P;1;0;I
+2509;Glourmandise;1;1;91;;3;66;75;0;0;0;0.0;A;X;1;0;I
+2509;Glourmandise;1;1;5;;-1;1;0;0;0;0;0.0;A;X;1;0;I
+2509;Glourmandise;1;1;4;;-1;3;0;0;0;0;0.0;A;P;1;0;I
+2510;Gloursbi-boulga;1;0;414;+pushDamageBonus;5;1000;0;0;1;0;0.0;C;P;1;0;DR
+2510;Gloursbi-boulga;1;1;414;+pushDamageBonus;5;1300;0;0;1;0;0.0;C;P;1;0;DR
+2516;Petit Glours Brun;1;0;780;;-1;100;0;0;0;0;0.0;A;P;1;0;I
+2520;Statue de Miel;1;0;333;;-1;0;4090;1024;3;0;0.0;L,M;P;1;0;I
+2520;Statue de Miel;1;0;168;-actionPoints;-1;100;0;0;3;0;0.0;L,M;P;1;0;I
+2520;Statue de Miel;1;0;169;-movementPoints;-1;100;0;0;3;0;0.0;L,M;P;1;0;I
+2520;Statue de Miel;1;0;96;;3;41;50;0;0;0;0.0;a,A;P;1;0;I
+2535;Lancer de Cadeau animé;1;0;97;;1;76;100;0;0;0;0.0;A;L;1;0;I
+2535;Lancer de Cadeau animé;1;0;181;;-1;3106;1;0;0;0;0.0;a,A;P;1;0;I
+2535;Lancer de Cadeau animé;1;0;5;;-1;1;0;0;0;0;0.0;A;Q;1;0;I
+2535;Lancer de Cadeau animé;2;0;97;;1;76;100;0;0;0;0.0;A;L;1;0;I
+2535;Lancer de Cadeau animé;2;0;181;;-1;3106;2;0;0;0;0.0;a,A;P;1;0;I
+2535;Lancer de Cadeau animé;2;0;5;;-1;1;0;0;0;0;0.0;A;Q;1;0;I
+2535;Lancer de Cadeau animé;3;0;97;;1;76;100;0;0;0;0.0;A;L;1;0;I
+2535;Lancer de Cadeau animé;3;0;181;;-1;3106;3;0;0;0;0.0;a,A;P;1;0;I
+2535;Lancer de Cadeau animé;3;0;5;;-1;1;0;0;0;0;0.0;A;Q;1;0;I
+2535;Lancer de Cadeau animé;4;0;97;;1;76;100;0;0;0;0.0;A;L;1;0;I
+2535;Lancer de Cadeau animé;4;0;181;;-1;3106;4;0;0;0;0.0;a,A;P;1;0;I
+2535;Lancer de Cadeau animé;4;0;5;;-1;1;0;0;0;0;0.0;A;Q;1;0;I
+2535;Lancer de Cadeau animé;5;0;97;;1;76;100;0;0;0;0.0;A;L;1;0;I
+2535;Lancer de Cadeau animé;5;0;181;;-1;3106;5;0;0;0;0.0;a,A;P;1;0;I
+2535;Lancer de Cadeau animé;5;0;5;;-1;1;0;0;0;0;0.0;A;Q;1;0;I
+2545;Gloursofulgur;1;0;950;/fakeSkillForStates;-1;0;0;93;1;0;0.0;L,e94;P;1;0;I
+2545;Gloursofulgur;1;0;950;/fakeSkillForStates;-1;0;0;94;2;1;0.0;L,e94;P;1;0;I
+2545;Gloursofulgur;1;0;792;;-1;2551;1;0;1;0;0.0;L,e94;P;1;0;TE
+2545;Gloursofulgur;1;0;776;-permanentDamagePercent;-1;10;0;0;1;0;0.0;L,e94;P;1;0;I
+2545;Gloursofulgur;2;0;950;/fakeSkillForStates;-1;0;0;93;1;0;0.0;L,e94;P;1;0;I
+2545;Gloursofulgur;2;0;950;/fakeSkillForStates;-1;0;0;94;2;1;0.0;L,e94;P;1;0;I
+2545;Gloursofulgur;2;0;792;;-1;2551;1;0;1;0;0.0;L,e94;P;1;0;TE
+2545;Gloursofulgur;2;0;776;-permanentDamagePercent;-1;10;0;0;1;0;0.0;L,e94;P;1;0;I
+2546;Gloursopoing;1;0;776;-permanentDamagePercent;-1;25;0;0;1;0;0.0;A;P;1;0;I
+2546;Gloursopoing;1;0;97;;1;51;70;0;0;0;0.0;A;P;1;0;I
+2546;Gloursopoing;1;0;95;;0;101;150;0;0;0;0.0;A;P;1;0;I
+2546;Gloursopoing;1;1;776;-permanentDamagePercent;-1;30;0;0;1;0;0.0;A;P;1;0;I
+2546;Gloursopoing;1;1;97;;1;80;0;0;0;0;0.0;A;P;1;0;I
+2546;Gloursopoing;1;1;95;;0;160;0;0;0;0;0.0;A;P;1;0;I
+2546;Gloursopoing;2;0;776;-permanentDamagePercent;-1;25;0;0;1;0;0.0;A;P;1;0;I
+2546;Gloursopoing;2;0;97;;1;51;70;0;0;0;0.0;A;P;1;0;I
+2546;Gloursopoing;2;0;95;;0;101;150;0;0;0;0.0;A;P;1;0;I
+2546;Gloursopoing;2;1;776;-permanentDamagePercent;-1;30;0;0;1;0;0.0;A;P;1;0;I
+2546;Gloursopoing;2;1;97;;1;80;0;0;0;0;0.0;A;P;1;0;I
+2546;Gloursopoing;2;1;95;;0;160;0;0;0;0;0.0;A;P;1;0;I
+2546;Gloursopoing;3;0;776;-permanentDamagePercent;-1;25;0;0;1;0;0.0;A;P;1;0;I
+2546;Gloursopoing;3;0;97;;1;51;70;0;0;0;0.0;A;P;1;0;I
+2546;Gloursopoing;3;0;95;;0;101;150;0;0;0;0.0;A;P;1;0;I
+2546;Gloursopoing;3;1;776;-permanentDamagePercent;-1;30;0;0;1;0;0.0;A;P;1;0;I
+2546;Gloursopoing;3;1;97;;1;80;0;0;0;0;0.0;A;P;1;0;I
+2546;Gloursopoing;3;1;95;;0;160;0;0;0;0;0.0;A;P;1;0;I
+2546;Gloursopoing;4;0;776;-permanentDamagePercent;-1;25;0;0;1;0;0.0;A;P;1;0;I
+2546;Gloursopoing;4;0;97;;1;51;70;0;0;0;0.0;A;P;1;0;I
+2546;Gloursopoing;4;0;95;;0;101;150;0;0;0;0.0;A;P;1;0;I
+2546;Gloursopoing;4;1;776;-permanentDamagePercent;-1;30;0;0;1;0;0.0;A;P;1;0;I
+2546;Gloursopoing;4;1;97;;1;80;0;0;0;0;0.0;A;P;1;0;I
+2546;Gloursopoing;4;1;95;;0;160;0;0;0;0;0.0;A;P;1;0;I
+2546;Gloursopoing;5;0;776;-permanentDamagePercent;-1;25;0;0;1;0;0.0;A;P;1;0;I
+2546;Gloursopoing;5;0;97;;1;51;70;0;0;0;0.0;A;P;1;0;I
+2546;Gloursopoing;5;0;95;;0;101;150;0;0;0;0.0;A;P;1;0;I
+2546;Gloursopoing;5;1;776;-permanentDamagePercent;-1;30;0;0;1;0;0.0;A;P;1;0;I
+2546;Gloursopoing;5;1;97;;1;80;0;0;0;0;0.0;A;P;1;0;I
+2546;Gloursopoing;5;1;95;;0;160;0;0;0;0;0.0;A;P;1;0;I
+2547;Dard des villes;1;0;98;;4;51;75;0;0;0;0.0;A;P;1;0;I
+2547;Dard des villes;1;0;1080;-movementPoints;-1;1;2;0;1;0;0.0;A;P;1;0;I
+2547;Dard des villes;1;1;98;;4;80;0;0;0;0;0.0;A;P;1;0;I
+2547;Dard des villes;1;1;1080;-movementPoints;-1;2;0;0;1;0;0.0;A;P;1;0;I
+2547;Dard des villes;2;0;98;;4;51;75;0;0;0;0.0;A;P;1;0;I
+2547;Dard des villes;2;0;1080;-movementPoints;-1;1;2;0;1;0;0.0;A;P;1;0;I
+2547;Dard des villes;2;1;98;;4;80;0;0;0;0;0.0;A;P;1;0;I
+2547;Dard des villes;2;1;1080;-movementPoints;-1;2;0;0;1;0;0.0;A;P;1;0;I
+2547;Dard des villes;3;0;98;;4;51;75;0;0;0;0.0;A;P;1;0;I
+2547;Dard des villes;3;0;1080;-movementPoints;-1;1;2;0;1;0;0.0;A;P;1;0;I
+2547;Dard des villes;3;1;98;;4;80;0;0;0;0;0.0;A;P;1;0;I
+2547;Dard des villes;3;1;1080;-movementPoints;-1;2;0;0;1;0;0.0;A;P;1;0;I
+2547;Dard des villes;4;0;98;;4;51;75;0;0;0;0.0;A;P;1;0;I
+2547;Dard des villes;4;0;1080;-movementPoints;-1;1;2;0;1;0;0.0;A;P;1;0;I
+2547;Dard des villes;4;1;98;;4;80;0;0;0;0;0.0;A;P;1;0;I
+2547;Dard des villes;4;1;1080;-movementPoints;-1;2;0;0;1;0;0.0;A;P;1;0;I
+2547;Dard des villes;5;0;98;;4;51;75;0;0;0;0.0;A;P;1;0;I
+2547;Dard des villes;5;0;1080;-movementPoints;-1;1;2;0;1;0;0.0;A;P;1;0;I
+2547;Dard des villes;5;1;98;;4;80;0;0;0;0;0.0;A;P;1;0;I
+2547;Dard des villes;5;1;1080;-movementPoints;-1;2;0;0;1;0;0.0;A;P;1;0;I
+2548;Gloursolaser;1;0;132;;-1;0;0;0;0;0;0.0;L,e93;P;1;0;I
+2548;Gloursolaser;1;0;186;-damagePercent;5;100;0;0;2;0;0.0;L,e93;P;1;0;D
+2548;Gloursolaser;1;0;178;+healBonus;-1;50;0;0;2;0;0.0;L,e93;P;1;0;D
+2548;Gloursolaser;1;0;215;-earthElementResistPercent;1;20;0;0;2;0;0.0;L,e93;P;1;0;DE
+2548;Gloursolaser;1;0;216;-waterElementResistPercent;3;20;0;0;2;0;0.0;L,e93;P;1;0;DW
+2548;Gloursolaser;1;0;217;-airElementResistPercent;4;20;0;0;2;0;0.0;L,e93;P;1;0;DA
+2548;Gloursolaser;1;0;218;-fireElementResistPercent;2;20;0;0;2;0;0.0;L,e93;P;1;0;DF
+2548;Gloursolaser;1;0;219;-neutralElementResistPercent;0;20;0;0;2;0;0.0;L,e93;P;1;0;DN
+2548;Gloursolaser;1;0;186;-damagePercent;5;100;0;0;2;0;0.0;L,e93;P;1;0;I
+2548;Gloursolaser;1;0;178;+healBonus;-1;50;0;0;2;0;0.0;L,e93;P;1;0;I
+2548;Gloursolaser;2;0;132;;-1;0;0;0;0;0;0.0;L,e93;P;1;0;I
+2548;Gloursolaser;2;0;186;-damagePercent;5;100;0;0;2;0;0.0;L,e93;P;1;0;D
+2548;Gloursolaser;2;0;178;+healBonus;-1;50;0;0;2;0;0.0;L,e93;P;1;0;D
+2548;Gloursolaser;2;0;215;-earthElementResistPercent;1;20;0;0;2;0;0.0;L,e93;P;1;0;DE
+2548;Gloursolaser;2;0;216;-waterElementResistPercent;3;20;0;0;2;0;0.0;L,e93;P;1;0;DW
+2548;Gloursolaser;2;0;217;-airElementResistPercent;4;20;0;0;2;0;0.0;L,e93;P;1;0;DA
+2548;Gloursolaser;2;0;218;-fireElementResistPercent;2;20;0;0;2;0;0.0;L,e93;P;1;0;DF
+2548;Gloursolaser;2;0;219;-neutralElementResistPercent;0;20;0;0;2;0;0.0;L,e93;P;1;0;DN
+2548;Gloursolaser;2;0;186;-damagePercent;5;100;0;0;2;0;0.0;L,e93;P;1;0;I
+2548;Gloursolaser;2;0;178;+healBonus;-1;50;0;0;2;0;0.0;L,e93;P;1;0;I
+2548;Gloursolaser;3;0;132;;-1;0;0;0;0;0;0.0;L,e93;P;1;0;I
+2548;Gloursolaser;3;0;186;-damagePercent;5;100;0;0;2;0;0.0;L,e93;P;1;0;D
+2548;Gloursolaser;3;0;178;+healBonus;-1;50;0;0;2;0;0.0;L,e93;P;1;0;D
+2548;Gloursolaser;3;0;215;-earthElementResistPercent;1;20;0;0;2;0;0.0;L,e93;P;1;0;DE
+2548;Gloursolaser;3;0;216;-waterElementResistPercent;3;20;0;0;2;0;0.0;L,e93;P;1;0;DW
+2548;Gloursolaser;3;0;217;-airElementResistPercent;4;20;0;0;2;0;0.0;L,e93;P;1;0;DA
+2548;Gloursolaser;3;0;218;-fireElementResistPercent;2;20;0;0;2;0;0.0;L,e93;P;1;0;DF
+2548;Gloursolaser;3;0;219;-neutralElementResistPercent;0;20;0;0;2;0;0.0;L,e93;P;1;0;DN
+2548;Gloursolaser;3;0;186;-damagePercent;5;100;0;0;2;0;0.0;L,e93;P;1;0;I
+2548;Gloursolaser;3;0;178;+healBonus;-1;50;0;0;2;0;0.0;L,e93;P;1;0;I
+2548;Gloursolaser;4;0;132;;-1;0;0;0;0;0;0.0;L,e93;P;1;0;I
+2548;Gloursolaser;4;0;186;-damagePercent;5;100;0;0;2;0;0.0;L,e93;P;1;0;D
+2548;Gloursolaser;4;0;178;+healBonus;-1;50;0;0;2;0;0.0;L,e93;P;1;0;D
+2548;Gloursolaser;4;0;215;-earthElementResistPercent;1;20;0;0;2;0;0.0;L,e93;P;1;0;DE
+2548;Gloursolaser;4;0;216;-waterElementResistPercent;3;20;0;0;2;0;0.0;L,e93;P;1;0;DW
+2548;Gloursolaser;4;0;217;-airElementResistPercent;4;20;0;0;2;0;0.0;L,e93;P;1;0;DA
+2548;Gloursolaser;4;0;218;-fireElementResistPercent;2;20;0;0;2;0;0.0;L,e93;P;1;0;DF
+2548;Gloursolaser;4;0;219;-neutralElementResistPercent;0;20;0;0;2;0;0.0;L,e93;P;1;0;DN
+2548;Gloursolaser;4;0;186;-damagePercent;5;100;0;0;2;0;0.0;L,e93;P;1;0;I
+2548;Gloursolaser;4;0;178;+healBonus;-1;50;0;0;2;0;0.0;L,e93;P;1;0;I
+2548;Gloursolaser;5;0;132;;-1;0;0;0;0;0;0.0;L,e93;P;1;0;I
+2548;Gloursolaser;5;0;186;-damagePercent;5;100;0;0;2;0;0.0;L,e93;P;1;0;D
+2548;Gloursolaser;5;0;178;+healBonus;-1;50;0;0;2;0;0.0;L,e93;P;1;0;D
+2548;Gloursolaser;5;0;215;-earthElementResistPercent;1;20;0;0;2;0;0.0;L,e93;P;1;0;DE
+2548;Gloursolaser;5;0;216;-waterElementResistPercent;3;20;0;0;2;0;0.0;L,e93;P;1;0;DW
+2548;Gloursolaser;5;0;217;-airElementResistPercent;4;20;0;0;2;0;0.0;L,e93;P;1;0;DA
+2548;Gloursolaser;5;0;218;-fireElementResistPercent;2;20;0;0;2;0;0.0;L,e93;P;1;0;DF
+2548;Gloursolaser;5;0;219;-neutralElementResistPercent;0;20;0;0;2;0;0.0;L,e93;P;1;0;DN
+2548;Gloursolaser;5;0;186;-damagePercent;5;100;0;0;2;0;0.0;L,e93;P;1;0;I
+2548;Gloursolaser;5;0;178;+healBonus;-1;50;0;0;2;0;0.0;L,e93;P;1;0;I
+2549;Ruche Hour;1;0;96;;3;26;35;0;0;0;0.0;A;C;2;0;I
+2549;Ruche Hour;1;0;94;;2;51;65;0;0;0;0.0;A;C;2;0;I
+2549;Ruche Hour;1;1;96;;3;40;0;0;0;0;0.0;A;C;2;0;I
+2549;Ruche Hour;1;1;94;;2;80;0;0;0;0;0.0;A;C;2;0;I
+2549;Ruche Hour;2;0;96;;3;26;35;0;0;0;0.0;A;C;2;0;I
+2549;Ruche Hour;2;0;94;;2;51;65;0;0;0;0.0;A;C;2;0;I
+2549;Ruche Hour;2;1;96;;3;40;0;0;0;0;0.0;A;C;2;0;I
+2549;Ruche Hour;2;1;94;;2;80;0;0;0;0;0.0;A;C;2;0;I
+2549;Ruche Hour;3;0;96;;3;26;35;0;0;0;0.0;A;C;2;0;I
+2549;Ruche Hour;3;0;94;;2;51;65;0;0;0;0.0;A;C;2;0;I
+2549;Ruche Hour;3;1;96;;3;40;0;0;0;0;0.0;A;C;2;0;I
+2549;Ruche Hour;3;1;94;;2;80;0;0;0;0;0.0;A;C;2;0;I
+2549;Ruche Hour;4;0;96;;3;26;35;0;0;0;0.0;A;C;2;0;I
+2549;Ruche Hour;4;0;94;;2;51;65;0;0;0;0.0;A;C;2;0;I
+2549;Ruche Hour;4;1;96;;3;40;0;0;0;0;0.0;A;C;2;0;I
+2549;Ruche Hour;4;1;94;;2;80;0;0;0;0;0.0;A;C;2;0;I
+2549;Ruche Hour;5;0;96;;3;26;35;0;0;0;0.0;A;C;2;0;I
+2549;Ruche Hour;5;0;94;;2;51;65;0;0;0;0.0;A;C;2;0;I
+2549;Ruche Hour;5;1;96;;3;40;0;0;0;0;0.0;A;C;2;0;I
+2549;Ruche Hour;5;1;94;;2;80;0;0;0;0;0.0;A;C;2;0;I
+2550;Miel de Jouvence;1;0;132;;-1;0;0;0;0;0;0.0;C;P;1;0;I
+2550;Miel de Jouvence;1;0;169;-movementPoints;-1;3;0;0;1;0;0.0;A;Q;1;0;I
+2555;Sapik de Nowel;1;0;405;;-1;1179;1;0;0;0;0.0;S;P;1;0;I
+2555;Sapik de Nowel;1;0;6;;-1;3;0;0;0;0;0.0;A;Q;3;0;I
+2555;Sapik de Nowel;1;0;754;-tackleEvade;-1;10;0;0;1;0;0.0;A;C;3;0;I
+2555;Sapik de Nowel;2;0;405;;-1;1179;1;0;0;0;0.0;S;P;1;0;I
+2555;Sapik de Nowel;2;0;6;;-1;3;0;0;0;0;0.0;A;Q;3;0;I
+2555;Sapik de Nowel;2;0;754;-tackleEvade;-1;10;0;0;1;0;0.0;A;C;3;0;I
+2555;Sapik de Nowel;3;0;405;;-1;1179;3;0;0;0;0.0;S;P;1;0;I
+2555;Sapik de Nowel;3;0;6;;-1;3;0;0;0;0;0.0;A;Q;3;0;I
+2555;Sapik de Nowel;3;0;754;-tackleEvade;-1;15;0;0;1;0;0.0;A;C;3;0;I
+2555;Sapik de Nowel;4;0;405;;-1;1179;3;0;0;0;0.0;S;P;1;0;I
+2555;Sapik de Nowel;4;0;6;;-1;3;0;0;0;0;0.0;A;Q;3;0;I
+2555;Sapik de Nowel;4;0;754;-tackleEvade;-1;15;0;0;1;0;0.0;A;C;3;0;I
+2555;Sapik de Nowel;5;0;405;;-1;1179;5;0;0;0;0.0;S;P;1;0;I
+2555;Sapik de Nowel;5;0;6;;-1;3;0;0;0;0;0.0;A;Q;3;0;I
+2555;Sapik de Nowel;5;0;754;-tackleEvade;-1;20;0;0;1;0;0.0;A;C;3;0;I
+2560;Hydrokinésie;1;0;96;;3;66;75;0;0;0;0.0;A;P;1;0;I
+2560;Hydrokinésie;1;0;5;;-1;4;0;0;0;0;0.0;A;P;1;0;I
+2560;Hydrokinésie;1;1;96;;3;76;85;0;0;0;0.0;A;P;1;0;I
+2560;Hydrokinésie;1;1;5;;-1;4;0;0;0;0;0.0;A;P;1;0;I
+2561;Thermokinésie;1;0;99;;2;46;55;0;0;0;0.0;A;P;1;0;I
+2561;Thermokinésie;1;0;6;;-1;7;0;0;0;0;0.0;A;P;1;0;I
+2561;Thermokinésie;1;1;99;;2;56;65;0;0;0;0.0;A;P;1;0;I
+2561;Thermokinésie;1;1;6;;-1;7;0;0;0;0;0.0;A;P;1;0;I
+2562;Détente;1;0;98;;4;76;85;0;0;0;0.0;A;X;1;0;I
+2562;Détente;1;0;5;;-1;1;0;0;0;0;0.0;A;X;1;0;I
+2562;Détente;1;0;4;;-1;8;0;0;0;0;0.0;A;P;1;0;I
+2562;Détente;1;1;98;;4;86;95;0;0;0;0.0;A;X;1;0;I
+2562;Détente;1;1;5;;-1;1;0;0;0;0;0.0;A;X;1;0;I
+2562;Détente;1;1;4;;-1;8;0;0;0;0;0.0;A;P;1;0;I
+2563;Biste;1;0;100;;0;66;75;0;0;0;0.0;A;P;1;0;I
+2563;Biste;1;0;77;;-1;6;0;0;0;0;0.0;A;P;1;0;I
+2563;Biste;1;1;100;;0;76;85;0;0;0;0.0;A;P;1;0;I
+2563;Biste;1;1;77;;-1;10;0;0;0;0;0.0;A;P;1;0;I
+2564;Hanque;1;0;125;+vitality;-1;500;0;0;4;0;0.0;C;P;1;0;D
+2564;Hanque;1;1;125;+vitality;-1;700;0;0;4;0;0.0;C;P;1;0;D
+2565;Iceberg;1;0;792;;-1;2522;1;1;0;0;0.0;C;P;1;0;DCAC
+2570;Fourbissage;1;0;100;;0;41;60;0;0;0;0.0;A;P;1;0;I
+2570;Fourbissage;1;0;1079;-actionPoints;-1;4;0;0;1;0;0.0;A;P;1;0;I
+2570;Fourbissage;1;1;100;;0;61;80;0;0;0;0.0;A;P;1;0;I
+2570;Fourbissage;1;1;1079;-actionPoints;-1;8;0;0;1;0;0.0;A;P;1;0;I
+2571;Ptio quinquin;1;0;181;;-1;2922;1;0;0;0;0.0;a,A;P;1;0;I
+2571;Ptio quinquin;2;0;181;;-1;2922;2;0;0;0;0.0;a,A;P;1;0;I
+2571;Ptio quinquin;3;0;181;;-1;2922;3;0;0;0;0.0;a,A;P;1;0;I
+2571;Ptio quinquin;4;0;181;;-1;2922;4;0;0;0;0.0;a,A;P;1;0;I
+2571;Ptio quinquin;5;0;181;;-1;2922;5;0;0;0;0.0;a,A;P;1;0;I
+2572;Avoir maux à ches dints;1;0;4;;-1;5;0;0;0;0;0.0;a,A;P;1;0;I
+2572;Avoir maux à ches dints;1;0;98;;4;26;50;0;0;0;0.0;A;C;2;0;I
+2572;Avoir maux à ches dints;1;1;4;;-1;5;0;0;0;0;0.0;a,A;P;1;0;I
+2572;Avoir maux à ches dints;1;1;98;;4;50;0;0;0;0;0.0;A;C;2;0;I
+2572;Avoir maux à ches dints;2;0;4;;-1;5;0;0;0;0;0.0;a,A;P;1;0;I
+2572;Avoir maux à ches dints;2;0;98;;4;76;150;0;0;0;0.0;A;C;2;0;I
+2572;Avoir maux à ches dints;2;1;4;;-1;5;0;0;0;0;0.0;a,A;P;1;0;I
+2572;Avoir maux à ches dints;2;1;98;;4;150;0;0;0;0;0.0;A;C;2;0;I
+2573;Qu'i est mieffe c'ti-là;1;0;4;;-1;6;0;0;0;0;0.0;a,A;P;1;0;I
+2573;Qu'i est mieffe c'ti-là;1;0;96;;3;26;50;0;0;0;0.0;A;C;2;0;I
+2573;Qu'i est mieffe c'ti-là;1;0;1080;-movementPoints;-1;1;2;0;1;0;0.0;A;C;2;0;I
+2573;Qu'i est mieffe c'ti-là;1;1;4;;-1;6;0;0;0;0;0.0;a,A;P;1;0;I
+2573;Qu'i est mieffe c'ti-là;1;1;96;;3;50;0;0;0;0;0.0;A;C;2;0;I
+2573;Qu'i est mieffe c'ti-là;1;1;1080;-movementPoints;-1;1;3;0;1;0;0.0;A;C;2;0;I
+2573;Qu'i est mieffe c'ti-là;2;0;4;;-1;6;0;0;0;0;0.0;a,A;P;1;0;I
+2573;Qu'i est mieffe c'ti-là;2;0;96;;3;76;150;0;0;0;0.0;A;C;2;0;I
+2573;Qu'i est mieffe c'ti-là;2;0;1080;-movementPoints;-1;1;2;0;1;0;0.0;A;C;2;0;I
+2573;Qu'i est mieffe c'ti-là;2;1;4;;-1;6;0;0;0;0;0.0;a,A;P;1;0;I
+2573;Qu'i est mieffe c'ti-là;2;1;96;;3;150;0;0;0;0;0.0;A;C;2;0;I
+2573;Qu'i est mieffe c'ti-là;2;1;1080;-movementPoints;-1;1;3;0;1;0;0.0;A;C;2;0;I
+2591;Ancre d'échine;1;0;97;;1;66;75;0;0;0;0.0;A;P;1;0;I
+2591;Ancre d'échine;1;0;6;;-1;1;0;0;0;0;0.0;A;P;1;0;I
+2591;Ancre d'échine;1;1;97;;1;76;85;0;0;0;0.0;A;P;1;0;I
+2591;Ancre d'échine;1;1;6;;-1;1;0;0;0;0;0.0;A;P;1;0;I
+2592;Ancre Harton;1;0;112;+allDamageBonus;5;50;0;0;1;0;0.0;a;X;1;0;D
+2592;Ancre Harton;1;1;112;+allDamageBonus;5;60;0;0;1;0;0.0;a;X;1;0;D
+2593;Jet d'Ancre;1;0;96;;3;36;45;0;0;0;0.0;A;P;1;0;I
+2593;Jet d'Ancre;1;0;320;;-1;2;0;0;2;0;0.0;A;P;1;0;I
+2593;Jet d'Ancre;1;1;96;;3;46;55;0;0;0;0.0;A;P;1;0;I
+2593;Jet d'Ancre;1;1;320;;-1;4;0;0;2;0;0.0;A;P;1;0;I
+2616;Mâte l'eau;1;0;6;;-1;3;0;0;0;0;0.0;A;X;4;0;I
+2616;Mâte l'eau;1;0;278;;2;10;0;0;0;0;0.0;A;X;4;0;I
+2616;Mâte l'eau;1;1;6;;-1;3;0;0;0;0;0.0;A;X;4;0;I
+2616;Mâte l'eau;1;1;278;;2;12;0;0;0;0;0.0;A;X;4;0;I
+2619;Scie lisse;1;0;181;;-1;2951;5;0;0;0;0.0;a,A;P;1;0;I
+2620;Andésite;1;0;780;;-1;10;0;0;0;0;0.0;a,A;P;1;0;I
+2621;Scie licate;1;0;276;;1;10;0;0;0;0;0.0;A;P;1;0;I
+2621;Scie licate;1;0;8;;-1;0;0;0;0;0;0.0;A;P;1;0;I
+2621;Scie licate;1;1;276;;1;12;0;0;0;0;0.0;A;P;1;0;I
+2621;Scie licate;1;1;8;;-1;0;0;0;0;0;0.0;A;P;1;0;I
+2668;Fourniture;1;0;79;;-1;2;1;50;1;0;0.0;c,a;X;1;0;D
+2668;Fourniture;1;1;79;;-1;4;2;50;1;0;0.0;c,a;X;1;0;D
+2671;Progéniture;1;0;406;;-1;0;0;5663;0;0;0.0;A;P;1;0;I
+2671;Progéniture;1;0;405;;-1;2889;1;0;0;0;20.0;A;P;1;0;I
+2671;Progéniture;1;0;405;;-1;2890;1;0;0;0;20.0;A;P;1;0;I
+2671;Progéniture;1;0;405;;-1;2888;1;0;0;0;20.0;A;P;1;0;I
+2671;Progéniture;1;0;405;;-1;2891;1;0;0;0;20.0;A;P;1;0;I
+2671;Progéniture;1;0;405;;-1;2982;1;0;0;0;20.0;A;P;1;0;I
+2671;Progéniture;1;1;405;;-1;2889;5;0;0;0;20.0;A;P;1;0;I
+2671;Progéniture;1;1;405;;-1;2890;5;0;0;0;20.0;A;P;1;0;I
+2671;Progéniture;1;1;405;;-1;2888;5;0;0;0;20.0;A;P;1;0;I
+2671;Progéniture;1;1;405;;-1;2891;5;0;0;0;20.0;A;P;1;0;I
+2671;Progéniture;1;1;405;;-1;2982;5;0;0;0;20.0;A;P;1;0;I
+2671;Progéniture;2;0;406;;-1;0;0;5663;0;0;0.0;A;P;1;0;I
+2671;Progéniture;2;0;405;;-1;2889;1;0;0;0;20.0;A;P;1;0;I
+2671;Progéniture;2;0;405;;-1;2890;1;0;0;0;20.0;A;P;1;0;I
+2671;Progéniture;2;0;405;;-1;2888;1;0;0;0;20.0;A;P;1;0;I
+2671;Progéniture;2;0;405;;-1;2891;1;0;0;0;20.0;A;P;1;0;I
+2671;Progéniture;2;0;405;;-1;2982;1;0;0;0;20.0;A;P;1;0;I
+2671;Progéniture;2;1;405;;-1;2889;5;0;0;0;20.0;A;P;1;0;I
+2671;Progéniture;2;1;405;;-1;2890;5;0;0;0;20.0;A;P;1;0;I
+2671;Progéniture;2;1;405;;-1;2888;5;0;0;0;20.0;A;P;1;0;I
+2671;Progéniture;2;1;405;;-1;2891;5;0;0;0;20.0;A;P;1;0;I
+2671;Progéniture;2;1;405;;-1;2982;5;0;0;0;20.0;A;P;1;0;I
+2673;Lait Maternel;1;0;108;;2;91;110;0;0;0;0.0;a;C;5;0;I
+2673;Lait Maternel;1;0;112;+allDamageBonus;5;200;0;0;2;0;0.0;a;C;5;0;I
+2673;Lait Maternel;1;1;108;;2;111;130;0;0;0;0.0;a;C;5;0;I
+2673;Lait Maternel;1;1;112;+allDamageBonus;5;220;0;0;2;0;0.0;a;C;5;0;I
+2673;Lait Maternel;2;0;108;;2;151;185;0;0;0;0.0;a;C;5;0;I
+2673;Lait Maternel;2;0;112;+allDamageBonus;5;200;0;0;2;0;0.0;a;C;5;0;I
+2673;Lait Maternel;2;1;108;;2;191;225;0;0;0;0.0;a;C;5;0;I
+2673;Lait Maternel;2;1;112;+allDamageBonus;5;220;0;0;2;0;0.0;a;C;5;0;I
+2674;Foufoux;1;0;776;-permanentDamagePercent;-1;20;0;0;1;0;0.0;A;/;3;0;I
+2674;Foufoux;1;0;91;;3;71;90;0;0;0;0.0;A;/;3;0;I
+2674;Foufoux;1;1;776;-permanentDamagePercent;-1;30;0;0;1;0;0.0;A;/;3;0;I
+2674;Foufoux;1;1;91;;3;91;110;0;0;0;0.0;A;/;3;0;I
+2674;Foufoux;2;0;776;-permanentDamagePercent;-1;20;0;0;1;0;0.0;A;/;3;0;I
+2674;Foufoux;2;0;91;;3;126;160;0;0;0;0.0;A;/;3;0;I
+2674;Foufoux;2;1;776;-permanentDamagePercent;-1;30;0;0;1;0;0.0;A;/;3;0;I
+2674;Foufoux;2;1;91;;3;161;195;0;0;0;0.0;A;/;3;0;I
+2678;Farce;1;0;277;;4;5;0;0;0;0;0.0;A;P;1;0;I
+2678;Farce;1;0;97;;1;66;75;0;0;0;0.0;A;P;1;0;I
+2678;Farce;1;1;277;;4;7;0;0;0;0;0.0;A;P;1;0;I
+2678;Farce;1;1;97;;1;76;85;0;0;0;0.0;A;P;1;0;I
+2680;Foulette;1;0;118;+strength;1;500;0;0;2;0;25.0;A,a,c;C;63;0;I
+2680;Foulette;1;0;123;+chance;3;500;0;0;2;0;25.0;A,a,c;C;63;0;I
+2680;Foulette;1;0;126;+intelligence;2;500;0;0;2;0;25.0;A,a,c;C;63;0;I
+2680;Foulette;1;0;119;+agility;4;500;0;0;2;0;25.0;A,a,c;C;63;0;I
+2680;Foulette;1;1;118;+strength;1;700;0;0;2;0;25.0;A,a,c;C;63;0;I
+2680;Foulette;1;1;123;+chance;3;700;0;0;2;0;25.0;A,a,c;C;63;0;I
+2680;Foulette;1;1;126;+intelligence;2;700;0;0;2;0;25.0;A,a,c;C;63;0;I
+2680;Foulette;1;1;119;+agility;4;700;0;0;2;0;25.0;A,a,c;C;63;0;I
+2681;Foux de la fortune;1;0;112;+allDamageBonus;5;25;0;0;1;0;0.0;C;P;1;0;D
+2681;Foux de la fortune;1;0;89;;0;20;0;0;1;0;0.0;C;P;1;0;D
+2681;Foux de la fortune;1;1;112;+allDamageBonus;5;35;0;0;1;0;0.0;C;P;1;0;D
+2681;Foux de la fortune;1;1;89;;0;20;0;0;1;0;0.0;C;P;1;0;D
+2682;Foux ou rien;1;0;91;;3;16;20;0;0;0;0.0;a,A;P;1;0;I
+2682;Foux ou rien;1;0;93;;4;16;20;0;0;0;0.0;a,A;P;1;0;I
+2682;Foux ou rien;1;0;94;;2;16;20;0;0;0;0.0;a,A;P;1;0;I
+2682;Foux ou rien;1;0;92;;1;16;20;0;0;0;0.0;a,A;P;1;0;I
+2682;Foux ou rien;1;1;91;;3;26;30;0;0;0;0.0;a,A;P;1;0;I
+2682;Foux ou rien;1;1;93;;4;26;30;0;0;0;0.0;a,A;P;1;0;I
+2682;Foux ou rien;1;1;94;;2;26;30;0;0;0;0.0;a,A;P;1;0;I
+2682;Foux ou rien;1;1;92;;1;26;30;0;0;0;0.0;a,A;P;1;0;I
+2683;Foux d'amour;1;0;181;;-1;2888;4;0;0;0;50.0;A,*e5331,*e5332;P;1;0;I
+2683;Foux d'amour;1;0;181;;-1;2891;4;0;0;0;50.0;A,*e5332,*e5331;P;1;0;I
+2683;Foux d'amour;1;0;181;;-1;2888;4;0;0;0;0.0;A,*e5331,*E5332;P;1;0;I
+2683;Foux d'amour;1;0;181;;-1;2891;4;0;0;0;0.0;A,*E5331,*e5332;P;1;0;I
+2684;Toison givrée;1;0;149;;-1;0;0;971;4;0;0.0;C;P;1;0;I
+2684;Toison givrée;1;0;952;/fakeSkillForStates;-1;0;0;56;4;0;0.0;C;P;1;0;I
+2685;Malice glacée;1;0;776;-permanentDamagePercent;-1;10;0;0;1;0;0.0;A;P;1;0;I
+2685;Malice glacée;1;0;91;;3;81;100;0;0;0;0.0;A;P;1;0;I
+2685;Malice glacée;1;1;776;-permanentDamagePercent;-1;15;0;0;1;0;0.0;A;P;1;0;I
+2685;Malice glacée;1;1;91;;3;101;120;0;0;0;0.0;A;P;1;0;I
+2686;Marasme;1;0;1134;;0;1;20;0;0;0;0.0;A;P;1;0;TE
+2686;Marasme;1;1;1134;;0;1;25;0;0;0;0.0;A;P;1;0;TE
+2687;Spore Teille;1;0;108;;2;1000;0;0;0;0;0.0;C;P;1;0;CT
+2687;Spore Teille;1;0;112;+allDamageBonus;5;300;0;0;3;0;0.0;C;P;1;0;CT
+2688;Ami Célium;1;0;92;;1;66;75;0;0;0;0.0;A;X;1;0;I
+2688;Ami Célium;1;1;92;;1;76;85;0;0;0;0.0;A;X;1;0;I
+2689;Spore Héole;1;0;90;;5;10;0;0;0;0;0.0;a;C;5;0;I
+2690;Volve Hérine;1;0;112;+allDamageBonus;5;100;0;0;2;0;0.0;a,C;I;4;0;I
+2690;Volve Hérine;1;1;112;+allDamageBonus;5;120;0;0;2;0;0.0;a,C;I;4;0;I
+2691;Spore Higami;1;0;754;-tackleEvade;-1;100;0;0;1;0;0.0;A;I;6;0;I
+2691;Spore Higami;1;1;754;-tackleEvade;-1;150;0;0;1;0;0.0;A;I;6;0;I
+2692;Spore Celaine;1;0;181;;-1;2899;5;0;0;0;0.0;A;P;1;0;I
+2693;Spore Taporte;1;0;112;+allDamageBonus;5;100;0;0;1;0;0.0;C;P;1;0;DCAC
+2693;Spore Taporte;1;1;112;+allDamageBonus;5;150;0;0;1;0;0.0;C;P;1;0;DCAC
+2696;Mérule Saire;1;0;98;;4;66;75;0;0;0;0.0;A;P;1;0;I
+2696;Mérule Saire;1;0;179;-healBonus;-1;100;0;0;1;0;0.0;A;P;1;0;I
+2696;Mérule Saire;1;1;98;;4;76;85;0;0;0;0.0;A;P;1;0;I
+2696;Mérule Saire;1;1;179;-healBonus;-1;120;0;0;1;0;0.0;A;P;1;0;I
+2702;Riraule;1;0;4;;-1;3;0;0;0;0;0.0;a,A,*e7;P;1;0;I
+2703;Loute;1;0;275;;3;10;0;0;0;0;0.0;A;P;1;0;I
+2703;Loute;1;0;96;;3;61;70;0;0;0;0.0;A;P;1;0;I
+2703;Loute;1;0;754;-tackleEvade;-1;50;0;0;1;0;0.0;A;P;1;0;I
+2703;Loute;1;0;6;;-1;3;0;0;0;0;0.0;A;P;1;0;I
+2703;Loute;1;1;275;;3;13;0;0;0;0;0.0;A;P;1;0;I
+2703;Loute;1;1;96;;3;71;80;0;0;0;0.0;A;P;1;0;I
+2703;Loute;1;1;754;-tackleEvade;-1;70;0;0;1;0;0.0;A;P;1;0;I
+2703;Loute;1;1;6;;-1;3;0;0;0;0;0.0;A;P;1;0;I
+2704;Hairpay;1;0;93;;4;46;55;0;0;0;0.0;A;P;1;0;D
+2704;Hairpay;1;1;93;;4;56;65;0;0;0;0.0;A;P;1;0;D
+2705;Paixe;1;0;181;;-1;2969;5;0;0;0;0.0;A;P;1;0;I
+3444;Brume Glaciale;1;0;96;;3;76;100;0;0;0;0.0;A,e156;C;4;0;I
+3444;Brume Glaciale;1;0;116;-range;-1;4;0;0;1;0;0.0;A,e156;C;4;0;I
+3444;Brume Glaciale;1;0;950;/fakeSkillForStates;-1;0;0;7;1;0;0.0;A,e156;C;4;0;I
+3444;Brume Glaciale;1;1;96;;3;76;100;0;0;0;0.0;A,e156;C;4;0;I
+3444;Brume Glaciale;1;1;116;-range;-1;4;0;0;2;0;0.0;A,e156;C;4;0;I
+3444;Brume Glaciale;1;1;950;/fakeSkillForStates;-1;0;0;7;2;0;0.0;A,e156;C;4;0;I
+3445;Libération Glaciale;1;0;100;;0;51;75;0;0;0;0.0;A;Q;1;0;I
+3445;Libération Glaciale;1;0;1077;-resistPercent;-1;25;0;0;4;0;0.0;A;Q;1;0;I
+3445;Libération Glaciale;1;0;5;;-1;5;0;0;0;0;0.0;A;Q;5;0;I
+3445;Libération Glaciale;1;1;100;;0;101;125;0;0;0;0.0;A;Q;1;0;I
+3445;Libération Glaciale;1;1;1077;-resistPercent;-1;25;0;0;4;0;0.0;A;Q;1;0;I
+3445;Libération Glaciale;1;1;5;;-1;5;0;0;0;0;0.0;A;Q;5;0;I
+3446;Enchevêtrement Glacial;1;0;1138;;2;1;10;0;0;0;0.0;L,M,e156;P;1;0;TE
+3446;Enchevêtrement Glacial;1;1;1138;;2;1;10;0;0;0;0.0;L,M,e156;P;1;0;TE
+3447;Motivation Glaciale;1;0;128;+movementPoints;-1;4;0;0;1;0;0.0;C;P;1;0;I
+3447;Motivation Glaciale;1;0;169;-movementPoints;-1;4;0;0;1;1;0.0;C;P;1;0;I
+3447;Motivation Glaciale;1;0;111;+actionPoints;-1;1;0;0;1;0;0.0;C;P;1;0;I
+3448;Érosion Glaciale;1;0;776;-permanentDamagePercent;-1;30;0;0;2;0;0.0;A,e156;P;1;0;I
+3448;Érosion Glaciale;1;0;411;-apReduction;-1;50;0;0;2;0;0.0;A,e156;P;1;0;I
+3448;Érosion Glaciale;1;1;776;-permanentDamagePercent;-1;30;0;0;4;0;0.0;A,e156;P;1;0;I
+3448;Érosion Glaciale;1;1;411;-apReduction;-1;50;0;0;4;0;0.0;A,e156;P;1;0;I
+3467;Caroturier;1;0;93;;4;61;80;0;0;0;0.0;A;X;1;0;I
+3467;Caroturier;1;0;116;-range;-1;5;0;0;1;0;0.0;A;X;1;0;I
+3467;Caroturier;1;1;93;;4;71;90;0;0;0;0.0;A;X;1;0;I
+3467;Caroturier;1;1;116;-range;-1;6;0;0;1;0;0.0;A;X;1;0;I
+3468;Dédain;1;0;100;;0;51;70;0;0;0;0.0;A;L;1;0;I
+3468;Dédain;1;0;5;;-1;4;0;0;0;0;0.0;A;L;1;0;I
+3468;Dédain;1;1;100;;0;61;80;0;0;0;0.0;A;L;1;0;I
+3468;Dédain;1;1;5;;-1;4;0;0;0;0;0.0;A;L;1;0;I
+3469;Coupe-cuir;1;0;93;;4;51;70;0;0;0;0.0;A;P;1;0;I
+3469;Coupe-cuir;1;0;116;-range;-1;4;0;0;2;0;0.0;A;P;1;0;I
+3469;Coupe-cuir;1;1;93;;4;61;80;0;0;0;0.0;A;P;1;0;I
+3469;Coupe-cuir;1;1;116;-range;-1;5;0;0;2;0;0.0;A;P;1;0;I
+3471;Fierté;1;0;793;;-1;3470;1;0;0;0;0.0;c;P;1;0;D
+3472;Vomito;1;0;92;;1;91;110;0;0;0;0.0;A;P;1;0;I
+3472;Vomito;1;0;950;/fakeSkillForStates;-1;0;0;7;1;0;0.0;A;P;1;0;I
+3472;Vomito;1;1;92;;1;111;130;0;0;0;0.0;A;P;1;0;I
+3472;Vomito;1;1;950;/fakeSkillForStates;-1;0;0;7;1;0;0.0;A;P;1;0;I
+3473;Nerf de boeuf;1;0;96;;3;61;80;0;0;0;0.0;A;P;1;0;I
+3473;Nerf de boeuf;1;0;6;;-1;5;0;0;0;0;0.0;A;P;1;0;I
+3473;Nerf de boeuf;1;1;96;;3;71;90;0;0;0;0.0;A;P;1;0;I
+3473;Nerf de boeuf;1;1;6;;-1;5;0;0;0;0;0.0;A;P;1;0;I
+3474;Digérer pour mieux régner;1;0;792;;-1;3475;1;0;0;0;0.0;c;P;1;0;D
+3474;Digérer pour mieux régner;1;0;950;/fakeSkillForStates;-1;0;0;97;1;0;0.0;c;P;1;0;I
+3476;Ioupercute;1;0;275;;3;50;0;0;0;0;0.0;A;P;1;0;I
+3476;Ioupercute;1;0;1080;-movementPoints;-1;8;0;0;1;0;0.0;A;P;1;0;I
+3476;Ioupercute;1;1;275;;3;60;0;0;0;0;0.0;A;P;1;0;I
+3476;Ioupercute;1;1;1080;-movementPoints;-1;10;0;0;1;0;0.0;A;P;1;0;I
+3477;Cire culaire;1;0;94;;2;81;100;0;0;0;0.0;A;O;2;0;I
+3477;Cire culaire;1;0;269;intelligence;-1;100;0;0;3;0;0.0;A;O;2;0;I
+3477;Cire culaire;1;1;94;;2;91;110;0;0;0;0.0;A;O;2;0;I
+3477;Cire culaire;1;1;269;intelligence;-1;150;0;0;3;0;0.0;A;O;2;0;I
+3478;Tayezone;1;0;950;/fakeSkillForStates;-1;0;0;42;1;0;0.0;A;C;3;0;I
+3478;Tayezone;1;0;754;-tackleEvade;-1;100;0;0;1;0;0.0;A;C;3;0;I
+3478;Tayezone;1;1;950;/fakeSkillForStates;-1;0;0;42;1;0;0.0;A;C;3;0;I
+3478;Tayezone;1;1;754;-tackleEvade;-1;150;0;0;1;0;0.0;A;C;3;0;I
+3479;Taxidermie;1;0;6;;-1;7;0;0;0;0;0.0;A;P;1;0;I
+3479;Taxidermie;1;0;1080;-movementPoints;-1;6;0;0;1;0;0.0;A;P;1;0;I
+3479;Taxidermie;1;0;8;;-1;0;0;0;0;0;0.0;A;P;1;0;I
+3479;Taxidermie;1;0;950;/fakeSkillForStates;-1;0;0;7;1;0;0.0;A;P;1;0;I
+3479;Taxidermie;1;0;100;;0;61;80;0;0;0;0.0;A;P;1;0;I
+3479;Taxidermie;1;1;6;;-1;7;0;0;0;0;0.0;A;P;1;0;I
+3479;Taxidermie;1;1;1080;-movementPoints;-1;12;0;0;1;0;0.0;A;P;1;0;I
+3479;Taxidermie;1;1;8;;-1;0;0;0;0;0;0.0;A;P;1;0;I
+3479;Taxidermie;1;1;950;/fakeSkillForStates;-1;0;0;7;1;0;0.0;A;P;1;0;I
+3479;Taxidermie;1;1;100;;0;71;90;0;0;0;0.0;A;P;1;0;I
+3480;Paillage;1;0;4;;-1;3;0;0;0;0;0.0;A;P;1;0;I
+3480;Paillage;1;0;776;-permanentDamagePercent;-1;40;0;0;1;0;0.0;A;X;1;0;I
+3480;Paillage;1;0;98;;4;61;80;0;0;0;0.0;A;X;1;0;I
+3480;Paillage;1;1;4;;-1;3;0;0;0;0;0.0;A;P;1;0;I
+3480;Paillage;1;1;776;-permanentDamagePercent;-1;40;0;0;1;0;0.0;A;X;1;0;I
+3480;Paillage;1;1;98;;4;71;90;0;0;0;0.0;A;X;1;0;I
+3481;Gros sac;1;0;112;+allDamageBonus;5;1000;0;0;1;1;0.0;c;P;1;0;I
+3481;Gros sac;1;0;950;/fakeSkillForStates;-1;0;0;7;1;1;0.0;c;P;1;0;I
+3481;Gros sac;1;1;112;+allDamageBonus;5;1200;0;0;1;1;0.0;c;P;1;0;I
+3481;Gros sac;1;1;950;/fakeSkillForStates;-1;0;0;7;1;1;0.0;c;P;1;0;I
+3482;Maboule;1;0;6;;-1;10;0;0;0;0;0.0;A;P;1;0;I
+3482;Maboule;1;0;5;;-1;10;0;0;0;0;0.0;A;P;1;0;I
+3482;Maboule;1;0;1016;;1;191;210;0;0;0;0.0;A;P;1;0;I
+3482;Maboule;1;1;6;;-1;10;0;0;0;0;0.0;A;P;1;0;I
+3482;Maboule;1;1;5;;-1;10;0;0;0;0;0.0;A;P;1;0;I
+3482;Maboule;1;1;1016;;1;251;270;0;0;0;0.0;A;P;1;0;I
+3483;Gonflage;1;0;1137;;3;1;30;0;2;0;0.0;A;P;1;0;TE
+3483;Gonflage;1;1;1137;;3;1;30;0;2;0;0.0;A;P;1;0;TE
+3484;Bouffée;1;0;108;;2;91;100;0;0;0;0.0;c;P;1;0;CT
+3484;Bouffée;1;0;112;+allDamageBonus;5;600;0;0;2;0;0.0;c;P;1;0;CT
+3484;Bouffée;1;1;108;;2;111;120;0;0;0;0.0;c;P;1;0;CT
+3484;Bouffée;1;1;112;+allDamageBonus;5;800;0;0;2;0;0.0;c;P;1;0;CT
+3489;Cuir à feu doux;1;0;1099;;-1;0;0;0;0;0;0.0;a;C;63;0;I
+3489;Cuir à feu doux;1;0;753;+tackleBlock;-1;100;0;0;1;0;0.0;a;C;63;0;I
+3489;Cuir à feu doux;1;0;112;+allDamageBonus;5;300;0;0;1;0;0.0;a;C;63;0;I
+3489;Cuir à feu doux;1;0;1080;-movementPoints;-1;6;0;0;1;0;0.0;A,T;A;1;0;I
+3489;Cuir à feu doux;1;1;1099;;-1;0;0;0;0;0;0.0;a;C;63;0;I
+3489;Cuir à feu doux;1;1;753;+tackleBlock;-1;120;0;0;1;0;0.0;a;C;63;0;I
+3489;Cuir à feu doux;1;1;112;+allDamageBonus;5;400;0;0;1;0;0.0;a;C;63;0;I
+3489;Cuir à feu doux;1;1;1080;-movementPoints;-1;8;0;0;1;0;0.0;A,T;A;1;0;I
+3490;Cuir moustache;1;0;6;;-1;6;0;0;0;0;0.0;A;P;1;0;I
+3490;Cuir moustache;1;0;99;;2;21;30;0;0;0;0.0;A;P;1;0;TE
+3490;Cuir moustache;1;1;6;;-1;6;0;0;0;0;0.0;A;P;1;0;I
+3490;Cuir moustache;1;1;99;;2;31;40;0;0;0;0.0;A;P;1;0;TE
+3491;Moustacheron;1;0;279;;0;10;0;0;0;0;0.0;A;P;1;0;I
+3491;Moustacheron;1;0;99;;2;21;30;0;0;0;0.0;A;P;1;0;I
+3491;Moustacheron;1;0;93;;4;21;30;0;0;0;0.0;A;P;1;0;I
+3491;Moustacheron;1;1;279;;0;12;0;0;0;0;0.0;A;P;1;0;I
+3491;Moustacheron;1;1;99;;2;26;35;0;0;0;0.0;A;P;1;0;I
+3491;Moustacheron;1;1;93;;4;26;35;0;0;0;0.0;A;P;1;0;I
+3492;Abdomination;1;0;6;;-1;4;0;0;0;0;0.0;A;P;1;0;I
+3492;Abdomination;1;0;97;;1;71;80;0;0;0;0.0;A;P;1;0;I
+3492;Abdomination;1;0;754;-tackleEvade;-1;50;0;0;1;0;0.0;A;P;1;0;I
+3492;Abdomination;1;1;6;;-1;4;0;0;0;0;0.0;A;P;1;0;I
+3492;Abdomination;1;1;97;;1;81;90;0;0;0;0.0;A;P;1;0;I
+3492;Abdomination;1;1;754;-tackleEvade;-1;60;0;0;1;0;0.0;A;P;1;0;I
+3493;Ventromatisme;1;0;8;;-1;0;0;0;0;0;0.0;A;P;1;0;I
+3493;Ventromatisme;1;0;91;;3;71;80;0;0;0;0.0;A;P;1;0;I
+3493;Ventromatisme;1;0;950;/fakeSkillForStates;-1;0;0;7;1;0;0.0;A;P;1;0;I
+3493;Ventromatisme;1;1;8;;-1;0;0;0;0;0;0.0;A;P;1;0;I
+3493;Ventromatisme;1;1;91;;3;81;90;0;0;0;0.0;A;P;1;0;I
+3493;Ventromatisme;1;1;950;/fakeSkillForStates;-1;0;0;7;1;0;0.0;A;P;1;0;I
+3494;Bidiotisme;1;0;793;;-1;3496;1;0;0;0;0.0;c;P;1;0;DR
+3494;Bidiotisme;1;0;128;+movementPoints;-1;2;0;0;2;0;0.0;c;P;1;0;I
+3497;Brise-larmes;1;0;99;;2;71;90;0;0;0;0.0;A;L;1;0;I
+3497;Brise-larmes;1;1;99;;2;81;100;0;0;0;0.0;A;L;1;0;I
+3498;Légoglace;1;0;1042;;-1;9;0;0;0;0;0.0;A;P;1;0;I
+3498;Légoglace;1;0;1071;;0;15;0;0;0;0;0.0;A;P;1;0;I
+3498;Légoglace;1;0;8;;-1;0;0;0;0;0;0.0;A;P;1;0;I
+3498;Légoglace;1;1;1042;;-1;9;0;0;0;0;0.0;A;P;1;0;I
+3498;Légoglace;1;1;1071;;0;20;0;0;0;0;0.0;A;P;1;0;I
+3498;Légoglace;1;1;8;;-1;0;0;0;0;0;0.0;A;P;1;0;I
+3499;Eculbute;1;0;793;;-1;3500;1;0;0;0;0.0;c;P;1;0;DR
+3499;Eculbute;1;0;752;+tackleEvade;-1;50;0;0;2;0;0.0;a;X;2;0;I
+3499;Eculbute;1;1;793;;-1;3500;1;0;0;0;0.0;c;P;1;0;DR
+3499;Eculbute;1;1;752;+tackleEvade;-1;60;0;0;2;0;0.0;a;X;2;0;I
+3505;Karkanciel;1;0;1080;-movementPoints;-1;4;0;0;1;0;0.0;A;P;1;0;I
+3505;Karkanciel;1;0;96;;3;21;40;0;0;0;0.0;A;P;1;0;I
+3505;Karkanciel;1;1;1080;-movementPoints;-1;6;0;0;1;0;0.0;A;P;1;0;I
+3505;Karkanciel;1;1;96;;3;26;45;0;0;0;0.0;A;P;1;0;I
+3507;Dard Tagnan;1;0;793;;-1;3508;1;0;0;0;0.0;c;P;1;0;DR
+3509;Braguette;1;0;100;;0;61;80;0;0;0;0.0;A;P;1;0;I
+3509;Braguette;1;0;1079;-actionPoints;-1;4;0;0;1;0;0.0;A;P;1;0;I
+3509;Braguette;1;0;5;;-1;2;0;0;0;0;0.0;A;P;1;0;I
+3509;Braguette;1;1;100;;0;71;90;0;0;0;0.0;A;P;1;0;I
+3509;Braguette;1;1;1079;-actionPoints;-1;6;0;0;1;0;0.0;A;P;1;0;I
+3509;Braguette;1;1;5;;-1;2;0;0;0;0;0.0;A;P;1;0;I
+3510;Bralong;1;0;6;;-1;3;0;0;0;0;0.0;A;P;1;0;I
+3510;Bralong;1;0;1080;-movementPoints;-1;4;0;0;1;0;0.0;A;P;1;0;I
+3510;Bralong;1;0;98;;4;61;80;0;0;0;0.0;A;P;1;0;I
+3510;Bralong;1;0;5;;-1;3;0;0;0;0;0.0;A;P;1;0;I
+3510;Bralong;1;1;6;;-1;3;0;0;0;0;0.0;A;P;1;0;I
+3510;Bralong;1;1;1080;-movementPoints;-1;6;0;0;1;0;0.0;A;P;1;0;I
+3510;Bralong;1;1;98;;4;71;90;0;0;0;0.0;A;P;1;0;I
+3510;Bralong;1;1;5;;-1;3;0;0;0;0;0.0;A;P;1;0;I
+3511;Braconnage;1;0;793;;-1;3512;1;0;0;0;0.0;c;P;1;0;DR
+3511;Braconnage;1;0;128;+movementPoints;-1;2;0;0;1;0;0.0;a;X;1;0;I
+3513;Lame soeur;1;0;97;;1;61;80;0;0;0;0.0;A;L;2;0;I
+3513;Lame soeur;1;0;277;;4;30;0;0;0;0;0.0;A;L;2;0;I
+3513;Lame soeur;1;0;754;-tackleEvade;-1;100;0;0;1;0;0.0;A;L;2;0;I
+3513;Lame soeur;1;1;97;;1;71;90;0;0;0;0.0;A;L;2;0;I
+3513;Lame soeur;1;1;277;;4;40;0;0;0;0;0.0;A;L;2;0;I
+3513;Lame soeur;1;1;754;-tackleEvade;-1;150;0;0;1;0;0.0;A;L;2;0;I
+3514;Soupirsute;1;0;94;;2;61;80;0;0;0;0.0;A;V;3;0;I
+3514;Soupirsute;1;1;94;;2;71;90;0;0;0;0.0;A;V;3;0;I
+3515;Glacerbe;1;0;793;;-1;3516;1;0;0;0;0.0;c;P;1;0;M
+3515;Glacerbe;1;0;128;+movementPoints;-1;1;0;0;2;0;0.0;c;P;1;0;I
+3519;Cristallisation;1;0;128;+movementPoints;-1;3;0;0;1;0;0.0;a;a;1;0;MPA
+3519;Cristallisation;1;0;950;/fakeSkillForStates;-1;0;0;95;1;0;0.0;a;a;1;0;I
+3523;Sang froid;1;0;99;;2;81;100;0;0;0;0.0;A;P;1;0;I
+3523;Sang froid;1;0;91;;3;91;110;0;0;0;0.0;A,E153;P;1;0;I
+3523;Sang froid;1;0;950;/fakeSkillForStates;-1;0;0;95;2;0;0.0;I;P;1;0;I
+3523;Sang froid;1;1;99;;2;101;120;0;0;0;0.0;A;P;1;0;I
+3523;Sang froid;1;1;91;;3;111;130;0;0;0;0.0;A,E153;P;1;0;I
+3523;Sang froid;1;1;950;/fakeSkillForStates;-1;0;0;95;2;0;0.0;I;P;1;0;I
+3524;Glace trop physique;1;0;776;-permanentDamagePercent;-1;20;0;0;1;0;0.0;A;P;1;0;I
+3524;Glace trop physique;1;0;99;;2;51;70;0;0;0;0.0;A;P;1;0;I
+3524;Glace trop physique;1;0;1093;;4;35;0;0;0;0;0.0;A;P;1;0;I
+3524;Glace trop physique;1;0;950;/fakeSkillForStates;-1;0;0;96;1;0;0.0;A;P;1;0;I
+3524;Glace trop physique;1;1;776;-permanentDamagePercent;-1;25;0;0;1;0;0.0;A;P;1;0;I
+3524;Glace trop physique;1;1;99;;2;61;80;0;0;0;0.0;A;P;1;0;I
+3524;Glace trop physique;1;1;1093;;4;40;0;0;0;0;0.0;A;P;1;0;I
+3524;Glace trop physique;1;1;950;/fakeSkillForStates;-1;0;0;96;1;0;0.0;A;P;1;0;I
+3525;Loch;1;0;97;;1;61;80;0;0;0;0.0;A;L;1;0;I
+3525;Loch;1;0;1163;;-1;140;0;0;0;0;100.0;A;L;1;0;D
+3525;Loch;1;1;97;;1;71;90;0;0;0;0.0;A;L;1;0;I
+3525;Loch;1;1;1163;;-1;150;0;0;0;0;100.0;A;L;1;0;D
+3526;Bâfre;1;0;91;;3;51;70;0;0;0;0.0;A;P;1;0;I
+3526;Bâfre;1;0;6;;-1;6;0;0;0;0;0.0;A;P;1;0;I
+3526;Bâfre;1;0;5;;-1;6;0;0;0;0;0.0;A;P;1;0;I
+3526;Bâfre;1;1;91;;3;61;80;0;0;0;0.0;A;P;1;0;I
+3526;Bâfre;1;1;6;;-1;6;0;0;0;0;0.0;A;P;1;0;I
+3526;Bâfre;1;1;5;;-1;6;0;0;0;0;0.0;A;P;1;0;I
+3527;Drako;1;0;107;weaponDamagePercent;-1;50;0;0;0;0;0.0;a;X;1;0;DR
+3527;Drako;1;1;107;weaponDamagePercent;-1;70;0;0;0;0;0.0;a;X;1;0;DR
+3528;Jappement Dragor;1;0;92;;1;71;90;0;0;0;0.0;A;P;1;0;I
+3528;Jappement Dragor;1;0;754;-tackleEvade;-1;50;0;0;1;0;0.0;A;P;1;0;I
+3528;Jappement Dragor;1;1;92;;1;81;100;0;0;0;0.0;A;P;1;0;I
+3528;Jappement Dragor;1;1;754;-tackleEvade;-1;70;0;0;1;0;0.0;A;P;1;0;I
+3529;Morsure de soie;1;0;275;;3;20;0;0;0;0;0.0;A;P;1;0;I
+3529;Morsure de soie;1;0;6;;-1;1;0;0;0;0;0.0;A;P;1;0;I
+3529;Morsure de soie;1;1;275;;3;25;0;0;0;0;0.0;A;P;1;0;I
+3529;Morsure de soie;1;1;6;;-1;1;0;0;0;0;0.0;A;P;1;0;I
+3530;Pelage de glace;1;0;793;;-1;3531;1;0;0;0;0.0;c;P;1;0;M
+3532;Picorection;1;0;776;-permanentDamagePercent;-1;30;0;0;1;0;0.0;A;P;1;0;I
+3532;Picorection;1;0;99;;2;71;90;0;0;0;0.0;A;P;1;0;I
+3532;Picorection;1;1;776;-permanentDamagePercent;-1;35;0;0;1;0;0.0;A;P;1;0;I
+3532;Picorection;1;1;99;;2;91;110;0;0;0;0.0;A;P;1;0;I
+3534;Pligeon;1;0;4;;-1;3;0;0;0;0;0.0;A;P;1;0;I
+3534;Pligeon;1;0;99;;2;61;80;0;0;0;0.0;A;Q;1;0;I
+3534;Pligeon;1;0;179;-healBonus;-1;1000;0;0;1;0;0.0;A;Q;1;0;I
+3534;Pligeon;1;1;4;;-1;3;0;0;0;0;0.0;A;P;1;0;I
+3534;Pligeon;1;1;99;;2;81;100;0;0;0;0.0;A;Q;1;0;I
+3534;Pligeon;1;1;179;-healBonus;-1;1500;0;0;1;0;0.0;A;Q;1;0;I
+3535;Duvet Téran;1;0;793;;-1;3536;1;0;0;0;0.0;c;P;1;0;D
+3535;Duvet Téran;1;0;1040;;-1;500;0;0;1;0;0.0;c;P;1;0;I
+3535;Duvet Téran;1;0;950;/fakeSkillForStates;-1;0;0;63;2;0;0.0;c;P;1;0;I
+3535;Duvet Téran;1;1;793;;-1;3536;1;0;0;0;0.0;c;P;1;0;D
+3535;Duvet Téran;1;1;1040;;-1;600;0;0;1;0;0.0;c;P;1;0;I
+3535;Duvet Téran;1;1;950;/fakeSkillForStates;-1;0;0;63;2;0;0.0;c;P;1;0;I
+3537;Dard dard;1;0;93;;4;71;90;0;0;0;0.0;A;P;1;0;I
+3537;Dard dard;1;0;1080;-movementPoints;-1;2;0;0;1;0;0.0;A;P;1;0;I
+3537;Dard dard;1;1;93;;4;91;110;0;0;0;0.0;A;P;1;0;I
+3537;Dard dard;1;1;1080;-movementPoints;-1;3;0;0;1;0;0.0;A;P;1;0;I
+3538;Glusure;1;0;1139;;0;1;20;0;0;0;0.0;A;P;1;0;TE
+3538;Glusure;1;1;1139;;0;1;25;0;0;0;0.0;A;P;1;0;TE
+3539;Sérum à tout faire;1;0;753;+tackleBlock;-1;100;0;0;2;0;0.0;c;P;1;0;I
+3539;Sérum à tout faire;1;0;793;;-1;3540;1;0;0;0;0.0;c;P;1;0;DM
+3539;Sérum à tout faire;1;1;753;+tackleBlock;-1;150;0;0;2;0;0.0;c;P;1;0;I
+3539;Sérum à tout faire;1;1;793;;-1;3540;1;0;0;0;0.0;c;P;1;0;DM
+3541;Caduk;1;0;100;;0;51;70;0;0;0;0.0;A;P;1;0;I
+3541;Caduk;1;0;77;;-1;4;0;0;0;0;0.0;A;P;1;0;I
+3541;Caduk;1;1;100;;0;61;80;0;0;0;0.0;A;P;1;0;I
+3541;Caduk;1;1;77;;-1;5;0;0;0;0;0.0;A;P;1;0;I
+3542;Stigmatraque;1;0;92;;1;51;70;0;0;0;0.0;A;Q;4;2;I
+3542;Stigmatraque;1;0;5;;-1;2;0;0;0;0;0.0;A;Q;4;2;I
+3542;Stigmatraque;1;1;92;;1;61;80;0;0;0;0.0;A;Q;4;2;I
+3542;Stigmatraque;1;1;5;;-1;2;0;0;0;0;0.0;A;Q;4;2;I
+3543;Bractérie;1;0;793;;-1;3544;1;0;0;0;0.0;a;X;1;0;D
+3543;Bractérie;1;1;793;;-1;3544;2;0;0;0;0.0;a;X;1;0;D
+3556;Glyglyphe;1;0;401;;-1;3555;1;348;2;0;0.0;a,A;C;2;0;I
+3558;Mekabouste;1;0;402;;-1;3557;1;486;2;0;0.0;a,A;C;2;0;I
+3558;Mekabouste;1;0;97;;1;176;200;0;0;0;0.0;A,F3112,F3113,F3114;C;2;0;I
+3560;La défense c'est l'attaque;1;0;402;;-1;3559;1;296;1;0;0.0;a,A;Z;4;0;I
+3562;Liquide de refroidissement;1;0;401;;-1;3561;1;721;2;0;0.0;a,A;C;2;0;I
+3564;Surtension;1;0;402;;-1;3563;1;572;-1;0;0.0;a,A;X;1;0;I
+3572;Du fond du cœur;1;0;1080;-movementPoints;-1;10;0;0;1;0;0.0;A;X;1;0;I
+3572;Du fond du cœur;1;0;186;-damagePercent;5;200;0;0;1;0;0.0;A;X;1;0;I
+3572;Du fond du cœur;1;0;776;-permanentDamagePercent;-1;40;0;0;1;0;0.0;A;X;1;0;I
+3572;Du fond du cœur;1;0;99;;2;251;300;0;0;0;0.0;A;X;1;0;I
+3572;Du fond du cœur;1;1;1080;-movementPoints;-1;10;0;0;1;0;0.0;A;X;1;0;I
+3572;Du fond du cœur;1;1;186;-damagePercent;5;200;0;0;1;0;0.0;A;X;1;0;I
+3572;Du fond du cœur;1;1;776;-permanentDamagePercent;-1;50;0;0;1;0;0.0;A;X;1;0;I
+3572;Du fond du cœur;1;1;99;;2;301;350;0;0;0;0.0;A;X;1;0;I
+3573;Roule ma boule;1;0;97;;1;151;200;0;0;0;0.0;A;P;1;0;I
+3573;Roule ma boule;1;0;99;;2;151;200;0;0;2;50.0;A;P;1;0;I
+3573;Roule ma boule;1;0;99;;2;151;200;0;0;3;50.0;A;P;1;0;I
+3573;Roule ma boule;1;1;97;;1;201;250;0;0;0;0.0;A;P;1;0;I
+3573;Roule ma boule;1;1;99;;2;201;250;0;0;2;50.0;A;P;1;0;I
+3573;Roule ma boule;1;1;99;;2;201;250;0;0;3;50.0;A;P;1;0;I
+3574;Sinistro vole;1;0;128;+movementPoints;-1;3;0;0;2;0;0.0;g;C;2;0;I
+3574;Sinistro vole;1;0;753;+tackleBlock;-1;50;0;0;2;0;0.0;g;C;2;0;I
+3574;Sinistro vole;1;1;128;+movementPoints;-1;3;0;0;3;0;0.0;g;C;2;0;I
+3574;Sinistro vole;1;1;753;+tackleBlock;-1;50;0;0;3;0;0.0;g;C;2;0;I
+3575;De bon cœur;1;0;161;+DodgeMpLostProbability;-1;10;0;0;2;0;0.0;C;P;1;0;MPA
+3575;De bon cœur;1;1;161;+DodgeMpLostProbability;-1;15;0;0;2;0;0.0;C;P;1;0;MPA
+3576;Va te faire cuire un œuf;1;0;1135;;1;1;10;0;2;0;0.0;A;L;2;0;TE
+3576;Va te faire cuire un œuf;1;0;950;/fakeSkillForStates;-1;0;0;7;2;0;0.0;A;L;2;0;I
+3576;Va te faire cuire un œuf;1;0;786;;-1;0;0;50;2;0;0.0;A;L;2;0;D
+3576;Va te faire cuire un œuf;1;1;1135;;1;1;15;0;2;0;0.0;A;L;2;0;TE
+3576;Va te faire cuire un œuf;1;1;950;/fakeSkillForStates;-1;0;0;7;2;0;0.0;A;L;2;0;I
+3576;Va te faire cuire un œuf;1;1;786;;-1;0;0;50;2;0;0.0;A;L;2;0;D
+3578;Rafraîchissement;1;0;132;;-1;0;0;0;0;0;0.0;C;P;1;0;I
+3578;Rafraîchissement;1;0;788;;-1;407;500;2;3;0;0.0;C;P;1;0;D
+3578;Rafraîchissement;1;1;132;;-1;0;0;0;0;0;0.0;C;P;1;0;I
+3578;Rafraîchissement;1;1;788;;-1;407;600;2;3;0;0.0;C;P;1;0;D
+3579;Souffler n'est pas jouer;1;0;128;+movementPoints;-1;4;0;0;1;0;0.0;g;P;1;0;I
+3579;Souffler n'est pas jouer;1;0;117;+range;-1;4;0;0;1;0;0.0;g;P;1;0;I
+3579;Souffler n'est pas jouer;1;0;8;;-1;0;0;0;0;0;0.0;g;P;1;0;I
+3579;Souffler n'est pas jouer;1;0;950;/fakeSkillForStates;-1;0;0;7;1;0;0.0;C;P;1;0;I
+3579;Souffler n'est pas jouer;1;1;128;+movementPoints;-1;5;0;0;1;0;0.0;g;P;1;0;I
+3579;Souffler n'est pas jouer;1;1;117;+range;-1;5;0;0;1;0;0.0;g;P;1;0;I
+3579;Souffler n'est pas jouer;1;1;8;;-1;0;0;0;0;0;0.0;g;P;1;0;I
+3579;Souffler n'est pas jouer;1;1;950;/fakeSkillForStates;-1;0;0;7;1;0;0.0;C;P;1;0;I
+3580;Souffle amollissant;1;0;781;;-1;0;0;1;2;0;0.0;A;C;2;0;I
+3580;Souffle amollissant;1;0;96;;3;101;125;0;0;0;0.0;A;C;2;0;I
+3580;Souffle amollissant;1;1;781;;-1;0;0;1;2;0;0.0;A;C;2;0;I
+3580;Souffle amollissant;1;1;96;;3;130;0;0;0;0;0.0;A;C;2;0;I
+3581;La force du faible;1;0;98;;4;101;150;0;0;0;0.0;A;P;1;0;I
+3581;La force du faible;1;0;145;-allDamageBonus;5;50;0;0;3;0;0.0;A;P;1;0;I
+3581;La force du faible;1;0;112;+allDamageBonus;5;50;0;0;3;0;0.0;C;P;1;0;I
+3581;La force du faible;1;1;98;;4;101;150;0;0;0;0.0;A;P;1;0;I
+3581;La force du faible;1;1;145;-allDamageBonus;5;80;0;0;3;0;0.0;A;P;1;0;I
+3581;La force du faible;1;1;112;+allDamageBonus;5;80;0;0;3;0;0.0;C;P;1;0;I
+3582;Tranchant absorbant;1;0;93;;4;151;200;0;0;0;0.0;A;P;1;0;I
+3582;Tranchant absorbant;1;0;91;;3;151;200;0;0;0;0.0;A;P;1;0;I
+3582;Tranchant absorbant;1;0;950;/fakeSkillForStates;-1;0;0;7;1;0;0.0;A;P;1;0;I
+3582;Tranchant absorbant;1;1;93;;4;201;250;0;0;0;0.0;A;P;1;0;I
+3582;Tranchant absorbant;1;1;91;;3;201;250;0;0;0;0.0;A;P;1;0;I
+3582;Tranchant absorbant;1;1;950;/fakeSkillForStates;-1;0;0;7;1;0;0.0;A;P;1;0;I
+3584;Fraction de molaire;1;0;96;;3;51;70;0;0;0;0.0;A;P;1;0;I
+3584;Fraction de molaire;1;0;276;;1;10;0;0;0;0;0.0;A;P;1;0;I
+3584;Fraction de molaire;1;0;5;;-1;3;0;0;0;0;0.0;A;P;1;0;I
+3584;Fraction de molaire;1;1;96;;3;61;80;0;0;0;0.0;A;P;1;0;I
+3584;Fraction de molaire;1;1;276;;1;15;0;0;0;0;0.0;A;P;1;0;I
+3584;Fraction de molaire;1;1;5;;-1;3;0;0;0;0;0.0;A;P;1;0;I
+3585;Glace sèche;1;0;8;;-1;0;0;0;0;0;0.0;A;P;1;0;I
+3585;Glace sèche;1;0;94;;2;71;90;0;0;0;0.0;A;X;1;0;I
+3585;Glace sèche;1;1;8;;-1;0;0;0;0;0;0.0;A;P;1;0;I
+3585;Glace sèche;1;1;94;;2;91;110;0;0;0;0.0;A;X;1;0;I
+3586;Liqueur de Fée Ling;1;0;1109;;0;5;0;0;0;0;0.0;c;P;1;0;DM
+3586;Liqueur de Fée Ling;1;0;112;+allDamageBonus;5;300;0;0;1;0;0.0;c;P;1;0;DM
+3588;Machine Ception;1;0;92;;1;51;70;0;0;0;0.0;A;P;1;0;I
+3588;Machine Ception;1;0;1099;;-1;0;0;0;0;0;0.0;A,e3783;P;1;0;I
+3588;Machine Ception;1;1;92;;1;61;80;0;0;0;0.0;A;P;1;0;I
+3588;Machine Ception;1;1;1099;;-1;0;0;0;0;0;0.0;A,e3783;P;1;0;I
+3589;Marionnettoyage;1;0;98;;4;51;70;0;0;0;0.0;A;P;1;0;I
+3589;Marionnettoyage;1;0;116;-range;-1;6;0;0;1;0;0.0;A;P;1;0;I
+3589;Marionnettoyage;1;1;98;;4;61;80;0;0;0;0.0;A;P;1;0;I
+3589;Marionnettoyage;1;1;116;-range;-1;8;0;0;1;0;0.0;A;P;1;0;I
+3591;Clef en glaise;1;0;94;;2;51;70;0;0;0;0.0;A;P;1;0;I
+3591;Clef en glaise;1;0;275;;3;40;0;0;0;0;0.0;A;P;1;0;I
+3591;Clef en glaise;1;1;94;;2;71;90;0;0;0;0.0;A;P;1;0;I
+3591;Clef en glaise;1;1;275;;3;50;0;0;0;0;0.0;A;P;1;0;I
+3592;Clef battue;1;0;97;;1;71;90;0;0;0;0.0;A;P;1;0;I
+3592;Clef battue;1;0;6;;-1;2;0;0;0;0;0.0;A;P;1;0;I
+3592;Clef battue;1;1;97;;1;91;110;0;0;0;0.0;A;P;1;0;I
+3592;Clef battue;1;1;6;;-1;2;0;0;0;0;0.0;A;P;1;0;I
+3593;Clef nergumène;1;0;793;;-1;3594;1;0;0;0;0.0;c;P;1;0;DM
+3593;Clef nergumène;1;0;753;+tackleBlock;-1;50;0;0;1;0;0.0;c;P;1;0;I
+3593;Clef nergumène;1;0;950;/fakeSkillForStates;-1;0;0;97;1;0;0.0;c;P;1;0;I
+3593;Clef nergumène;1;1;793;;-1;3594;1;0;0;0;0.0;c;P;1;0;DM
+3593;Clef nergumène;1;1;753;+tackleBlock;-1;70;0;0;1;0;0.0;c;P;1;0;I
+3593;Clef nergumène;1;1;950;/fakeSkillForStates;-1;0;0;97;1;0;0.0;c;P;1;0;I
+3595;Envol de mort;1;0;108;;2;51;70;0;0;0;0.0;a;P;1;0;I
+3595;Envol de mort;1;0;99;;2;51;70;0;0;0;0.0;A;Q;1;0;I
+3595;Envol de mort;1;0;5;;-1;2;0;0;0;0;0.0;A;Q;1;0;I
+3595;Envol de mort;1;1;108;;2;61;80;0;0;0;0.0;a;P;1;0;I
+3595;Envol de mort;1;1;99;;2;61;80;0;0;0;0.0;A;Q;1;0;I
+3595;Envol de mort;1;1;5;;-1;2;0;0;0;0;0.0;A;Q;1;0;I
+3596;Engrenage de glace;1;0;91;;3;51;70;0;0;0;0.0;A;C;2;1;I
+3596;Engrenage de glace;1;0;776;-permanentDamagePercent;-1;30;0;0;1;0;0.0;A;C;2;1;I
+3596;Engrenage de glace;1;1;91;;3;61;80;0;0;0;0.0;A;C;2;1;I
+3596;Engrenage de glace;1;1;776;-permanentDamagePercent;-1;40;0;0;1;0;0.0;A;C;2;1;I
+3597;Rotaplumes;1;0;793;;-1;3598;1;0;0;0;0.0;c;P;1;0;DR
+3597;Rotaplumes;1;0;178;+healBonus;-1;200;0;0;2;0;0.0;c;P;1;0;I
+3599;Dé grippant;1;0;100;;0;61;80;0;0;0;0.0;A;T;1;0;I
+3599;Dé grippant;1;0;1079;-actionPoints;-1;4;0;0;1;0;0.0;A;T;1;0;I
+3599;Dé grippant;1;1;100;;0;71;90;0;0;0;0.0;A;T;1;0;I
+3599;Dé grippant;1;1;1079;-actionPoints;-1;6;0;0;1;0;0.0;A;T;1;0;I
+3600;Pétarade;1;0;96;;3;51;70;0;0;0;0.0;A;L;2;0;I
+3600;Pétarade;1;0;5;;-1;1;0;0;0;0;0.0;A;L;2;0;I
+3600;Pétarade;1;1;96;;3;61;80;0;0;0;0.0;A;L;2;0;I
+3600;Pétarade;1;1;5;;-1;1;0;0;0;0;0.0;A;L;2;0;I
+3601;Rotapousse;1;0;793;;-1;3602;1;0;0;0;0.0;c;P;1;0;D
+3601;Rotapousse;1;0;414;+pushDamageBonus;5;200;0;0;2;0;0.0;c;P;1;0;I
+3601;Rotapousse;1;1;793;;-1;3602;1;0;0;0;0.0;c;P;1;0;D
+3601;Rotapousse;1;1;414;+pushDamageBonus;5;300;0;0;2;0;0.0;c;P;1;0;I
+3603;Dégage limite;1;0;414;+pushDamageBonus;5;500;0;0;3;0;0.0;C;P;1;0;I
+3603;Dégage limite;1;0;5;;-1;3;0;0;0;0;0.0;A;P;1;0;I
+3603;Dégage limite;1;1;414;+pushDamageBonus;5;600;0;0;3;0;0.0;C;P;1;0;I
+3603;Dégage limite;1;1;5;;-1;3;0;0;0;0;0.0;A;P;1;0;I
+3604;Brûlage bête;1;0;99;;2;61;80;0;0;0;0.0;A;P;1;0;I
+3604;Brûlage bête;1;0;417;-pushDamageReduction;-1;200;0;0;1;0;0.0;A;P;1;0;I
+3604;Brûlage bête;1;1;99;;2;71;90;0;0;0;0.0;A;P;1;0;I
+3604;Brûlage bête;1;1;417;-pushDamageReduction;-1;250;0;0;1;0;0.0;A;P;1;0;I
+3605;Vidange gardien;1;0;765;;-1;0;0;0;0;0;0.0;a;C;2;1;D
+3605;Vidange gardien;1;0;112;+allDamageBonus;5;200;0;0;2;0;0.0;a;C;2;1;I
+3605;Vidange gardien;1;1;765;;-1;0;0;0;0;0;0.0;a;C;2;1;D
+3605;Vidange gardien;1;1;112;+allDamageBonus;5;300;0;0;2;0;0.0;a;C;2;1;I
+3609;Poinçon;1;0;93;;4;101;140;0;1;0;0.0;A;L;2;0;I
+3609;Poinçon;1;0;132;;-1;0;0;0;0;0;0.0;A;L;2;0;I
+3609;Poinçon;1;0;754;-tackleEvade;-1;100;0;0;2;0;0.0;A;L;2;0;I
+3609;Poinçon;1;1;93;;4;141;180;0;1;0;0.0;A;L;2;0;I
+3609;Poinçon;1;1;132;;-1;0;0;0;0;0;0.0;A;L;2;0;I
+3609;Poinçon;1;1;754;-tackleEvade;-1;200;0;0;2;0;0.0;A;L;2;0;I
+3615;Coupe-Jatte;1;0;320;;-1;4;0;0;1;0;0.0;A;P;1;0;I
+3615;Coupe-Jatte;1;0;98;;4;201;250;0;0;0;0.0;A;P;1;0;I
+3615;Coupe-Jatte;1;1;320;;-1;5;0;0;1;0;0.0;A;P;1;0;I
+3615;Coupe-Jatte;1;1;98;;4;251;300;0;0;0;0.0;A;P;1;0;I
+3616;Sentence;1;0;1160;;-1;25905;1;0;0;0;0.0;A;X;1;0;I
+3616;Sentence;1;0;97;;1;151;200;0;0;0;0.0;A;X;1;0;I
+3616;Sentence;1;0;97;;1;151;200;0;0;0;0.0;J;X;1;0;I
+3616;Sentence;1;1;1160;;-1;25905;1;0;0;0;0.0;A;X;1;0;I
+3616;Sentence;1;1;97;;1;201;250;0;0;0;0.0;A;X;1;0;I
+3616;Sentence;1;1;97;;1;201;220;0;0;0;0.0;J;X;1;0;I
+3617;Mortier;1;0;97;;1;71;80;0;0;0;0.0;A;P;1;0;I
+3617;Mortier;1;0;96;;3;71;80;0;0;0;0.0;A;P;1;0;DM
+3617;Mortier;1;1;97;;1;81;90;0;0;0;0.0;A;P;1;0;I
+3617;Mortier;1;1;96;;3;81;90;0;0;0;0.0;A;P;1;0;DM
+3618;Bondage;1;0;950;/fakeSkillForStates;-1;0;0;42;2;0;0.0;A;P;1;0;I
+3618;Bondage;1;0;782;;-1;0;0;1;2;0;0.0;A;P;1;0;I
+3618;Bondage;1;0;89;;0;10;0;0;0;0;0.0;A;P;1;0;I
+3618;Bondage;1;1;950;/fakeSkillForStates;-1;0;0;42;2;0;0.0;A;P;1;0;I
+3618;Bondage;1;1;782;;-1;0;0;1;2;0;0.0;A;P;1;0;I
+3618;Bondage;1;1;89;;0;10;0;0;0;0;0.0;A;P;1;0;I
+3618;Bondage;1;1;95;;0;50;0;0;1;0;0.0;A;P;1;0;TE
+3619;Flagellation stimulante;1;0;111;+actionPoints;-1;4;0;0;3;0;0.0;a;X;2;0;I
+3619;Flagellation stimulante;1;1;111;+actionPoints;-1;4;0;0;4;0;0.0;a;X;2;0;I
+3620;Retour à l'envoyeur;1;0;106;alignementValue;-1;0;6;100;1;0;0.0;a;X;1;0;APA|D
+3621;Dégage de qualité;1;0;112;+allDamageBonus;5;500;0;0;1;0;0.0;a;P;1;0;I
+3621;Dégage de qualité;1;0;753;+tackleBlock;-1;200;0;0;1;0;0.0;a;P;1;0;I
+3621;Dégage de qualité;1;0;1103;;-1;3;0;0;0;0;0.0;a;P;1;0;I
+3621;Dégage de qualité;1;1;112;+allDamageBonus;5;600;0;0;1;0;0.0;a;P;1;0;I
+3621;Dégage de qualité;1;1;753;+tackleBlock;-1;300;0;0;1;0;0.0;a;P;1;0;I
+3621;Dégage de qualité;1;1;1103;;-1;3;0;0;0;0;0.0;a;P;1;0;I
+3622;Hibouffonnerie;1;0;94;;2;61;80;0;0;0;0.0;A;L;3;0;I
+3622;Hibouffonnerie;1;0;269;intelligence;-1;200;0;0;2;0;0.0;A;L;3;0;I
+3622;Hibouffonnerie;1;1;94;;2;81;100;0;0;0;0.0;A;L;3;0;I
+3622;Hibouffonnerie;1;1;269;intelligence;-1;300;0;0;2;0;0.0;A;L;3;0;I
+3623;Hibougie;1;0;279;;0;30;0;0;0;0;0.0;A;P;1;0;I
+3623;Hibougie;1;1;279;;0;35;0;0;0;0;0.0;A;P;1;0;I
+3624;Hiboumerang;1;0;793;;-1;3625;1;0;0;0;0.0;a;X;1;0;DR
+3626;Stricannement;1;0;96;;3;61;80;0;0;0;0.0;A;Q;1;0;I
+3626;Stricannement;1;0;754;-tackleEvade;-1;100;0;0;1;0;0.0;A;Q;1;0;I
+3626;Stricannement;1;1;96;;3;71;90;0;0;0;0.0;A;Q;1;0;I
+3626;Stricannement;1;1;754;-tackleEvade;-1;150;0;0;1;0;0.0;A;Q;1;0;I
+3627;Strictus;1;0;97;;1;71;90;0;0;0;0.0;A;P;1;0;I
+3627;Strictus;1;0;8;;-1;0;0;0;0;0;0.0;A;P;1;0;I
+3627;Strictus;1;1;97;;1;81;100;0;0;0;0.0;A;P;1;0;I
+3627;Strictus;1;1;8;;-1;0;0;0;0;0;0.0;A;P;1;0;I
+3628;Stridicule;1;0;793;;-1;3629;1;0;0;0;0.0;c;P;1;0;DR
+3628;Stridicule;1;0;117;+range;-1;6;0;0;2;0;0.0;c;P;1;0;I
+3628;Stridicule;1;1;793;;-1;3629;1;0;0;0;0.0;c;P;1;0;DR
+3628;Stridicule;1;1;117;+range;-1;8;0;0;2;0;0.0;c;P;1;0;I
+3630;Cyclore;1;0;100;;0;71;90;0;0;0;0.0;A;P;1;0;I
+3630;Cyclore;1;0;1080;-movementPoints;-1;4;0;0;1;0;0.0;A;P;1;0;I
+3630;Cyclore;1;0;6;;-1;6;0;0;0;0;0.0;A;P;1;0;I
+3630;Cyclore;1;1;100;;0;81;100;0;0;0;0.0;A;P;1;0;I
+3630;Cyclore;1;1;1080;-movementPoints;-1;6;0;0;1;0;0.0;A;P;1;0;I
+3630;Cyclore;1;1;6;;-1;6;0;0;0;0;0.0;A;P;1;0;I
+3631;Cyclochette;1;0;93;;4;81;100;0;0;0;0.0;A;P;1;0;I
+3631;Cyclochette;1;0;8;;-1;0;0;0;0;0;0.0;A;P;1;0;I
+3631;Cyclochette;1;0;950;/fakeSkillForStates;-1;0;0;97;1;0;0.0;C;P;1;0;I
+3631;Cyclochette;1;1;93;;4;101;120;0;0;0;0.0;A;P;1;0;I
+3631;Cyclochette;1;1;8;;-1;0;0;0;0;0;0.0;A;P;1;0;I
+3631;Cyclochette;1;1;950;/fakeSkillForStates;-1;0;0;97;1;0;0.0;C;P;1;0;I
+3632;Cyclaustrophobe;1;0;1099;;-1;0;0;0;0;0;0.0;a,A,e3783;C;6;1;DM
+3632;Cyclaustrophobe;1;0;112;+allDamageBonus;5;100;0;0;1;0;0.0;a,A;C;6;0;DM
+3632;Cyclaustrophobe;1;0;99;;2;81;100;0;0;0;0.0;a,A,T;A;1;0;I
+3633;Sinistérie;1;0;96;;3;61;80;0;0;0;0.0;A;L;3;0;I
+3633;Sinistérie;1;0;116;-range;-1;4;0;0;1;0;0.0;A;L;3;0;I
+3633;Sinistérie;1;1;100;;0;71;90;0;0;0;0.0;A;L;3;0;I
+3633;Sinistérie;1;1;116;-range;-1;6;0;0;1;0;0.0;A;L;3;0;I
+3634;Diligence;1;0;93;;4;61;80;0;0;0;0.0;A;P;1;0;I
+3634;Diligence;1;0;77;;-1;4;0;0;1;0;0.0;A;P;1;0;I
+3634;Diligence;1;1;93;;4;71;90;0;0;0;0.0;A;P;1;0;I
+3634;Diligence;1;1;77;;-1;6;0;0;1;0;0.0;A;P;1;0;I
+3635;Brumidité;1;0;793;;-1;3636;1;0;0;0;0.0;c;P;1;0;DR
+3637;Tonnerre mécanique;1;0;1042;;-1;4;0;0;0;0;0.0;A;P;1;0;I
+3637;Tonnerre mécanique;1;0;99;;2;81;100;0;0;0;0.0;A;P;1;0;I
+3637;Tonnerre mécanique;1;0;950;/fakeSkillForStates;-1;0;0;76;1;0;0.0;A;P;1;0;I
+3637;Tonnerre mécanique;1;1;1042;;-1;4;0;0;0;0;0.0;A;P;1;0;I
+3637;Tonnerre mécanique;1;1;99;;2;101;120;0;0;0;0.0;A;P;1;0;I
+3637;Tonnerre mécanique;1;1;950;/fakeSkillForStates;-1;0;0;76;1;0;0.0;A;P;1;0;I
+3638;Surchauffense;1;0;92;;1;81;100;0;0;0;0.0;A;X;1;1;I
+3638;Surchauffense;1;0;754;-tackleEvade;-1;100;0;0;1;0;0.0;A;X;1;1;I
+3638;Surchauffense;1;0;950;/fakeSkillForStates;-1;0;0;42;1;0;0.0;A;X;1;1;I
+3638;Surchauffense;1;1;92;;1;101;120;0;0;0;0.0;A;X;1;1;I
+3638;Surchauffense;1;1;754;-tackleEvade;-1;150;0;0;1;0;0.0;A;X;1;1;I
+3638;Surchauffense;1;1;950;/fakeSkillForStates;-1;0;0;42;1;0;0.0;A;X;1;1;I
+3653;Contretemps;1;0;97;;1;71;90;0;0;0;0.0;A;P;1;0;I
+3653;Contretemps;1;0;275;;3;7;0;0;0;0;0.0;A;P;1;0;I
+3653;Contretemps;1;0;1099;;-1;0;0;0;0;0;0.0;A,*e56;P;1;0;I
+3653;Contretemps;1;1;97;;1;91;110;0;0;0;0.0;A;P;1;0;I
+3653;Contretemps;1;1;275;;3;10;0;0;0;0;0.0;A;P;1;0;I
+3653;Contretemps;1;1;1099;;-1;0;0;0;0;0;0.0;A,*e56;P;1;0;I
+3654;Multicomte;1;0;99;;2;61;80;0;0;0;0.0;A;C;5;3;I
+3654;Multicomte;1;0;1097;;-1;3;0;0;0;0;0.0;A;P;1;0;I
+3654;Multicomte;1;0;1031;;-1;0;0;0;0;0;0.0;C;P;1;0;I
+3654;Multicomte;1;1;99;;2;81;100;0;0;0;0.0;A;C;5;3;I
+3654;Multicomte;1;1;1097;;-1;3;0;0;0;0;0.0;A;P;1;0;I
+3654;Multicomte;1;1;1031;;-1;0;0;0;0;0;0.0;C;P;1;0;I
+3655;Jaquemart;1;0;91;;3;71;90;0;0;0;0.0;A;P;1;0;I
+3655;Jaquemart;1;0;1079;-actionPoints;-1;3;0;0;1;0;0.0;A;P;1;0;I
+3655;Jaquemart;1;1;91;;3;81;100;0;0;0;0.0;A;P;1;0;I
+3655;Jaquemart;1;1;1079;-actionPoints;-1;4;0;0;1;0;0.0;A;P;1;0;I
+3699;Saut;1;0;4;;-1;5;0;0;0;0;0.0;a,A;P;1;0;I
+3699;Saut;1;0;950;/fakeSkillForStates;-1;0;0;7;1;0;0.0;C;P;1;0;I
+3700;Spahunglif;1;0;99;;2;81;100;0;0;0;0.0;A;L;63;0;I
+3700;Spahunglif;1;0;96;;3;81;100;0;0;0;0.0;A;L;63;0;I
+3700;Spahunglif;1;0;5;;-1;8;0;0;0;0;0.0;A;L;63;0;I
+3700;Spahunglif;1;0;1080;-movementPoints;-1;3;0;0;1;0;0.0;A;L;63;0;I
+3700;Spahunglif;1;0;116;-range;-1;6;0;0;1;0;0.0;A;L;63;0;I
+3700;Spahunglif;1;0;1039;;-1;10;0;0;2;0;0.0;C;P;1;0;I
+3700;Spahunglif;1;1;99;;2;100;0;0;0;0;0.0;A;L;63;0;I
+3700;Spahunglif;1;1;96;;3;100;0;0;0;0;0.0;A;L;63;0;I
+3700;Spahunglif;1;1;5;;-1;8;0;0;0;0;0.0;A;L;63;0;I
+3700;Spahunglif;1;1;1080;-movementPoints;-1;4;0;0;1;0;0.0;A;L;63;0;I
+3700;Spahunglif;1;1;116;-range;-1;8;0;0;1;0;0.0;A;L;63;0;I
+3700;Spahunglif;1;1;1039;;-1;10;0;0;3;0;0.0;C;P;1;0;I
+4051;Arc éclectique;1;0;792;;-1;3590;1;0;0;0;0.0;C;P;1;0;D
+4196;Hypermouth;1;0;112;+allDamageBonus;5;51;60;0;2;0;0.0;a;C;2;0;I
+4196;Hypermouth;1;1;112;+allDamageBonus;5;76;85;0;2;0;0.0;a;C;2;0;I
+4197;Embrochmouth;1;0;100;;0;17;33;0;0;0;0.0;a,A;P;1;0;I
+4197;Embrochmouth;1;0;5;;-1;5;0;0;0;0;0.0;a,A;P;1;0;I
+4197;Embrochmouth;1;1;100;;0;34;0;0;0;0;0.0;a,A;P;1;0;I
+4197;Embrochmouth;1;1;5;;-1;5;0;0;0;0;0.0;a,A;P;1;0;I
+4198;Grougrou;1;0;100;;0;36;57;0;0;0;0.0;A;P;1;0;I
+4198;Grougrou;1;0;276;;1;20;0;0;0;0;0.0;A;P;1;0;I
+4198;Grougrou;1;1;100;;0;51;72;0;0;0;0.0;A;P;1;0;I
+4198;Grougrou;1;1;276;;1;25;0;0;0;0;0.0;A;P;1;0;I
+4939;Échange subtil;1;0;8;;-1;0;0;0;0;0;0.0;a,A;P;1;0;I
+4939;Échange subtil;1;0;100;;0;26;35;0;0;0;0.0;A,v90;P;1;0;I
+4939;Échange subtil;1;0;100;;0;41;50;0;0;0;0.0;A,V90,v70;P;1;0;I
+4939;Échange subtil;1;0;100;;0;61;70;0;0;0;0.0;A,V70,v50;P;1;0;I
+4939;Échange subtil;1;0;100;;0;81;90;0;0;0;0.0;A,V50;P;1;0;I
+4939;Échange subtil;1;1;8;;-1;0;0;0;0;0;0.0;a,A;P;1;0;I
+4939;Échange subtil;1;1;100;;0;36;45;0;0;0;0.0;A,v90;P;1;0;I
+4939;Échange subtil;1;1;100;;0;51;60;0;0;0;0.0;A,V90,v70;P;1;0;I
+4939;Échange subtil;1;1;100;;0;71;80;0;0;0;0.0;A,V70,v50;P;1;0;I
+4939;Échange subtil;1;1;100;;0;91;100;0;0;0;0.0;A,V50;P;1;0;I
+4940;Remontée gastrique;1;0;1075;;-1;1;0;0;0;0;0.0;a,A;P;1;0;I
+4940;Remontée gastrique;1;0;96;;3;31;40;0;0;0;0.0;A,v90;P;1;0;I
+4940;Remontée gastrique;1;0;96;;3;51;60;0;0;0;0.0;A,V90,v70;P;1;0;I
+4940;Remontée gastrique;1;0;96;;3;61;70;0;0;0;0.0;A,V70,v50;P;1;0;I
+4940;Remontée gastrique;1;0;96;;3;81;90;0;0;0;0.0;A,V50;P;1;0;I
+4940;Remontée gastrique;1;1;1075;;-1;1;0;0;0;0;0.0;a,A;P;1;0;I
+4940;Remontée gastrique;1;1;96;;3;41;50;0;0;0;0.0;A,v90;P;1;0;I
+4940;Remontée gastrique;1;1;96;;3;61;70;0;0;0;0.0;A,V90,v70;P;1;0;I
+4940;Remontée gastrique;1;1;96;;3;71;80;0;0;0;0.0;A,V70,v50;P;1;0;I
+4940;Remontée gastrique;1;1;96;;3;91;100;0;0;0;0.0;A,V50;P;1;0;I
+4943;Gonflement;1;0;6;;-1;3;0;0;0;0;0.0;A;*;3;0;I
+4943;Gonflement;1;0;96;;3;61;70;0;0;0;0.0;A;*;3;0;I
+4943;Gonflement;1;1;6;;-1;3;0;0;0;0;0.0;A;*;3;0;I
+4943;Gonflement;1;1;96;;3;81;90;0;0;0;0.0;A;*;3;0;I
+4945;Jet d'acide;1;0;100;;0;131;150;0;0;0;0.0;a,A;P;1;0;I
+4945;Jet d'acide;1;1;100;;0;151;170;0;0;0;0.0;a,A;P;1;0;I
+4949;Sécrétion;1;0;98;;4;61;70;0;0;0;0.0;a,A;P;1;0;I
+4949;Sécrétion;1;0;116;-range;-1;3;0;0;1;0;0.0;a,A;P;1;0;I
+4949;Sécrétion;1;0;1080;-movementPoints;-1;3;0;0;1;0;0.0;a,A;P;1;0;I
+4949;Sécrétion;1;1;98;;4;71;80;0;0;0;0.0;a,A;P;1;0;I
+4949;Sécrétion;1;1;116;-range;-1;3;0;0;1;0;0.0;a,A;P;1;0;I
+4949;Sécrétion;1;1;1080;-movementPoints;-1;3;0;0;1;0;0.0;a,A;P;1;0;I
+4949;Sécrétion;2;0;98;;4;61;70;0;0;0;0.0;a,A;P;1;0;I
+4949;Sécrétion;2;0;116;-range;-1;1;0;0;1;0;0.0;a,A;P;1;0;I
+4949;Sécrétion;2;0;1080;-movementPoints;-1;1;0;0;1;0;0.0;a,A;P;1;0;I
+4949;Sécrétion;2;1;98;;4;71;80;0;0;0;0.0;a,A;P;1;0;I
+4949;Sécrétion;2;1;116;-range;-1;1;0;0;1;0;0.0;a,A;P;1;0;I
+4949;Sécrétion;2;1;1080;-movementPoints;-1;1;0;0;1;0;0.0;a,A;P;1;0;I
+4950;Danse répulsive;1;0;97;;1;71;80;0;0;0;0.0;a,A;P;1;0;I
+4950;Danse répulsive;1;0;5;;-1;3;0;0;0;0;0.0;a,A;P;1;0;I
+4950;Danse répulsive;1;1;97;;1;81;90;0;0;0;0.0;a,A;P;1;0;I
+4950;Danse répulsive;1;1;5;;-1;3;0;0;0;0;0.0;a,A;P;1;0;I
+4950;Danse répulsive;2;0;97;;1;71;80;0;0;0;0.0;a,A;P;1;0;I
+4950;Danse répulsive;2;0;5;;-1;2;0;0;0;0;0.0;a,A;P;1;0;I
+4950;Danse répulsive;2;1;97;;1;81;90;0;0;0;0.0;a,A;P;1;0;I
+4950;Danse répulsive;2;1;5;;-1;2;0;0;0;0;0.0;a,A;P;1;0;I
+4954;Contamination;1;0;141;;-1;0;0;0;0;0;0.0;J;P;1;0;I
+4954;Contamination;1;0;99;;2;81;100;0;0;0;0.0;a,A;P;1;0;I
+4954;Contamination;1;0;776;-permanentDamagePercent;-1;20;0;0;1;0;0.0;a,A;P;1;0;I
+4954;Contamination;1;1;141;;-1;0;0;0;0;0;0.0;J;P;1;0;I
+4954;Contamination;1;1;99;;2;101;120;0;0;0;0.0;a,A;P;1;0;I
+4954;Contamination;1;1;776;-permanentDamagePercent;-1;20;0;0;1;0;0.0;a,A;P;1;0;I
+4955;Boulet Viral;1;0;1013;;4;200;0;0;0;0;0.0;a,A;P;1;0;I
+4955;Boulet Viral;1;1;1013;;4;240;0;0;0;0;0.0;a,A;P;1;0;I
+4961;Brûlure d'estomac;1;0;100;;0;28;32;0;0;0;0.0;A;C;2;0;I
+4961;Brûlure d'estomac;1;0;99;;2;28;32;0;0;0;0.0;A,*E479;C;2;0;I
+4961;Brûlure d'estomac;1;0;96;;3;28;32;0;0;0;0.0;A,*E480;C;2;0;I
+4961;Brûlure d'estomac;1;0;98;;4;28;32;0;0;0;0.0;A,*E481;C;2;0;I
+4961;Brûlure d'estomac;1;0;97;;1;28;32;0;0;0;0.0;A,*E482;C;2;0;I
+4961;Brûlure d'estomac;1;1;100;;0;34;38;0;0;0;0.0;A;C;2;0;I
+4961;Brûlure d'estomac;1;1;99;;2;34;38;0;0;0;0.0;A,*E479;C;2;0;I
+4961;Brûlure d'estomac;1;1;96;;3;34;38;0;0;0;0.0;A,*E480;C;2;0;I
+4961;Brûlure d'estomac;1;1;98;;4;34;38;0;0;0;0.0;A,*E481;C;2;0;I
+4961;Brûlure d'estomac;1;1;97;;1;34;38;0;0;0;0.0;A,*E482;C;2;0;I
+4963;Attaque souterraine;1;0;97;;1;71;90;0;0;0;0.0;A;P;1;0;I
+4963;Attaque souterraine;1;0;1080;-movementPoints;-1;3;0;0;1;0;0.0;A;P;1;0;I
+4963;Attaque souterraine;1;1;97;;1;91;110;0;0;0;0.0;A;P;1;0;I
+4963;Attaque souterraine;1;1;1080;-movementPoints;-1;3;0;0;1;0;0.0;A;P;1;0;I
+4973;Jet Proto;1;0;98;;4;41;50;0;0;0;0.0;a,A;P;1;0;I
+4973;Jet Proto;1;0;6;;-1;10;0;0;0;0;0.0;A,*E215;P;1;0;I
+4973;Jet Proto;1;0;293;;-1;4973;0;5;-1;0;0.0;C,*e215;P;1;0;I
+4973;Jet Proto;1;1;98;;4;51;60;0;0;0;0.0;a,A;P;1;0;I
+4973;Jet Proto;1;1;6;;-1;10;0;0;0;0;0.0;A,*E215;P;1;0;I
+4973;Jet Proto;1;1;293;;-1;4973;0;5;-1;0;0.0;C,*e215;P;1;0;I
+4975;Électrocution;1;0;99;;2;81;100;0;0;0;0.0;a,A;P;1;0;I
+4975;Électrocution;1;0;1080;-movementPoints;-1;6;0;0;1;0;0.0;a,A,*e215;P;1;0;I
+4975;Électrocution;1;0;1079;-actionPoints;-1;6;0;0;1;0;0.0;a,A,*E215;P;1;0;I
+4975;Électrocution;1;1;99;;2;101;120;0;0;0;0.0;a,A;P;1;0;I
+4975;Électrocution;1;1;1080;-movementPoints;-1;6;0;0;1;0;0.0;a,A,*e215;P;1;0;I
+4975;Électrocution;1;1;1079;-actionPoints;-1;6;0;0;1;0;0.0;a,A,*E215;P;1;0;I
+4976;Infection;1;0;776;-permanentDamagePercent;-1;20;0;0;1;0;0.0;A,*e215;a;1;0;I
+4976;Infection;1;0;5;;-1;3;0;0;0;0;0.0;A,*e215;C;3;0;I
+4976;Infection;1;0;141;;-1;0;0;0;0;0;0.0;J;Q;1;0;I
+4976;Infection;1;0;1095;;3;50;0;0;0;0;0.0;A,*E215;a;1;0;I
+4976;Infection;1;0;6;;-1;3;0;0;0;0;0.0;A,*E215;C;4;0;I
+5580;Tremblement de guerre;1;0;100;;0;31;35;0;0;0;0.0;A;C;3;0;I
+5580;Tremblement de guerre;1;0;6;;-1;2;0;0;0;0;0.0;A;C;3;0;I
+5580;Tremblement de guerre;1;0;1017;;-1;5568;1;0;0;0;0.0;A;C;3;0;I
+5583;Massacre à retardement;1;0;1042;;-1;8;0;0;0;0;0.0;A;P;1;0;I
+5583;Massacre à retardement;1;0;100;;0;41;45;0;0;0;0.0;A;P;1;0;I
+5583;Massacre à retardement;1;0;792;;-1;5618;1;0;0;0;0.0;A;P;1;0;TE
+5665;Carnageddon;1;0;100;;0;21;25;0;0;0;0.0;A;X;63;1;I
+5665;Carnageddon;1;0;1160;;-1;5657;1;0;0;0;0.0;g;X;63;1;I
+5665;Carnageddon;1;0;141;;-1;0;0;0;0;0;0.0;A,V50;X;63;0;I
+8945;Paléolitige;1;0;97;;1;41;50;0;0;0;0.0;A;P;1;0;I
+8945;Paléolitige;1;0;132;;-1;0;0;0;0;0;0.0;A;P;1;0;I
+8945;Paléolitige;1;0;293;;-1;8945;0;100;1;3;0.0;C;P;1;0;I
+8945;Paléolitige;1;1;97;;1;61;75;0;0;0;0.0;A;P;1;0;I
+8945;Paléolitige;1;1;132;;-1;0;0;0;0;0;0.0;A;P;1;0;I
+8945;Paléolitige;1;1;293;;-1;8945;0;150;1;3;0.0;C;P;1;0;I
+8946;Carroyage;1;0;99;;2;81;100;0;0;0;0.0;A;L;6;0;I
+8946;Carroyage;1;0;5;;-1;6;0;0;0;0;0.0;A;L;6;0;I
+8946;Carroyage;1;1;99;;2;121;150;0;0;0;0.0;A;L;6;0;I
+8946;Carroyage;1;1;5;;-1;6;0;0;0;0;0.0;A;L;6;0;I
+8947;Mastaba;1;0;97;;1;33;40;0;0;0;0.0;A;C;2;0;I
+8947;Mastaba;1;0;96;;3;33;40;0;0;0;0.0;A;C;2;0;I
+8947;Mastaba;1;0;1080;-movementPoints;-1;4;0;0;2;0;0.0;A;C;2;0;I
+8947;Mastaba;1;1;97;;1;49;60;0;0;0;0.0;A;C;2;0;I
+8947;Mastaba;1;1;96;;3;49;60;0;0;0;0.0;A;C;2;0;I
+8947;Mastaba;1;1;1080;-movementPoints;-1;6;0;0;2;0;0.0;A;C;2;0;I
+9054;Vers les ténèbres;1;0;1160;;-1;9053;1;0;0;0;0.0;L;a;1;0;I
+9055;Lance de l'effroi;1;0;99;;2;151;170;0;0;0;0.0;A;P;1;0;I
+9055;Lance de l'effroi;1;0;950;/fakeSkillForStates;-1;0;0;218;1;0;0.0;A;P;1;0;I
+9055;Lance de l'effroi;1;1;99;;2;181;200;0;0;0;0.0;A;P;1;0;I
+9055;Lance de l'effroi;1;1;950;/fakeSkillForStates;-1;0;0;218;1;0;0.0;A;P;1;0;I
+9056;Hantâme;1;0;4;;-1;3;0;0;0;0;0.0;A;P;1;0;I
+9056;Hantâme;1;0;99;;2;151;170;0;0;0;0.0;A;C;2;1;I
+9056;Hantâme;1;0;776;-permanentDamagePercent;-1;40;0;0;2;0;0.0;A;C;2;1;I
+9056;Hantâme;1;1;4;;-1;3;0;0;0;0;0.0;A;P;1;0;I
+9056;Hantâme;1;1;99;;2;181;200;0;0;0;0.0;A;C;2;1;I
+9056;Hantâme;1;1;776;-permanentDamagePercent;-1;40;0;0;2;0;0.0;A;C;2;1;I
+9057;Flâmi;1;0;950;/fakeSkillForStates;-1;0;0;557;2;0;0.0;a;P;1;0;I
+9057;Flâmi;1;0;950;/fakeSkillForStates;-1;0;0;558;1;0;0.0;a;P;1;0;I
+9057;Flâmi;1;0;950;/fakeSkillForStates;-1;0;0;558;1;0;0.0;C;P;1;0;I
+9057;Flâmi;1;0;792;;-1;9058;1;0;0;0;0.0;C;P;1;0;I
+9057;Flâmi;1;0;138;+damagePercent;5;400;0;0;2;0;0.0;a;P;1;0;I
+9057;Flâmi;1;0;951;/fakeSkillForStates;-1;0;0;558;0;0;0.0;a,A;a;1;0;I
+9059;Ébullition;1;0;96;;3;101;120;0;0;0;0.0;A;P;1;0;I
+9059;Ébullition;1;0;1079;-actionPoints;-1;3;0;0;1;0;0.0;A;P;1;0;I
+9059;Ébullition;1;1;96;;3;121;140;0;0;0;0.0;A;P;1;0;I
+9059;Ébullition;1;1;1079;-actionPoints;-1;3;0;0;1;0;0.0;A;P;1;0;I
+9060;Doublâme;1;0;171;-criticalHit;-1;50;0;0;2;0;0.0;A,E556;P;1;0;I
+9060;Doublâme;1;0;951;/fakeSkillForStates;-1;0;0;556;0;0;0.0;A,E556;P;1;0;I
+9061;Combustions en chaîne;1;0;1160;;-1;9062;1;0;0;0;0.0;A;X;2;0;I
+9061;Combustions en chaîne;1;1;1160;;-1;9062;2;0;0;0;0.0;A;X;2;0;I
+9063;Coupe-souffle;1;0;77;;-1;2;0;0;1;0;0.0;A;C;2;0;I
+9063;Coupe-souffle;1;0;98;;4;61;80;0;0;0;0.0;A;C;2;0;I
+9063;Coupe-souffle;1;1;77;;-1;2;0;0;1;0;0.0;A;C;2;0;I
+9063;Coupe-souffle;1;1;98;;4;81;100;0;0;0;0.0;A;C;2;0;I
+9064;Combustion spontanée;1;0;1160;;-1;9065;1;0;0;0;0.0;A,E556;P;1;0;I
+9064;Combustion spontanée;1;0;951;/fakeSkillForStates;-1;0;0;556;0;0;0.0;A,E556;P;1;0;I
+9064;Combustion spontanée;1;1;1160;;-1;9065;2;0;0;0;0.0;A,E556;P;1;0;I
+9064;Combustion spontanée;1;1;951;/fakeSkillForStates;-1;0;0;556;0;0;0.0;A,E556;P;1;0;I
+9066;Bouillie;1;0;1014;;3;150;0;0;0;0;0.0;A;P;1;0;I
+9066;Bouillie;1;0;950;/fakeSkillForStates;-1;0;0;76;1;0;0.0;A;P;1;0;I
+9066;Bouillie;1;1;1014;;3;180;0;0;0;0;0.0;A;P;1;0;I
+9066;Bouillie;1;1;950;/fakeSkillForStates;-1;0;0;76;1;0;0.0;A;P;1;0;I
+9067;Tranche-âme;1;0;97;;1;41;50;0;0;0;0.0;A;P;1;0;I
+9067;Tranche-âme;1;0;186;-damagePercent;5;100;0;0;4;0;0.0;A;P;1;0;I
+9067;Tranche-âme;1;0;138;+damagePercent;5;100;0;0;4;0;0.0;C;P;1;0;I
+9067;Tranche-âme;1;1;97;;1;51;60;0;0;0;0.0;A;P;1;0;I
+9067;Tranche-âme;1;1;186;-damagePercent;5;100;0;0;4;0;0.0;A;P;1;0;I
+9067;Tranche-âme;1;1;138;+damagePercent;5;100;0;0;4;0;0.0;C;P;1;0;I
+9068;Sens spectral;1;0;1160;;-1;9069;1;0;0;0;0.0;A,E556;P;1;0;I
+9068;Sens spectral;1;0;951;/fakeSkillForStates;-1;0;0;556;0;0;0.0;A,E556;P;1;0;I
+9070;Apparition Spectrale;1;0;1160;;-1;9071;1;0;0;0;0.0;A;P;1;0;I
+9070;Apparition Spectrale;1;0;950;/fakeSkillForStates;-1;0;0;7;1;0;0.0;A;P;1;0;I
+9070;Apparition Spectrale;1;1;1160;;-1;9071;2;0;0;0;0.0;A;P;1;0;I
+9070;Apparition Spectrale;1;1;950;/fakeSkillForStates;-1;0;0;7;1;0;0.0;A;P;1;0;I
+9072;Feu critique;1;0;99;;2;121;140;0;0;0;0.0;A;P;1;0;I
+9072;Feu critique;1;0;171;-criticalHit;-1;30;0;0;1;0;0.0;A;P;1;0;I
+9072;Feu critique;1;1;99;;2;141;160;0;0;0;0.0;A;P;1;0;I
+9072;Feu critique;1;1;171;-criticalHit;-1;30;0;0;1;0;0.0;A;P;1;0;I
+9073;Revenant;1;0;1042;;-1;63;0;0;0;0;0.0;A,E556;P;1;0;I
+9073;Revenant;1;0;77;;-1;4;0;0;1;0;0.0;A,E556;P;1;0;I
+9073;Revenant;1;0;951;/fakeSkillForStates;-1;0;0;556;0;0;0.0;A,E556;P;1;0;I
+9074;Boule d'eau;1;0;96;;3;51;60;0;0;0;0.0;A;P;1;0;I
+9074;Boule d'eau;1;0;950;/fakeSkillForStates;-1;0;0;559;1;0;0.0;C;P;1;0;I
+9074;Boule d'eau;1;1;96;;3;61;70;0;0;0;0.0;A;P;1;0;I
+9074;Boule d'eau;1;1;950;/fakeSkillForStates;-1;0;0;559;1;0;0.0;C;P;1;0;I
+9076;Lance lumière;1;0;1160;;-1;9077;1;0;0;0;0.0;A,E556;P;1;0;I
+9076;Lance lumière;1;0;951;/fakeSkillForStates;-1;0;0;556;0;0;0.0;A,E556;P;1;0;I
+9452;Cumul des Mandales;1;0;92;;1;61;80;0;0;0;0.0;A;G;1;0;I
+9452;Cumul des Mandales;1;0;417;-pushDamageReduction;-1;200;0;0;2;0;0.0;A;G;1;0;I
+9452;Cumul des Mandales;1;0;950;/fakeSkillForStates;-1;0;0;871;2;0;0.0;A;G;1;0;I
+9452;Cumul des Mandales;1;1;92;;1;91;120;0;0;0;0.0;A;G;1;0;I
+9452;Cumul des Mandales;1;1;417;-pushDamageReduction;-1;300;0;0;2;0;0.0;A;G;1;0;I
+9452;Cumul des Mandales;1;1;950;/fakeSkillForStates;-1;0;0;871;2;0;0.0;A;G;1;0;I
+9453;Siphon;1;0;98;;4;51;60;0;0;0;0.0;A;C;2;0;I
+9453;Siphon;1;0;186;-damagePercent;5;300;0;0;1;0;0.0;A;C;2;0;I
+9453;Siphon;1;1;98;;4;76;90;0;0;0;0.0;A;C;2;0;I
+9453;Siphon;1;1;417;-pushDamageReduction;-1;300;0;0;1;0;0.0;A;C;2;0;I
+9454;Aquaponey;1;0;128;+movementPoints;-1;1;0;0;1;0;0.0;a;C;2;0;MA|P|EON8
+9454;Aquaponey;1;0;117;+range;-1;1;0;0;1;0;0.0;a;C;2;0;MA|P|EON8
+9454;Aquaponey;1;0;128;+movementPoints;-1;2;0;0;1;0;0.0;a;C;2;0;R
+9454;Aquaponey;1;0;117;+range;-1;2;0;0;1;0;0.0;a;C;2;0;MPA
+9454;Aquaponey;1;1;128;+movementPoints;-1;2;0;0;1;0;0.0;a;C;2;0;MA|P|EON8
+9454;Aquaponey;1;1;117;+range;-1;2;0;0;1;0;0.0;a;C;2;0;MA|P|EON8
+9454;Aquaponey;1;1;128;+movementPoints;-1;3;0;0;1;0;0.0;a;C;2;0;R
+9454;Aquaponey;1;1;117;+range;-1;3;0;0;1;0;0.0;a;C;2;0;MPA
+9455;Franchissement;1;0;99;;2;51;60;0;0;0;0.0;A;l;1;5;I
+9455;Franchissement;1;0;1163;;-1;120;0;0;0;0;0.0;A;l;1;5;D
+9455;Franchissement;1;0;202;;-1;0;0;0;0;0;0.0;A;l;1;5;I
+9455;Franchissement;1;0;4;;-1;6;0;0;0;0;0.0;a,A;P;1;0;I
+9455;Franchissement;1;1;99;;2;76;90;0;0;0;0.0;A;l;1;5;I
+9455;Franchissement;1;1;1163;;-1;130;0;0;0;0;0.0;A;l;1;5;D
+9455;Franchissement;1;1;202;;-1;0;0;0;0;0;0.0;A;l;1;5;I
+9455;Franchissement;1;1;4;;-1;6;0;0;0;0;0.0;a,A;P;1;0;I
+9456;Monodent;1;0;96;;3;61;70;0;0;0;0.0;A;B;1;0;I
+9456;Monodent;1;0;5;;-1;2;0;0;0;0;0.0;A;B;1;0;I
+9456;Monodent;1;1;96;;3;76;90;0;0;0;0.0;A;B;1;0;I
+9456;Monodent;1;1;5;;-1;2;0;0;0;0;0.0;A;B;1;0;I
+9457;Restouté;1;0;1080;-movementPoints;-1;2;0;0;1;0;0.0;A;Q;1;0;I
+9457;Restouté;1;0;754;-tackleEvade;-1;40;0;0;1;0;0.0;A;Q;1;0;I
+9457;Restouté;1;0;755;-tackleBlock;-1;40;0;0;1;0;0.0;A;Q;1;0;I
+9457;Restouté;1;1;1080;-movementPoints;-1;3;0;0;1;0;0.0;A;Q;1;0;I
+9457;Restouté;1;1;754;-tackleEvade;-1;60;0;0;1;0;0.0;A;Q;1;0;I
+9457;Restouté;1;1;755;-tackleBlock;-1;60;0;0;1;0;0.0;A;Q;1;0;I
+9458;Talion;1;0;97;;1;51;60;0;0;0;0.0;A;P;1;0;I
+9458;Talion;1;0;950;/fakeSkillForStates;-1;0;0;663;1;0;0.0;A;P;1;0;I
+9458;Talion;1;0;792;;-1;10168;1;0;0;0;0.0;C;P;1;0;APA
+9458;Talion;1;0;792;;-1;10168;3;0;0;0;0.0;C;P;1;0;MPA
+9458;Talion;1;1;97;;1;76;90;0;0;0;0.0;A;P;1;0;I
+9458;Talion;1;1;950;/fakeSkillForStates;-1;0;0;663;1;0;0.0;A;P;1;0;I
+9458;Talion;1;1;792;;-1;10168;2;0;0;0;0.0;C;P;1;0;APA
+9458;Talion;1;1;792;;-1;10168;4;0;0;0;0.0;C;P;1;0;MPA
+9459;Profondeurs Marines;1;0;1137;;3;1;6;0;0;0;0.0;A;I;10;0;TE
+9459;Profondeurs Marines;1;0;116;-range;-1;4;0;0;2;0;0.0;A;I;10;0;I
+9459;Profondeurs Marines;1;1;1137;;3;1;9;0;0;0;0.0;A;I;10;0;TE
+9459;Profondeurs Marines;1;1;116;-range;-1;6;0;0;2;0;0.0;A;I;10;0;I
+9460;Piquants;1;0;1017;;-1;9460;2;100;0;0;0.0;C;P;1;0;D
+9460;Piquants;1;1;1017;;-1;9460;3;100;0;0;0.0;C;P;1;0;D
+9460;Piquants;2;0;1123;;-1;15;0;0;0;0;0.0;A;P;1;0;I
+9460;Piquants;3;0;1123;;-1;20;0;0;0;0;0.0;A;P;1;0;I
+9461;Morlusque;1;0;776;-permanentDamagePercent;-1;10;0;0;2;0;0.0;A;P;1;0;I
+9461;Morlusque;1;0;98;;4;21;30;0;0;0;0.0;A;P;1;0;I
+9461;Morlusque;1;0;98;;4;21;30;0;0;0;0.0;A;P;1;0;TB
+9461;Morlusque;1;0;950;/fakeSkillForStates;-1;0;0;872;2;0;0.0;A;P;1;0;I
+9461;Morlusque;1;0;98;;4;21;30;0;0;0;0.0;A;P;1;0;P
+9461;Morlusque;1;1;776;-permanentDamagePercent;-1;15;0;0;2;0;0.0;A;P;1;0;I
+9461;Morlusque;1;1;98;;4;31;45;0;0;0;0.0;A;P;1;0;I
+9461;Morlusque;1;1;98;;4;31;45;0;0;0;0.0;A;P;1;0;TB
+9461;Morlusque;1;1;950;/fakeSkillForStates;-1;0;0;872;2;0;0.0;A;P;1;0;I
+9461;Morlusque;1;1;98;;4;31;45;0;0;0;0.0;A;P;1;0;P
+9462;Hydraire;1;0;96;;3;51;60;0;0;0;0.0;A;C;2;0;I
+9462;Hydraire;1;0;202;;-1;0;0;0;0;0;0.0;A;C;2;0;I
+9462;Hydraire;1;0;400;;-1;9462;2;658;0;0;0.0;A;C;2;0;I
+9462;Hydraire;1;1;96;;3;76;90;0;0;0;0.0;A;C;2;0;I
+9462;Hydraire;1;1;202;;-1;0;0;0;0;0;0.0;A;C;2;0;I
+9462;Hydraire;1;1;400;;-1;9462;3;658;0;0;0.0;A;C;2;0;I
+9462;Hydraire;2;0;96;;3;51;60;0;0;0;0.0;A;C;2;0;I
+9462;Hydraire;2;0;202;;-1;0;0;0;0;0;0.0;A;C;2;0;I
+9462;Hydraire;3;0;96;;3;76;90;0;0;0;0.0;A;C;2;0;I
+9462;Hydraire;3;0;202;;-1;0;0;0;0;0;0.0;A;C;2;0;I
+9463;Nagellan;1;0;950;/fakeSkillForStates;-1;0;0;96;1;0;0.0;C;P;1;0;I
+9464;Putréfaction Marine;1;0;781;;-1;0;0;1;1;0;0.0;A;P;1;0;I
+9464;Putréfaction Marine;1;0;98;;4;41;60;0;0;0;0.0;A,E872;P;1;0;I
+9464;Putréfaction Marine;1;0;406;;-1;0;0;9461;0;0;0.0;A,E872;P;1;0;I
+9464;Putréfaction Marine;1;1;781;;-1;0;0;1;1;0;0.0;A;P;1;0;I
+9464;Putréfaction Marine;1;1;98;;4;61;90;0;0;0;0.0;A,E872;P;1;0;I
+9464;Putréfaction Marine;1;1;406;;-1;0;0;9461;0;0;0.0;A,E872;P;1;0;I
+9465;Coup de Pince;1;0;97;;1;41;50;0;0;0;0.0;A;P;1;0;I
+9465;Coup de Pince;1;0;1135;;1;1;4;0;0;0;0.0;A;P;1;0;TE
+9465;Coup de Pince;1;1;97;;1;61;75;0;0;0;0.0;A;P;1;0;I
+9465;Coup de Pince;1;1;1135;;1;1;6;0;0;0;0.0;A;P;1;0;TE
+9466;Vapeur;1;0;99;;2;51;60;0;0;0;0.0;A;C;2;0;I
+9466;Vapeur;1;1;99;;2;76;90;0;0;0;0.0;A;C;2;0;I
+9544;Pantang;1;0;98;;4;81;100;0;0;0;0.0;A;P;1;0;I
+9544;Pantang;1;0;950;/fakeSkillForStates;-1;0;0;885;3;0;0.0;A;P;1;0;I
+9544;Pantang;1;0;1077;-resistPercent;-1;20;0;0;3;0;0.0;J,*E884;Q;1;0;I
+9544;Pantang;1;1;98;;4;121;150;0;0;0;0.0;A;P;1;0;I
+9544;Pantang;1;1;950;/fakeSkillForStates;-1;0;0;885;3;0;0.0;A;P;1;0;I
+9544;Pantang;1;1;1077;-resistPercent;-1;30;0;0;3;0;0.0;J,*E884;Q;1;0;I
+9545;Vindicte;1;0;792;;-1;9546;1;0;0;0;0.0;a;P;1;0;MPA
+9545;Vindicte;1;0;792;;-1;9547;1;0;0;0;0.0;a;P;1;0;D
+9545;Vindicte;1;0;792;;-1;9548;1;0;0;0;0.0;a;P;1;0;APA
+9545;Vindicte;1;1;792;;-1;9546;2;0;0;0;0.0;a;P;1;0;MPA
+9545;Vindicte;1;1;792;;-1;9547;2;0;0;0;0.0;a;P;1;0;D
+9545;Vindicte;1;1;792;;-1;9548;2;0;0;0;0.0;a;P;1;0;APA
+9552;Offrande Monolithique;1;0;792;;-1;9553;1;0;0;0;0.0;a,F5121,e74;P;1;0;I
+9555;Étoile de Mer;1;0;4;;-1;3;0;0;0;0;0.0;a,A,*e7;P;1;0;I
+9555;Étoile de Mer;1;0;401;;-1;9555;2;285;1;0;0.0;A;";";1;0;I
+9555;Étoile de Mer;1;0;1091;;-1;9555;3;285;1;0;0.0;A;";";1;0;I
+9555;Étoile de Mer;2;0;96;;3;81;100;0;0;0;0.0;A;";";1;0;I
+9555;Étoile de Mer;2;0;202;;-1;0;0;0;0;0;0.0;a,A;";";1;0;I
+9555;Étoile de Mer;3;0;168;-actionPoints;-1;4;0;0;-1;0;0.0;A;";";1;0;I
+9555;Étoile de Mer;3;0;169;-movementPoints;-1;2;0;0;-1;0;0.0;A;";";1;0;I
+9555;Étoile de Mer;4;0;4;;-1;3;0;0;0;0;0.0;a,A,*e7;P;1;0;I
+9555;Étoile de Mer;4;0;401;;-1;9555;2;285;1;0;0.0;A;C;2;0;I
+9555;Étoile de Mer;4;0;1091;;-1;9555;3;285;1;0;0.0;A;C;2;0;I
+10333;Triple attaque;1;0;100;;0;121;130;0;0;0;0.0;A;T;1;0;I
+10333;Triple attaque;1;0;754;-tackleEvade;-1;50;0;0;2;0;0.0;A;T;1;0;I
+10333;Triple attaque;1;0;1160;;-1;10336;1;0;0;0;0.0;L,*e695;T;1;0;I
+10333;Triple attaque;1;1;100;;0;151;160;0;0;0;0.0;A;T;1;0;I
+10333;Triple attaque;1;1;754;-tackleEvade;-1;50;0;0;2;0;0.0;A;T;1;0;I
+10333;Triple attaque;1;1;1160;;-1;10336;1;0;0;0;0.0;L,*e695;T;1;0;I
+10334;Ninrmure;1;0;8;;-1;0;0;0;0;0;0.0;a;P;1;0;I
+10334;Ninrmure;1;0;765;;-1;0;0;0;0;0;0.0;a;P;1;0;D
+10334;Ninrmure;1;0;1039;;-1;15;0;0;1;0;0.0;C;P;1;0;I
+10335;Ninfluence;1;0;2017;;-1;10410;1;4;0;0;0.0;L;a;1;0;I
+10335;Ninfluence;1;0;406;;-1;0;0;10332;0;0;0.0;C;P;1;0;I
+10335;Ninfluence;1;0;950;/fakeSkillForStates;-1;0;0;97;1;0;0.0;C;P;1;0;I
+10337;Lance-pierre;1;0;1160;;-1;10367;1;0;0;0;0.0;A,*e695;P;1;0;I
+10337;Lance-pierre;1;0;1160;;-1;10368;1;0;0;0;0.0;A,*E695;P;1;0;I
+10337;Lance-pierre;1;0;1160;;-1;10336;1;0;0;0;0.0;L;P;1;0;I
+10337;Lance-pierre;1;0;98;;4;141;150;0;0;0;0.0;A,*e695;P;1;0;I
+10337;Lance-pierre;1;0;98;;4;301;310;0;0;0;0.0;A,*E695;P;1;0;I
+10337;Lance-pierre;1;0;950;/fakeSkillForStates;-1;0;0;218;1;0;0.0;A,*E695;P;1;0;I
+10337;Lance-pierre;1;1;1160;;-1;10367;1;0;0;0;0.0;A,*e695;P;1;0;I
+10337;Lance-pierre;1;1;1160;;-1;10368;1;0;0;0;0.0;A,*E695;P;1;0;I
+10337;Lance-pierre;1;1;1160;;-1;10336;1;0;0;0;0.0;L;P;1;0;I
+10337;Lance-pierre;1;1;98;;4;171;180;0;0;0;0.0;A,*e695;P;1;0;I
+10337;Lance-pierre;1;1;98;;4;361;370;0;0;0;0.0;A,*E695;P;1;0;I
+10337;Lance-pierre;1;1;950;/fakeSkillForStates;-1;0;0;218;1;0;0.0;A,*E695;P;1;0;I
+10338;Forte tête;1;0;1041;;-1;2;0;0;0;0;0.0;A;P;1;0;I
+10338;Forte tête;1;0;5;;-1;2;0;0;0;0;0.0;A;P;1;0;I
+10338;Forte tête;1;0;1080;-movementPoints;-1;4;0;0;1;0;0.0;A;P;1;0;I
+10339;Coup de cornes;1;0;1160;;-1;10369;1;0;0;0;0.0;A,*e695;P;1;0;I
+10339;Coup de cornes;1;0;1160;;-1;10369;1;0;0;0;0.0;A,*E695;P;1;0;I
+10339;Coup de cornes;1;0;1160;;-1;10336;1;0;0;0;0.0;L;P;1;0;I
+10339;Coup de cornes;1;0;776;-permanentDamagePercent;-1;20;0;0;2;0;0.0;A;P;1;0;I
+10339;Coup de cornes;1;0;99;;2;151;170;0;0;0;0.0;A,*e695;P;1;0;I
+10339;Coup de cornes;1;0;99;;2;301;320;0;0;0;0.0;A,*E695;P;1;0;I
+10339;Coup de cornes;1;0;1033;-vitality;-1;25;0;0;-1;0;0.0;A,*E695;P;1;0;I
+10339;Coup de cornes;1;1;1160;;-1;10369;1;0;0;0;0.0;A,*e695;P;1;0;I
+10339;Coup de cornes;1;1;1160;;-1;10369;1;0;0;0;0.0;A,*E695;P;1;0;I
+10339;Coup de cornes;1;1;1160;;-1;10336;1;0;0;0;0.0;L;P;1;0;I
+10339;Coup de cornes;1;1;776;-permanentDamagePercent;-1;20;0;0;2;0;0.0;A;P;1;0;I
+10339;Coup de cornes;1;1;99;;2;181;200;0;0;0;0.0;A,*e695;P;1;0;I
+10339;Coup de cornes;1;1;99;;2;361;380;0;0;0;0.0;A,*E695;P;1;0;I
+10339;Coup de cornes;1;1;1033;-vitality;-1;25;0;0;-1;0;0.0;A,*E695;P;1;0;I
+10340;Bélier;1;0;1042;;-1;5;0;0;0;0;0.0;a,A;P;1;0;I
+10340;Bélier;1;0;1039;;-1;15;0;0;2;0;0.0;C;P;1;0;I
+10341;Marteau pillon;1;0;792;;-1;10371;1;0;0;0;0.0;C,*e695;P;1;0;I
+10341;Marteau pillon;1;0;792;;-1;10372;1;0;0;0;0.0;C,*E695;P;1;0;I
+10341;Marteau pillon;1;0;1160;;-1;10336;1;0;0;0;0.0;L;C;3;1;I
+10341;Marteau pillon;1;0;1160;;-1;10336;1;0;0;0;0.0;L,*E695;C;5;4;I
+10341;Marteau pillon;1;0;96;;3;101;110;0;0;0;0.0;A,*e695;C;3;1;I
+10341;Marteau pillon;1;0;1079;-actionPoints;-1;4;0;0;1;0;0.0;A,*e695;C;3;1;I
+10341;Marteau pillon;1;0;1079;-actionPoints;-1;7;0;0;1;0;0.0;A,*E695;C;5;1;I
+10341;Marteau pillon;1;0;96;;3;201;210;0;0;0;0.0;A,*E695;C;5;1;I
+10341;Marteau pillon;1;1;792;;-1;10371;1;0;0;0;0.0;C,*e695;P;1;0;I
+10341;Marteau pillon;1;1;792;;-1;10372;1;0;0;0;0.0;C,*E695;P;1;0;I
+10341;Marteau pillon;1;1;1160;;-1;10336;1;0;0;0;0.0;L;C;3;1;I
+10341;Marteau pillon;1;1;1160;;-1;10336;1;0;0;0;0.0;L,*E695;C;5;4;I
+10341;Marteau pillon;1;1;96;;3;121;130;0;0;0;0.0;A,*e695;C;3;1;I
+10341;Marteau pillon;1;1;1079;-actionPoints;-1;4;0;0;1;0;0.0;A,*e695;C;3;1;I
+10341;Marteau pillon;1;1;1079;-actionPoints;-1;7;0;0;1;0;0.0;A,*E695;C;5;1;I
+10341;Marteau pillon;1;1;96;;3;241;250;0;0;0;0.0;A,*E695;C;5;1;I
+10342;Nimpulsion;1;0;5;;-1;4;0;0;0;0;0.0;A;P;1;0;I
+10342;Nimpulsion;1;0;1042;;-1;2;0;0;0;0;0.0;A;P;1;0;I
+10342;Nimpulsion;1;0;171;-criticalHit;-1;50;0;0;2;0;0.0;A;P;1;0;I
+10343;Hachis;1;0;97;;1;101;110;0;0;0;0.0;A;X;3;0;I
+10343;Hachis;1;0;116;-range;-1;6;0;0;1;0;0.0;A;X;3;0;I
+10343;Hachis;1;0;1160;;-1;10336;1;0;0;0;0.0;L,*e695;X;3;0;I
+10343;Hachis;1;1;97;;1;121;130;0;0;0;0.0;A;X;3;0;I
+10343;Hachis;1;1;116;-range;-1;6;0;0;1;0;0.0;A;X;3;0;I
+10343;Hachis;1;1;1160;;-1;10336;1;0;0;0;0.0;L,*e695;X;3;0;I
+10344;Nimplantation;1;0;1160;;-1;10404;1;0;0;0;0.0;A;a;1;0;I
+10344;Nimplantation;1;0;406;;-1;0;0;10332;0;0;0.0;C;P;1;0;I
+10344;Nimplantation;1;0;169;-movementPoints;-1;100;0;0;1;0;0.0;A;a;1;0;I
+10345;Gigantosité;1;0;950;/fakeSkillForStates;-1;0;0;7;1;0;0.0;A;P;1;0;I
+10348;Empalement royal;1;0;100;;0;101;120;0;0;0;0.0;a,A;P;1;0;I
+10348;Empalement royal;1;0;776;-permanentDamagePercent;-1;40;0;0;2;0;0.0;a,A;P;1;0;I
+10348;Empalement royal;1;0;1160;;-1;10336;1;0;0;0;0.0;L,*e695;P;1;0;I
+10348;Empalement royal;1;0;1077;-resistPercent;-1;10;0;0;-1;0;0.0;a,A;P;1;0;I
+10348;Empalement royal;1;1;100;;0;131;150;0;0;0;0.0;a,A;P;1;0;I
+10348;Empalement royal;1;1;776;-permanentDamagePercent;-1;40;0;0;2;0;0.0;a,A;P;1;0;I
+10348;Empalement royal;1;1;1160;;-1;10336;1;0;0;0;0.0;L,*e695;P;1;0;I
+10348;Empalement royal;1;1;1077;-resistPercent;-1;10;0;0;-1;0;0.0;a,A;P;1;0;I
+10349;Ninflitration;1;0;4;;-1;5;0;0;0;0;0.0;a,A;P;1;0;I
+10349;Ninflitration;1;0;98;;4;81;100;0;0;0;0.0;A;G;1;0;I
+10349;Ninflitration;1;0;1080;-movementPoints;-1;4;0;0;1;0;0.0;A;G;1;0;I
+10349;Ninflitration;1;1;4;;-1;5;0;0;0;0;0.0;a,A;P;1;0;I
+10349;Ninflitration;1;1;98;;4;101;120;0;0;0;0.0;A;G;1;0;I
+10349;Ninflitration;1;1;1080;-movementPoints;-1;4;0;0;1;0;0.0;A;G;1;0;I
+10350;Nintrépidité;1;0;128;+movementPoints;-1;2;0;0;1;0;0.0;g;a;1;0;I
+10350;Nintrépidité;1;0;1040;;-1;1500;0;0;1;0;0.0;g;a;1;0;I
+12341;Embrouille de Pwâk;1;0;96;;3;13;20;0;0;0;0.0;a,A;P;1;0;I
+12341;Embrouille de Pwâk;1;0;97;;1;13;20;0;0;0;0.0;a,A;P;1;0;I
+12341;Embrouille de Pwâk;1;0;98;;4;13;20;0;0;0;0.0;a,A;P;1;0;I
+12341;Embrouille de Pwâk;1;0;99;;2;13;20;0;0;0;0.0;a,A;P;1;0;I
+12341;Embrouille de Pwâk;1;1;96;;3;17;26;0;0;0;0.0;a,A;P;1;0;I
+12341;Embrouille de Pwâk;1;1;97;;1;17;26;0;0;0;0.0;a,A;P;1;0;I
+12341;Embrouille de Pwâk;1;1;98;;4;17;26;0;0;0;0.0;a,A;P;1;0;I
+12341;Embrouille de Pwâk;1;1;99;;2;17;26;0;0;0;0.0;a,A;P;1;0;I
+12342;Ovation;1;0;128;+movementPoints;-1;2;0;0;1;0;0.0;a;C;2;1;I
+12342;Ovation;1;0;138;+damagePercent;5;20;0;0;1;0;0.0;a;C;2;1;I
+12343;Régénération printanière;1;0;1109;;0;20;0;0;0;0;0.0;C;P;1;0;TE
+29413;Cuite epik et colegram;1;0;1020;;-1;200;0;0;1;0;0.0;a;P;1;0;I
+29413;Cuite epik et colegram;1;0;1109;;0;2;0;0;0;0;0.0;a;P;1;0;I
+29413;Cuite epik et colegram;2;0;1020;;-1;200;0;0;1;0;0.0;a;P;1;0;I
+29413;Cuite epik et colegram;2;0;1109;;0;2;0;0;0;0;0.0;a;P;1;0;I
+29413;Cuite epik et colegram;3;0;1020;;-1;200;0;0;1;0;0.0;a;P;1;0;I
+29413;Cuite epik et colegram;3;0;1109;;0;2;0;0;0;0;0.0;a;P;1;0;I
+29413;Cuite epik et colegram;4;0;1020;;-1;200;0;0;1;0;0.0;a;P;1;0;I
+29413;Cuite epik et colegram;4;0;1109;;0;3;0;0;0;0;0.0;a;P;1;0;I
+29413;Cuite epik et colegram;5;0;1020;;-1;200;0;0;1;0;0.0;a;P;1;0;I
+29413;Cuite epik et colegram;5;0;1109;;0;3;0;0;0;0;0.0;a;P;1;0;I
+29413;Cuite epik et colegram;6;0;1020;;-1;200;0;0;1;0;0.0;a;P;1;0;I
+29413;Cuite epik et colegram;6;0;1109;;0;3;0;0;0;0;0.0;a;P;1;0;I
+29413;Cuite epik et colegram;7;0;1020;;-1;200;0;0;1;0;0.0;a;P;1;0;I
+29413;Cuite epik et colegram;7;0;1109;;0;4;0;0;0;0;0.0;a;P;1;0;I
+29413;Cuite epik et colegram;8;0;1020;;-1;200;0;0;1;0;0.0;a;P;1;0;I
+29413;Cuite epik et colegram;8;0;1109;;0;4;0;0;0;0;0.0;a;P;1;0;I
+29413;Cuite epik et colegram;9;0;1020;;-1;200;0;0;1;0;0.0;a;P;1;0;I
+29413;Cuite epik et colegram;9;0;1109;;0;4;0;0;0;0;0.0;a;P;1;0;I
+29413;Cuite epik et colegram;10;0;1020;;-1;200;0;0;1;0;0.0;a;P;1;0;I
+29413;Cuite epik et colegram;10;0;1109;;0;5;0;0;0;0;0.0;a;P;1;0;I
+29413;Cuite epik et colegram;11;0;1020;;-1;200;0;0;1;0;0.0;a;P;1;0;I
+29413;Cuite epik et colegram;11;0;1109;;0;5;0;0;0;0;0.0;a;P;1;0;I
+29414;Chauffe qui peut;1;0;97;;1;34;40;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;1;0;99;;2;34;40;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;1;0;96;;3;34;40;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;1;0;98;;4;34;40;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;1;0;6;;-1;4;0;0;0;0;0.0;A;P;1;0;I
+29414;Chauffe qui peut;1;0;1041;;-1;4;0;0;0;0;0.0;a,A;P;1;0;I
+29414;Chauffe qui peut;1;0;1109;;0;10;0;0;0;0;0.0;a;C;5;0;I
+29414;Chauffe qui peut;2;0;97;;1;39;45;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;2;0;99;;2;39;45;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;2;0;96;;3;39;45;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;2;0;98;;4;39;45;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;2;0;6;;-1;4;0;0;0;0;0.0;A;P;1;0;I
+29414;Chauffe qui peut;2;0;1041;;-1;4;0;0;0;0;0.0;a,A;P;1;0;I
+29414;Chauffe qui peut;2;0;1109;;0;10;0;0;0;0;0.0;a;C;5;0;I
+29414;Chauffe qui peut;3;0;97;;1;43;50;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;3;0;99;;2;43;50;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;3;0;96;;3;43;50;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;3;0;98;;4;43;50;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;3;0;6;;-1;4;0;0;0;0;0.0;A;P;1;0;I
+29414;Chauffe qui peut;3;0;1041;;-1;4;0;0;0;0;0.0;a,A;P;1;0;I
+29414;Chauffe qui peut;3;0;1109;;0;10;0;0;0;0;0.0;a;C;5;0;I
+29414;Chauffe qui peut;4;0;97;;1;53;62;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;4;0;99;;2;53;62;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;4;0;96;;3;53;62;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;4;0;98;;4;53;62;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;4;0;6;;-1;4;0;0;0;0;0.0;A;P;1;0;I
+29414;Chauffe qui peut;4;0;1041;;-1;4;0;0;0;0;0.0;a,A;P;1;0;I
+29414;Chauffe qui peut;4;0;1109;;0;10;0;0;0;0;0.0;a;C;5;0;I
+29414;Chauffe qui peut;5;0;97;;1;62;72;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;5;0;99;;2;62;72;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;5;0;96;;3;62;72;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;5;0;98;;4;62;72;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;5;0;6;;-1;4;0;0;0;0;0.0;A;P;1;0;I
+29414;Chauffe qui peut;5;0;1041;;-1;4;0;0;0;0;0.0;a,A;P;1;0;I
+29414;Chauffe qui peut;5;0;1109;;0;10;0;0;0;0;0.0;a;C;5;0;I
+29414;Chauffe qui peut;6;0;97;;1;69;80;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;6;0;99;;2;69;80;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;6;0;96;;3;69;80;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;6;0;98;;4;69;80;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;6;0;6;;-1;4;0;0;0;0;0.0;A;P;1;0;I
+29414;Chauffe qui peut;6;0;1041;;-1;4;0;0;0;0;0.0;a,A;P;1;0;I
+29414;Chauffe qui peut;6;0;1109;;0;10;0;0;0;0;0.0;a;C;5;0;I
+29414;Chauffe qui peut;7;0;97;;1;80;93;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;7;0;99;;2;80;93;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;7;0;96;;3;80;93;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;7;0;98;;4;80;93;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;7;0;6;;-1;4;0;0;0;0;0.0;A;P;1;0;I
+29414;Chauffe qui peut;7;0;1041;;-1;4;0;0;0;0;0.0;a,A;P;1;0;I
+29414;Chauffe qui peut;7;0;1109;;0;10;0;0;0;0;0.0;a;C;5;0;I
+29414;Chauffe qui peut;8;0;97;;1;89;103;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;8;0;99;;2;89;103;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;8;0;96;;3;89;103;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;8;0;98;;4;89;103;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;8;0;6;;-1;4;0;0;0;0;0.0;A;P;1;0;I
+29414;Chauffe qui peut;8;0;1041;;-1;4;0;0;0;0;0.0;a,A;P;1;0;I
+29414;Chauffe qui peut;8;0;1109;;0;10;0;0;0;0;0.0;a;C;5;0;I
+29414;Chauffe qui peut;9;0;97;;1;107;124;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;9;0;99;;2;107;124;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;9;0;96;;3;107;124;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;9;0;98;;4;107;124;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;9;0;6;;-1;4;0;0;0;0;0.0;A;P;1;0;I
+29414;Chauffe qui peut;9;0;1041;;-1;4;0;0;0;0;0.0;a,A;P;1;0;I
+29414;Chauffe qui peut;9;0;1109;;0;10;0;0;0;0;0.0;a;C;5;0;I
+29414;Chauffe qui peut;10;0;97;;1;121;141;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;10;0;99;;2;121;141;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;10;0;96;;3;121;141;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;10;0;98;;4;121;141;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;10;0;6;;-1;4;0;0;0;0;0.0;A;P;1;0;I
+29414;Chauffe qui peut;10;0;1041;;-1;4;0;0;0;0;0.0;a,A;P;1;0;I
+29414;Chauffe qui peut;10;0;1109;;0;10;0;0;0;0;0.0;a;C;5;0;I
+29414;Chauffe qui peut;11;0;97;;1;147;170;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;11;0;99;;2;147;170;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;11;0;96;;3;147;170;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;11;0;98;;4;147;170;0;0;0;25.0;A;P;1;0;I
+29414;Chauffe qui peut;11;0;6;;-1;4;0;0;0;0;0.0;A;P;1;0;I
+29414;Chauffe qui peut;11;0;1041;;-1;4;0;0;0;0;0.0;a,A;P;1;0;I
+29414;Chauffe qui peut;11;0;1109;;0;10;0;0;0;0;0.0;a;C;5;0;I
+29415;Coup de Pression;1;0;1076;+resistPercent;-1;40;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;1;0;950;/fakeSkillForStates;-1;0;0;96;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;1;0;128;+movementPoints;-1;6;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;1;0;111;+actionPoints;-1;6;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;1;0;1171;+dealtDamageMultiplier;-1;100;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;1;0;140;passTurn;-1;0;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;1;0;950;/fakeSkillForStates;-1;0;0;5356;2;0;0.0;a;P;1;0;I
+29415;Coup de Pression;2;0;1076;+resistPercent;-1;40;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;2;0;950;/fakeSkillForStates;-1;0;0;96;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;2;0;128;+movementPoints;-1;6;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;2;0;111;+actionPoints;-1;6;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;2;0;1171;+dealtDamageMultiplier;-1;100;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;2;0;140;passTurn;-1;0;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;2;0;950;/fakeSkillForStates;-1;0;0;5356;2;0;0.0;a;P;1;0;I
+29415;Coup de Pression;3;0;1076;+resistPercent;-1;40;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;3;0;950;/fakeSkillForStates;-1;0;0;96;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;3;0;128;+movementPoints;-1;6;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;3;0;111;+actionPoints;-1;6;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;3;0;1171;+dealtDamageMultiplier;-1;100;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;3;0;140;passTurn;-1;0;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;3;0;950;/fakeSkillForStates;-1;0;0;5356;2;0;0.0;a;P;1;0;I
+29415;Coup de Pression;4;0;1076;+resistPercent;-1;40;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;4;0;950;/fakeSkillForStates;-1;0;0;96;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;4;0;128;+movementPoints;-1;6;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;4;0;111;+actionPoints;-1;6;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;4;0;1171;+dealtDamageMultiplier;-1;100;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;4;0;140;passTurn;-1;0;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;4;0;950;/fakeSkillForStates;-1;0;0;5356;2;0;0.0;a;P;1;0;I
+29415;Coup de Pression;5;0;1076;+resistPercent;-1;40;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;5;0;950;/fakeSkillForStates;-1;0;0;96;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;5;0;128;+movementPoints;-1;6;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;5;0;111;+actionPoints;-1;6;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;5;0;1171;+dealtDamageMultiplier;-1;100;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;5;0;140;passTurn;-1;0;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;5;0;950;/fakeSkillForStates;-1;0;0;5356;2;0;0.0;a;P;1;0;I
+29415;Coup de Pression;6;0;1076;+resistPercent;-1;40;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;6;0;950;/fakeSkillForStates;-1;0;0;96;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;6;0;128;+movementPoints;-1;6;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;6;0;111;+actionPoints;-1;6;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;6;0;1171;+dealtDamageMultiplier;-1;100;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;6;0;140;passTurn;-1;0;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;6;0;950;/fakeSkillForStates;-1;0;0;5356;2;0;0.0;a;P;1;0;I
+29415;Coup de Pression;7;0;1076;+resistPercent;-1;40;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;7;0;950;/fakeSkillForStates;-1;0;0;96;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;7;0;128;+movementPoints;-1;6;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;7;0;111;+actionPoints;-1;6;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;7;0;1171;+dealtDamageMultiplier;-1;100;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;7;0;140;passTurn;-1;0;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;7;0;950;/fakeSkillForStates;-1;0;0;5356;2;0;0.0;a;P;1;0;I
+29415;Coup de Pression;8;0;1076;+resistPercent;-1;40;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;8;0;950;/fakeSkillForStates;-1;0;0;96;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;8;0;128;+movementPoints;-1;6;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;8;0;111;+actionPoints;-1;6;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;8;0;1171;+dealtDamageMultiplier;-1;100;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;8;0;140;passTurn;-1;0;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;8;0;950;/fakeSkillForStates;-1;0;0;5356;2;0;0.0;a;P;1;0;I
+29415;Coup de Pression;9;0;1076;+resistPercent;-1;40;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;9;0;950;/fakeSkillForStates;-1;0;0;96;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;9;0;128;+movementPoints;-1;6;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;9;0;111;+actionPoints;-1;6;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;9;0;1171;+dealtDamageMultiplier;-1;100;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;9;0;140;passTurn;-1;0;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;9;0;950;/fakeSkillForStates;-1;0;0;5356;2;0;0.0;a;P;1;0;I
+29415;Coup de Pression;10;0;1076;+resistPercent;-1;40;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;10;0;950;/fakeSkillForStates;-1;0;0;96;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;10;0;128;+movementPoints;-1;6;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;10;0;111;+actionPoints;-1;6;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;10;0;1171;+dealtDamageMultiplier;-1;100;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;10;0;140;passTurn;-1;0;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;10;0;950;/fakeSkillForStates;-1;0;0;5356;2;0;0.0;a;P;1;0;I
+29415;Coup de Pression;11;0;1076;+resistPercent;-1;40;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;11;0;950;/fakeSkillForStates;-1;0;0;96;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;11;0;128;+movementPoints;-1;6;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;11;0;111;+actionPoints;-1;6;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;11;0;1171;+dealtDamageMultiplier;-1;100;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;11;0;140;passTurn;-1;0;0;0;1;0;16.670000076293945;a;P;1;0;I
+29415;Coup de Pression;11;0;950;/fakeSkillForStates;-1;0;0;5356;2;0;0.0;a;P;1;0;I
+32604;Mansoxygène;1;0;128;+movementPoints;-1;2;0;0;2;0;0.0;C,*E56;P;1;0;I
+32604;Mansoxygène;1;0;752;+tackleEvade;-1;30;0;0;2;0;0.0;C,*E56;P;1;0;I
+32604;Mansoxygène;1;0;1020;;-1;200;0;0;2;0;0.0;C,*e56;P;1;0;I
+32666;Xalactite;1;0;91;;3;37;43;0;0;0;0.0;A;P;1;0;I
+32666;Xalactite;1;0;2853;-tackleEvadeInitialPercent;-1;30;0;0;1;0;0.0;A;P;1;0;I
+32666;Xalactite;1;1;91;;3;44;52;0;0;0;0.0;A;P;1;0;I
+32666;Xalactite;1;1;2853;-tackleEvadeInitialPercent;-1;40;0;0;1;0;0.0;A;P;1;0;I

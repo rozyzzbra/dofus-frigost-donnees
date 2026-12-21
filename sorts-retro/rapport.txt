@@ -1,0 +1,1196 @@
+D3 616 -> 11000 (type IA 2)
+    etat 7 -> etat Retro 7
+    type de cible simplifie : S,s
+    zone A (toute la carte) -> cercle 63
+D3 666 -> 11001 (type IA 0)
+    conversion complete
+D3 667 -> 11002 (type IA 0)
+    condition de lancer (etat) ignoree
+D3 670 -> 11003 (type IA 2)
+    conversion complete
+D3 671 -> 11004 (type IA 0)
+    conversion complete
+D3 674 -> 11005 (type IA 3)
+    conversion complete
+D3 675 -> 11006 (type IA 0)
+    conversion complete
+D3 678 -> 11007 (type IA 0)
+    conversion complete
+D3 679 -> 11008 (type IA 0)
+    conversion complete
+D3 680 -> 11009 (type IA 0)
+    zone I (toute la carte) -> cercle 63
+D3 681 : NON CONVERTI
+    effet 752 retire (pas d'equivalent Retro)
+    effet 753 retire (pas d'equivalent Retro)
+D3 683 -> 11010 (type IA 0)
+    conversion complete
+D3 684 -> 11011 (type IA 0)
+    conversion complete
+D3 685 -> 11012 (type IA 0)
+    conversion complete
+D3 843 -> 11013 (type IA 0)
+    conversion complete
+D3 844 : NON CONVERTI
+    effet 776 retire (pas d'equivalent Retro)
+D3 845 -> 11014 (type IA 2)
+    condition de lancer (etat) ignoree
+D3 846 -> 11015 (type IA 2)
+    conversion complete
+D3 931 -> 11016 (type IA 0)
+    conversion complete
+D3 1943 -> 11017 (type IA 0)
+    condition de cible retiree : e26
+    etat 26 retire (pas d'equivalent)
+    sous-sort 2534 integre
+    sous-sort 2534 non integre
+    type de cible simplifie : I,L,M
+    type de cible simplifie : i,l,m
+    zone Q approchee en X
+D3 1944 -> 11018 (type IA 0)
+    effet 1080 retire (declencheur M)
+    effet 406 retire (pas d'equivalent Retro)
+D3 1945 -> 11019 (type IA 3)
+    type de cible simplifie : J,j
+    zone Q approchee en X
+D3 2191 -> 11020 (type IA 3)
+    effet 952 retire (pas d'equivalent Retro)
+    etat 6 -> etat Retro 6
+D3 2193 -> 11021 (type IA 0)
+    condition de lancer (etat) ignoree
+    etat 7 -> etat Retro 7
+    type de cible simplifie : I
+    type de cible simplifie : L,M
+D3 2194 -> 11022 (type IA 2)
+    condition de lancer (etat) ignoree
+D3 2195 -> 11023 (type IA 0)
+    condition de lancer (etat) ignoree
+    type de cible simplifie : I
+    type de cible simplifie : L,M
+D3 2197 -> 11024 (type IA 0)
+    condition de lancer (etat) ignoree
+    type de cible simplifie : I
+    type de cible simplifie : L,M
+D3 2198 -> 11025 (type IA 0)
+    condition de lancer (etat) ignoree
+    effet 96 retire (declencheur TB)
+D3 2202 -> 11026 (type IA 0)
+    conversion complete
+D3 2203 -> 11027 (type IA 1)
+    conversion complete
+D3 2204 -> 11028 (type IA 3)
+    effet 108 retire (declencheur DCAC)
+D3 2205 -> 11029 (type IA 0)
+    conversion complete
+D3 2206 -> 11030 (type IA 1)
+    conversion complete
+D3 2207 -> 11031 (type IA 0)
+    condition de lancer (etat) ignoree
+D3 2208 -> 11032 (type IA 0)
+    conversion complete
+D3 2209 -> 11033 (type IA 2)
+    effet 776 retire (pas d'equivalent Retro)
+D3 2210 -> 11034 (type IA 1)
+    conversion complete
+D3 2211 -> 11035 (type IA 0)
+    conversion complete
+D3 2213 -> 11036 (type IA 0)
+    condition de lancer (etat) ignoree
+D3 2214 -> 11037 (type IA 0)
+    conversion complete
+D3 2215 -> 11038 (type IA 0)
+    conversion complete
+D3 2216 -> 11039 (type IA 3)
+    conversion complete
+D3 2217 -> 11040 (type IA 0)
+    conversion complete
+D3 2218 -> 11041 (type IA 0)
+    conversion complete
+D3 2219 : NON CONVERTI
+    effet 107 retire (declencheur D)
+D3 2220 -> 11042 (type IA 1)
+    effet 112 retire (declencheur D)
+D3 2221 -> 11043 (type IA 0)
+    conversion complete
+D3 2222 -> 11044 (type IA 1)
+    conversion complete
+D3 2223 -> 11045 (type IA 0)
+    conversion complete
+D3 2224 -> 11046 (type IA 0)
+    conversion complete
+D3 2225 -> 11047 (type IA 1)
+    conversion complete
+D3 2226 -> 11048 (type IA 3)
+    conversion complete
+D3 2230 -> 11049 (type IA 0)
+    zone X : taille minimale 1 ignoree
+D3 2231 -> 11050 (type IA 0)
+    conversion complete
+D3 2232 -> 11051 (type IA 0)
+    condition de lancer (etat) ignoree
+    etat 42 retire (pas d'equivalent)
+D3 2233 -> 11052 (type IA 0)
+    conversion complete
+D3 2234 -> 11053 (type IA 2)
+    conversion complete
+D3 2235 -> 11054 (type IA 0)
+    conversion complete
+D3 2236 -> 11055 (type IA 0)
+    conversion complete
+D3 2237 -> 11056 (type IA 1)
+    effet 1020 retire (pas d'equivalent Retro)
+D3 2238 -> 11057 (type IA 0)
+    conversion complete
+D3 2239 -> 11058 (type IA 1)
+    conversion complete
+D3 2240 -> 11059 (type IA 3)
+    effet 79 retire (declencheur D)
+D3 2241 -> 11060 (type IA 0)
+    etat 7 -> etat Retro 7
+D3 2242 -> 11061 (type IA 0)
+    condition de lancer (etat) ignoree
+D3 2243 -> 11062 (type IA 1)
+    effet 79 retire (declencheur D)
+D3 2244 -> 11063 (type IA 0)
+    conversion complete
+D3 2245 -> 11064 (type IA 0)
+    conversion complete
+D3 2246 -> 11065 (type IA 2)
+    conversion complete
+D3 2247 -> 11066 (type IA 0)
+    conversion complete
+D3 2248 -> 11067 (type IA 0)
+    conversion complete
+D3 2249 -> 11068 (type IA 1)
+    conversion complete
+D3 2250 -> 11069 (type IA 0)
+    effet 776 retire (pas d'equivalent Retro)
+D3 2251 -> 11070 (type IA 3)
+    conversion complete
+D3 2252 : NON CONVERTI
+    effet 792 retire (declencheur DCAC)
+D3 2253 -> 11071 (type IA 0)
+    conversion complete
+D3 2254 -> 11072 (type IA 0)
+    conversion complete
+D3 2255 : NON CONVERTI
+    effet 792 retire (declencheur MPA)
+D3 2256 -> 11073 (type IA 0)
+    etat 7 -> etat Retro 7
+D3 2257 -> 11074 (type IA 2)
+    conversion complete
+D3 2258 : NON CONVERTI
+    effet 112 retire (declencheur DR)
+D3 2259 -> 11075 (type IA 0)
+    conversion complete
+D3 2260 -> 11076 (type IA 0)
+    conversion complete
+D3 2261 : NON CONVERTI
+    effet 753 retire (pas d'equivalent Retro)
+    effet 792 retire (declencheur CT)
+    etat 63 retire (pas d'equivalent)
+    zone A (toute la carte) -> cercle 63
+D3 2262 -> 11077 (type IA 0)
+    conversion complete
+D3 2263 -> 11078 (type IA 3)
+    conversion complete
+D3 2264 -> 11079 (type IA 0)
+    effet 96 : delai de 3 tour(s) ignore
+D3 2265 -> 11080 (type IA 0)
+    etat 42 retire (pas d'equivalent)
+D3 2266 -> 11081 (type IA 3)
+    conversion complete
+D3 2267 -> 11082 (type IA 1)
+    condition de cible retiree : E74
+    effet 792 retire (declencheur X)
+D3 2268 -> 11083 (type IA 0)
+    effet 776 retire (pas d'equivalent Retro)
+D3 2269 : NON CONVERTI
+    effet 79 retire (declencheur D)
+D3 2270 -> 11084 (type IA 3)
+    condition de lancer (etat) ignoree
+D3 2271 -> 11085 (type IA 0)
+    effet 754 retire (pas d'equivalent Retro)
+D3 2272 -> 11086 (type IA 1)
+    conversion complete
+D3 2273 -> 11087 (type IA 0)
+    conversion complete
+D3 2274 -> 11088 (type IA 0)
+    conversion complete
+D3 2275 : NON CONVERTI
+    effet 792 retire (declencheur D)
+D3 2276 -> 11089 (type IA 0)
+    conversion complete
+D3 2292 -> 11090 (type IA 0)
+    conversion complete
+D3 2293 : NON CONVERTI
+    effet 108 retire (declencheur APA)
+    effet 108 retire (declencheur MPA)
+D3 2294 -> 11091 (type IA 1)
+    A CREER : monstre invoque 2950
+D3 2295 -> 11092 (type IA 0)
+    condition de cible retiree : f2950
+    etat 7 -> etat Retro 7
+D3 2296 -> 11093 (type IA 1)
+    effet 776 retire (pas d'equivalent Retro)
+D3 2297 -> 11094 (type IA 0)
+    condition de cible retiree : f2950
+D3 2298 -> 11095 (type IA 0)
+    conversion complete
+D3 2299 -> 11096 (type IA 1)
+    A CREER : monstre invoque 2955
+D3 2300 -> 11097 (type IA 3)
+    condition de lancer (etat) ignoree
+D3 2301 -> 11098 (type IA 0)
+    conversion complete
+D3 2302 : NON CONVERTI
+    effet 786 retire (declencheur D)
+D3 2303 : NON CONVERTI
+    effet 1133 retire (declencheur TE)
+D3 2304 -> 11099 (type IA 0)
+    conversion complete
+D3 2305 : NON CONVERTI
+    effet 792 retire (declencheur D)
+D3 2306 -> 11100 (type IA 0)
+    conversion complete
+D3 2307 -> 11101 (type IA 0)
+    conversion complete
+D3 2308 -> 11102 (type IA 2)
+    conversion complete
+D3 2309 -> 11103 (type IA 3)
+    effet 108 : delai de 2 tour(s) ignore
+    effet 112 : delai de 2 tour(s) ignore
+D3 2310 : NON CONVERTI
+    effet 99 retire (declencheur TB)
+D3 2311 : NON CONVERTI
+    effet 792 retire (declencheur DM)
+D3 2312 -> 11104 (type IA 0)
+    conversion complete
+D3 2313 -> 11105 (type IA 0)
+    etat 42 retire (pas d'equivalent)
+D3 2314 : NON CONVERTI
+    effet 108 retire (declencheur CT)
+D3 2315 : NON CONVERTI
+    effet 765 retire (declencheur D)
+D3 2316 -> 11106 (type IA 0)
+    conversion complete
+D3 2317 -> 11107 (type IA 0)
+    conversion complete
+D3 2318 : NON CONVERTI
+    effet 81 retire (declencheur D)
+D3 2319 -> 11108 (type IA 0)
+    conversion complete
+D3 2320 -> 11109 (type IA 0)
+    conversion complete
+D3 2321 : NON CONVERTI
+    effet 792 retire (declencheur D)
+    effet 9 retire (declencheur D)
+D3 2349 : NON CONVERTI
+    effet 792 retire (declencheur TB)
+D3 2351 : NON CONVERTI
+    effet 792 retire (declencheur TE)
+D3 2353 -> 11110 (type IA 0)
+    conversion complete
+D3 2354 -> 11111 (type IA 1)
+    conversion complete
+D3 2355 -> 11112 (type IA 1)
+    A CREER : monstre invoque 2850
+    A CREER : monstre invoque 2851
+    A CREER : monstre invoque 2852
+    A CREER : monstre invoque 2853
+    sous-sort 32603 integre
+    sous-sort 32603 non integre
+D3 2357 -> 11113 (type IA 0)
+    conversion complete
+D3 2358 -> 11114 (type IA 0)
+    conversion complete
+D3 2359 -> 11115 (type IA 1)
+    conversion complete
+D3 2360 -> 11116 (type IA 0)
+    conversion complete
+D3 2361 -> 11117 (type IA 2)
+    conversion complete
+D3 2362 -> 11118 (type IA 1)
+    conversion complete
+D3 2363 -> 11119 (type IA 0)
+    effet 99 retire (declencheur D)
+D3 2364 -> 11120 (type IA 0)
+    conversion complete
+D3 2365 : NON CONVERTI
+    effet 107 retire (declencheur D)
+D3 2366 -> 11121 (type IA 0)
+    conversion complete
+D3 2367 -> 11122 (type IA 2)
+    conversion complete
+D3 2368 -> 11123 (type IA 1)
+    conversion complete
+D3 2375 -> 11124 (type IA 0)
+    condition de lancer (etat) ignoree
+D3 2376 -> 11125 (type IA 1)
+    A CREER : monstre invoque 2923
+D3 2377 : NON CONVERTI
+    effet 107 retire (declencheur D)
+D3 2415 : NON CONVERTI
+    condition de cible retiree : E74
+    duree infinie -> 99 tours
+    effet 405 retire (pas d'equivalent Retro)
+    effet 952 retire (pas d'equivalent Retro)
+D3 2416 -> 11126 (type IA 0)
+    effet 406 retire (pas d'equivalent Retro)
+    etat 40 retire (pas d'equivalent)
+D3 2417 -> 11127 (type IA 2)
+    condition de cible retiree : E11
+    effet 406 retire (pas d'equivalent Retro)
+    effet 754 retire (pas d'equivalent Retro)
+    effet 755 retire (pas d'equivalent Retro)
+    effet 97 retire (declencheur TB)
+    etat 40 retire (pas d'equivalent)
+D3 2418 -> 11128 (type IA 0)
+    effet 108 retire (declencheur TB)
+    type de cible simplifie : l,m
+D3 2419 -> 11129 (type IA 0)
+    effet 100 : delai de 1 tour(s) ignore
+    etat 40 retire (pas d'equivalent)
+    etat 7 -> etat Retro 7
+    etat 74 retire (pas d'equivalent)
+    type de cible simplifie : J
+    zone A (toute la carte) -> cercle 63
+D3 2421 -> 11130 (type IA 3)
+    effet 1034 retire (pas d'equivalent Retro)
+    zone A (toute la carte) -> cercle 63
+D3 2427 -> 11131 (type IA 0)
+    effet 406 retire (pas d'equivalent Retro)
+    effet 754 retire (pas d'equivalent Retro)
+    zone W approchee en C
+D3 2428 -> 11132 (type IA 0)
+    effet 406 retire (declencheur TB)
+    effet 406 retire (pas d'equivalent Retro)
+    effet 99 retire (declencheur TB)
+D3 2429 -> 11133 (type IA 0)
+    condition de lancer (etat) ignoree
+    etat 218 retire (pas d'equivalent)
+D3 2430 -> 11134 (type IA 0)
+    effet 406 retire (pas d'equivalent Retro)
+    type de cible simplifie : S
+D3 2436 -> 11135 (type IA 0)
+    conversion complete
+D3 2437 -> 11136 (type IA 0)
+    conversion complete
+D3 2438 -> 11137 (type IA 0)
+    effet 99 : delai de 4 tour(s) ignore
+    effet 99 : delai de 6 tour(s) ignore
+D3 2439 : NON CONVERTI
+    effet 1079 retire (declencheur TB)
+D3 2440 : NON CONVERTI
+    effet 1080 retire (declencheur TB)
+D3 2441 -> 11138 (type IA 1)
+    A CREER : monstre invoque 2851
+    A CREER : monstre invoque 2852
+D3 2442 : NON CONVERTI
+    effet 405 retire (pas d'equivalent Retro)
+D3 2449 -> 11139 (type IA 3)
+    effet 108 retire (declencheur TB)
+D3 2458 -> 11140 (type IA 1)
+    conversion complete
+D3 2460 -> 11141 (type IA 0)
+    effet 1079 retire (declencheur TB)
+    effet 1080 retire (declencheur TB)
+D3 2461 -> 11142 (type IA 0)
+    effet 776 retire (pas d'equivalent Retro)
+D3 2464 -> 11143 (type IA 0)
+    condition de lancer (etat) ignoree
+D3 2465 -> 11144 (type IA 1)
+    conversion complete
+D3 2470 -> 11145 (type IA 0)
+    zone V approchee en C
+D3 2479 : NON CONVERTI
+    effet 1171 retire (declencheur DM)
+D3 2480 -> 11146 (type IA 3)
+    condition de cible retiree : *E7019
+    condition de cible retiree : *e7019
+    etat 76 retire (pas d'equivalent)
+D3 2481 : NON CONVERTI
+    effet 792 retire (declencheur D)
+D3 2482 -> 11147 (type IA 3)
+    conversion complete
+D3 2483 -> 11148 (type IA 0)
+    conversion complete
+D3 2487 -> 11149 (type IA 0)
+    effet 1071 retire (pas d'equivalent Retro)
+D3 2488 -> 11150 (type IA 0)
+    effet 1070 retire (pas d'equivalent Retro)
+D3 2489 : NON CONVERTI
+    effet 792 retire (declencheur D)
+D3 2491 -> 11151 (type IA 0)
+    conversion complete
+D3 2492 -> 11152 (type IA 1)
+    effet 765 retire (declencheur D)
+D3 2493 : NON CONVERTI
+    effet 792 retire (declencheur D)
+D3 2496 -> 11153 (type IA 0)
+    conversion complete
+D3 2497 -> 11154 (type IA 0)
+    conversion complete
+D3 2498 -> 11155 (type IA 1)
+    conversion complete
+D3 2499 -> 11156 (type IA 0)
+    conversion complete
+D3 2500 -> 11157 (type IA 0)
+    conversion complete
+D3 2501 -> 11158 (type IA 3)
+    effet 105 retire (declencheur D)
+D3 2502 : NON CONVERTI
+    effet 765 retire (declencheur D)
+    sous-sort 2503 integre
+D3 2509 -> 11159 (type IA 0)
+    condition de lancer (etat) ignoree
+D3 2510 : NON CONVERTI
+    effet 414 retire (declencheur DR)
+D3 2516 -> 11160 (type IA 3)
+    condition de lancer (etat) ignoree
+D3 2520 -> 11161 (type IA 0)
+    effet 333 retire (pas d'equivalent Retro)
+    type de cible simplifie : L,M
+D3 2535 -> 11162 (type IA 0)
+    A CREER : monstre invoque 3106
+    zone Q approchee en X
+D3 2545 : NON CONVERTI
+    condition de cible retiree : e94
+    effet 776 retire (pas d'equivalent Retro)
+    effet 792 retire (declencheur TE)
+    effet 950 : delai de 1 tour(s) ignore
+    etat 93 retire (pas d'equivalent)
+    etat 94 retire (pas d'equivalent)
+    type de cible simplifie : L
+D3 2546 -> 11163 (type IA 0)
+    effet 776 retire (pas d'equivalent Retro)
+D3 2547 -> 11164 (type IA 0)
+    conversion complete
+D3 2548 -> 11165 (type IA 2)
+    condition de cible retiree : e93
+    effet 178 retire (declencheur D)
+    effet 186 retire (declencheur D)
+    effet 215 retire (declencheur DE)
+    effet 216 retire (declencheur DW)
+    effet 217 retire (declencheur DA)
+    effet 218 retire (declencheur DF)
+    effet 219 retire (declencheur DN)
+    type de cible simplifie : L
+D3 2549 -> 11166 (type IA 0)
+    conversion complete
+D3 2550 -> 11167 (type IA 2)
+    zone Q approchee en X
+D3 2555 -> 11168 (type IA 2)
+    effet 405 retire (pas d'equivalent Retro)
+    effet 754 retire (pas d'equivalent Retro)
+    type de cible simplifie : S
+    zone Q approchee en X
+D3 2560 -> 11169 (type IA 0)
+    conversion complete
+D3 2561 -> 11170 (type IA 0)
+    conversion complete
+D3 2562 -> 11171 (type IA 0)
+    condition de lancer (etat) ignoree
+D3 2563 -> 11172 (type IA 0)
+    conversion complete
+D3 2564 : NON CONVERTI
+    effet 125 retire (declencheur D)
+D3 2565 : NON CONVERTI
+    effet 792 retire (declencheur DCAC)
+D3 2570 -> 11173 (type IA 0)
+    conversion complete
+D3 2571 -> 11174 (type IA 1)
+    A CREER : monstre invoque 2922
+    condition de lancer (etat) ignoree
+D3 2572 -> 11175 (type IA 0)
+    condition de lancer (etat) ignoree
+D3 2573 -> 11176 (type IA 0)
+    condition de lancer (etat) ignoree
+D3 2591 -> 11177 (type IA 0)
+    conversion complete
+D3 2592 : NON CONVERTI
+    effet 112 retire (declencheur D)
+D3 2593 -> 11178 (type IA 0)
+    conversion complete
+D3 2616 -> 11179 (type IA 0)
+    condition de lancer (etat) ignoree
+D3 2619 -> 11180 (type IA 1)
+    A CREER : monstre invoque 2951
+    condition de lancer (etat) ignoree
+D3 2620 -> 11181 (type IA 3)
+    condition de lancer (etat) ignoree
+D3 2621 -> 11182 (type IA 0)
+    condition de lancer (etat) ignoree
+D3 2668 : NON CONVERTI
+    effet 79 retire (declencheur D)
+D3 2671 : NON CONVERTI
+    effet 405 retire (pas d'equivalent Retro)
+    effet 406 retire (pas d'equivalent Retro)
+D3 2673 -> 11183 (type IA 3)
+    conversion complete
+D3 2674 -> 11184 (type IA 0)
+    effet 776 retire (pas d'equivalent Retro)
+    zone / approchee en L
+D3 2678 -> 11185 (type IA 0)
+    condition de lancer (etat) ignoree
+D3 2680 -> 11186 (type IA 1)
+    conversion complete
+D3 2681 : NON CONVERTI
+    effet 112 retire (declencheur D)
+    effet 89 retire (declencheur D)
+D3 2682 -> 11187 (type IA 0)
+    conversion complete
+D3 2683 -> 11188 (type IA 1)
+    A CREER : monstre invoque 2888
+    A CREER : monstre invoque 2891
+    condition de cible retiree : *E5331,*e5332
+    condition de cible retiree : *e5331,*E5332
+    condition de cible retiree : *e5331,*e5332
+    condition de cible retiree : *e5332,*e5331
+D3 2684 : NON CONVERTI
+    effet 149 retire (pas d'equivalent Retro)
+    effet 952 retire (pas d'equivalent Retro)
+D3 2685 -> 11189 (type IA 0)
+    condition de lancer (etat) ignoree
+    effet 776 retire (pas d'equivalent Retro)
+D3 2686 : NON CONVERTI
+    effet 1134 retire (declencheur TE)
+D3 2687 : NON CONVERTI
+    effet 108 retire (declencheur CT)
+    effet 112 retire (declencheur CT)
+D3 2688 -> 11190 (type IA 0)
+    conversion complete
+D3 2689 -> 11191 (type IA 0)
+    conversion complete
+D3 2690 -> 11192 (type IA 1)
+    zone I (toute la carte) -> cercle 63
+D3 2691 : NON CONVERTI
+    effet 754 retire (pas d'equivalent Retro)
+    zone I (toute la carte) -> cercle 63
+D3 2692 -> 11193 (type IA 1)
+    A CREER : monstre invoque 2899
+D3 2693 : NON CONVERTI
+    effet 112 retire (declencheur DCAC)
+D3 2696 -> 11194 (type IA 0)
+    conversion complete
+D3 2702 -> 11195 (type IA 4)
+    condition de cible retiree : *e7
+    condition de lancer (etat) ignoree
+D3 2703 -> 11196 (type IA 0)
+    effet 754 retire (pas d'equivalent Retro)
+D3 2704 : NON CONVERTI
+    effet 93 retire (declencheur D)
+D3 2705 -> 11197 (type IA 1)
+    A CREER : monstre invoque 2969
+    condition de lancer (etat) ignoree
+D3 3444 -> 11198 (type IA 0)
+    condition de cible retiree : e156
+    etat 7 -> etat Retro 7
+D3 3445 -> 11199 (type IA 0)
+    zone Q approchee en X
+D3 3446 : NON CONVERTI
+    effet 1138 retire (declencheur TE)
+D3 3447 -> 11200 (type IA 1)
+    effet 169 : delai de 1 tour(s) ignore
+D3 3448 : NON CONVERTI
+    condition de cible retiree : e156
+    effet 411 retire (pas d'equivalent Retro)
+    effet 776 retire (pas d'equivalent Retro)
+D3 3467 -> 11201 (type IA 0)
+    conversion complete
+D3 3468 -> 11202 (type IA 0)
+    conversion complete
+D3 3469 -> 11203 (type IA 0)
+    conversion complete
+D3 3471 : NON CONVERTI
+    effet 793 retire (declencheur D)
+D3 3472 -> 11204 (type IA 0)
+    etat 7 -> etat Retro 7
+D3 3473 -> 11205 (type IA 0)
+    conversion complete
+D3 3474 -> 11206 (type IA 1)
+    effet 792 retire (declencheur D)
+    etat 97 -> etat Retro 6
+D3 3476 -> 11207 (type IA 0)
+    conversion complete
+D3 3477 -> 11208 (type IA 0)
+    conversion complete
+D3 3478 : NON CONVERTI
+    effet 754 retire (pas d'equivalent Retro)
+    etat 42 retire (pas d'equivalent)
+D3 3479 -> 11209 (type IA 0)
+    etat 7 -> etat Retro 7
+D3 3480 -> 11210 (type IA 0)
+    condition de lancer (etat) ignoree
+    effet 776 retire (pas d'equivalent Retro)
+D3 3481 -> 11211 (type IA 1)
+    effet 112 : delai de 1 tour(s) ignore
+    effet 950 : delai de 1 tour(s) ignore
+    etat 7 -> etat Retro 7
+D3 3482 -> 11212 (type IA 2)
+    effet 1016 retire (pas d'equivalent Retro)
+D3 3483 : NON CONVERTI
+    effet 1137 retire (declencheur TE)
+D3 3484 : NON CONVERTI
+    effet 108 retire (declencheur CT)
+    effet 112 retire (declencheur CT)
+D3 3489 -> 11213 (type IA 2)
+    condition de lancer (etat) ignoree
+    effet 1099 retire (pas d'equivalent Retro)
+    effet 753 retire (pas d'equivalent Retro)
+    type de cible simplifie : A,T
+    zone A (toute la carte) -> cercle 63
+D3 3490 -> 11214 (type IA 2)
+    effet 99 retire (declencheur TE)
+D3 3491 -> 11215 (type IA 0)
+    conversion complete
+D3 3492 -> 11216 (type IA 0)
+    effet 754 retire (pas d'equivalent Retro)
+D3 3493 -> 11217 (type IA 0)
+    condition de lancer (etat) ignoree
+    etat 7 -> etat Retro 7
+D3 3494 -> 11218 (type IA 1)
+    effet 793 retire (declencheur DR)
+D3 3497 -> 11219 (type IA 0)
+    conversion complete
+D3 3498 -> 11220 (type IA 1)
+    condition de lancer (etat) ignoree
+    effet 1042 retire (pas d'equivalent Retro)
+    effet 1071 retire (pas d'equivalent Retro)
+D3 3499 : NON CONVERTI
+    effet 752 retire (pas d'equivalent Retro)
+    effet 793 retire (declencheur DR)
+D3 3505 -> 11221 (type IA 0)
+    conversion complete
+D3 3507 : NON CONVERTI
+    effet 793 retire (declencheur DR)
+D3 3509 -> 11222 (type IA 0)
+    conversion complete
+D3 3510 -> 11223 (type IA 0)
+    conversion complete
+D3 3511 -> 11224 (type IA 1)
+    effet 793 retire (declencheur DR)
+D3 3513 -> 11225 (type IA 0)
+    effet 754 retire (pas d'equivalent Retro)
+D3 3514 -> 11226 (type IA 0)
+    zone V approchee en C
+D3 3515 -> 11227 (type IA 1)
+    effet 793 retire (declencheur M)
+D3 3519 : NON CONVERTI
+    effet 128 retire (declencheur MPA)
+    etat 95 retire (pas d'equivalent)
+    zone a (toute la carte) -> cercle 63
+D3 3523 -> 11228 (type IA 0)
+    condition de cible retiree : E153
+    etat 95 retire (pas d'equivalent)
+    type de cible simplifie : I
+D3 3524 -> 11229 (type IA 0)
+    effet 1093 retire (pas d'equivalent Retro)
+    effet 776 retire (pas d'equivalent Retro)
+    etat 96 retire (pas d'equivalent)
+D3 3525 -> 11230 (type IA 0)
+    effet 1163 retire (declencheur D)
+D3 3526 -> 11231 (type IA 0)
+    conversion complete
+D3 3527 : NON CONVERTI
+    effet 107 retire (declencheur DR)
+D3 3528 -> 11232 (type IA 0)
+    effet 754 retire (pas d'equivalent Retro)
+D3 3529 -> 11233 (type IA 0)
+    conversion complete
+D3 3530 : NON CONVERTI
+    effet 793 retire (declencheur M)
+D3 3532 -> 11234 (type IA 0)
+    effet 776 retire (pas d'equivalent Retro)
+D3 3534 -> 11235 (type IA 0)
+    condition de lancer (etat) ignoree
+    zone Q approchee en X
+D3 3535 : NON CONVERTI
+    effet 1040 retire (pas d'equivalent Retro)
+    effet 793 retire (declencheur D)
+    etat 63 retire (pas d'equivalent)
+D3 3537 -> 11236 (type IA 0)
+    conversion complete
+D3 3538 : NON CONVERTI
+    effet 1139 retire (declencheur TE)
+D3 3539 : NON CONVERTI
+    effet 753 retire (pas d'equivalent Retro)
+    effet 793 retire (declencheur DM)
+D3 3541 -> 11237 (type IA 0)
+    conversion complete
+D3 3542 -> 11238 (type IA 0)
+    zone Q : taille minimale 2 ignoree
+    zone Q approchee en X
+D3 3543 : NON CONVERTI
+    effet 793 retire (declencheur D)
+D3 3556 -> 11240 (type IA 5)
+    piege/glyphe -> sort 11239 (D3 3555)
+D3 3558 -> 11242 (type IA 0)
+    condition de cible retiree : F3112,F3113,F3114
+    piege/glyphe -> sort 11241 (D3 3557)
+D3 3560 -> 11244 (type IA 5)
+    piege/glyphe -> sort 11243 (D3 3559)
+    zone Z approchee en C
+D3 3562 : NON CONVERTI
+    piege/glyphe 3561 retire (contenu sans equivalent)
+D3 3564 -> 11246 (type IA 5)
+    duree infinie -> 99 tours
+    piege/glyphe -> sort 11245 (D3 3563)
+D3 3572 -> 11247 (type IA 0)
+    effet 776 retire (pas d'equivalent Retro)
+D3 3573 -> 11248 (type IA 0)
+    effet 99 : delai de 2 tour(s) ignore
+    effet 99 : delai de 3 tour(s) ignore
+D3 3574 -> 11249 (type IA 1)
+    effet 753 retire (pas d'equivalent Retro)
+D3 3575 : NON CONVERTI
+    effet 161 retire (declencheur MPA)
+D3 3576 -> 11250 (type IA 1)
+    effet 1135 retire (declencheur TE)
+    effet 786 retire (declencheur D)
+    etat 7 -> etat Retro 7
+D3 3578 -> 11251 (type IA 1)
+    effet 788 retire (declencheur D)
+D3 3579 -> 11252 (type IA 1)
+    condition de lancer (etat) ignoree
+    etat 7 -> etat Retro 7
+D3 3580 -> 11253 (type IA 0)
+    conversion complete
+D3 3581 -> 11254 (type IA 0)
+    conversion complete
+D3 3582 -> 11255 (type IA 0)
+    etat 7 -> etat Retro 7
+D3 3584 -> 11256 (type IA 0)
+    conversion complete
+D3 3585 -> 11257 (type IA 0)
+    condition de lancer (etat) ignoree
+D3 3586 : NON CONVERTI
+    effet 1109 retire (declencheur DM)
+    effet 112 retire (declencheur DM)
+D3 3588 -> 11258 (type IA 0)
+    condition de cible retiree : e3783
+    effet 1099 retire (pas d'equivalent Retro)
+D3 3589 -> 11259 (type IA 0)
+    conversion complete
+D3 3591 -> 11260 (type IA 0)
+    conversion complete
+D3 3592 -> 11261 (type IA 0)
+    conversion complete
+D3 3593 -> 11262 (type IA 1)
+    effet 753 retire (pas d'equivalent Retro)
+    effet 793 retire (declencheur DM)
+    etat 97 -> etat Retro 6
+D3 3595 -> 11263 (type IA 0)
+    zone Q approchee en X
+D3 3596 -> 11264 (type IA 0)
+    effet 776 retire (pas d'equivalent Retro)
+    zone C : taille minimale 1 ignoree
+D3 3597 -> 11265 (type IA 1)
+    effet 793 retire (declencheur DR)
+D3 3599 -> 11266 (type IA 0)
+    conversion complete
+D3 3600 -> 11267 (type IA 0)
+    conversion complete
+D3 3601 : NON CONVERTI
+    effet 414 retire (pas d'equivalent Retro)
+    effet 793 retire (declencheur D)
+D3 3603 -> 11268 (type IA 2)
+    effet 414 retire (pas d'equivalent Retro)
+D3 3604 -> 11269 (type IA 0)
+    effet 417 retire (pas d'equivalent Retro)
+D3 3605 -> 11270 (type IA 1)
+    effet 765 retire (declencheur D)
+    zone C : taille minimale 1 ignoree
+D3 3609 -> 11271 (type IA 0)
+    effet 754 retire (pas d'equivalent Retro)
+D3 3615 -> 11272 (type IA 0)
+    conversion complete
+D3 3616 -> 11273 (type IA 0)
+    effet 141 retire (declencheur H)
+    sous-sort 25905 integre
+    type de cible simplifie : J
+D3 3617 -> 11274 (type IA 0)
+    effet 96 retire (declencheur DM)
+D3 3618 -> 11275 (type IA 0)
+    effet 95 retire (declencheur TE)
+    etat 42 retire (pas d'equivalent)
+D3 3619 -> 11276 (type IA 1)
+    conversion complete
+D3 3620 : NON CONVERTI
+    effet 106 retire (declencheur APA|D)
+D3 3621 -> 11277 (type IA 1)
+    effet 753 retire (pas d'equivalent Retro)
+D3 3622 -> 11278 (type IA 0)
+    conversion complete
+D3 3623 -> 11279 (type IA 0)
+    conversion complete
+D3 3624 : NON CONVERTI
+    effet 793 retire (declencheur DR)
+D3 3626 -> 11280 (type IA 0)
+    effet 754 retire (pas d'equivalent Retro)
+    zone Q approchee en X
+D3 3627 -> 11281 (type IA 0)
+    condition de lancer (etat) ignoree
+D3 3628 -> 11282 (type IA 1)
+    effet 793 retire (declencheur DR)
+D3 3630 -> 11283 (type IA 0)
+    conversion complete
+D3 3631 -> 11284 (type IA 0)
+    condition de lancer (etat) ignoree
+    etat 97 -> etat Retro 6
+D3 3632 -> 11285 (type IA 0)
+    effet 1099 retire (declencheur DM)
+    effet 112 retire (declencheur DM)
+    type de cible simplifie : A,T,a
+    zone A (toute la carte) -> cercle 63
+D3 3633 -> 11286 (type IA 0)
+    conversion complete
+D3 3634 -> 11287 (type IA 0)
+    conversion complete
+D3 3635 : NON CONVERTI
+    effet 793 retire (declencheur DR)
+D3 3637 -> 11288 (type IA 0)
+    effet 1042 retire (pas d'equivalent Retro)
+    etat 76 retire (pas d'equivalent)
+D3 3638 -> 11289 (type IA 0)
+    effet 754 retire (pas d'equivalent Retro)
+    etat 42 retire (pas d'equivalent)
+    zone X : taille minimale 1 ignoree
+D3 3653 -> 11290 (type IA 0)
+    condition de cible retiree : *e56
+    effet 1099 retire (pas d'equivalent Retro)
+D3 3654 -> 11291 (type IA 0)
+    condition de lancer (etat) ignoree
+    effet 1031 retire (pas d'equivalent Retro)
+    effet 1097 retire (pas d'equivalent Retro)
+    zone C : taille minimale 3 ignoree
+D3 3655 -> 11292 (type IA 0)
+    condition de lancer (etat) ignoree
+D3 3699 -> 11293 (type IA 4)
+    condition de lancer (etat) ignoree
+    etat 7 -> etat Retro 7
+D3 3700 -> 11294 (type IA 0)
+    effet 1039 retire (pas d'equivalent Retro)
+D3 4051 : NON CONVERTI
+    effet 792 retire (declencheur D)
+D3 4196 -> 11295 (type IA 1)
+    conversion complete
+D3 4197 -> 11296 (type IA 0)
+    conversion complete
+D3 4198 -> 11297 (type IA 0)
+    conversion complete
+D3 4939 -> 11298 (type IA 0)
+    condition de cible retiree : V50
+    condition de cible retiree : V70,v50
+    condition de cible retiree : V90,v70
+    condition de cible retiree : v90
+    condition de lancer (etat) ignoree
+D3 4940 -> 11299 (type IA 0)
+    condition de cible retiree : V50
+    condition de cible retiree : V70,v50
+    condition de cible retiree : V90,v70
+    condition de cible retiree : v90
+    effet 1075 retire (pas d'equivalent Retro)
+D3 4943 -> 11300 (type IA 0)
+    zone * approchee en X
+D3 4945 -> 11301 (type IA 0)
+    conversion complete
+D3 4949 -> 11302 (type IA 0)
+    conversion complete
+D3 4950 -> 11303 (type IA 0)
+    conversion complete
+D3 4954 -> 11304 (type IA 0)
+    effet 776 retire (pas d'equivalent Retro)
+    type de cible simplifie : J
+D3 4955 : NON CONVERTI
+    effet 1013 retire (pas d'equivalent Retro)
+D3 4961 -> 11305 (type IA 0)
+    condition de cible retiree : *E479
+    condition de cible retiree : *E480
+    condition de cible retiree : *E481
+    condition de cible retiree : *E482
+D3 4963 -> 11306 (type IA 0)
+    conversion complete
+D3 4973 -> 11307 (type IA 0)
+    condition de cible retiree : *E215
+    condition de cible retiree : *e215
+    duree infinie -> 99 tours
+    effet 293 retire (pas d'equivalent Retro)
+D3 4975 -> 11308 (type IA 0)
+    condition de cible retiree : *E215
+    condition de cible retiree : *e215
+D3 4976 -> 11309 (type IA 2)
+    condition de cible retiree : *E215
+    condition de cible retiree : *e215
+    effet 1095 retire (pas d'equivalent Retro)
+    effet 776 retire (pas d'equivalent Retro)
+    type de cible simplifie : J
+    zone Q approchee en X
+    zone a (toute la carte) -> cercle 63
+D3 5580 -> 11310 (type IA 0)
+    sous-sort 5568 integre
+    sous-sort 5568 non integre
+D3 5583 -> 11311 (type IA 0)
+    effet 1042 retire (pas d'equivalent Retro)
+    effet 792 retire (declencheur TE)
+D3 5665 -> 11312 (type IA 0)
+    condition de cible retiree : V50
+    sous-sort 5657 integre
+    zone X : taille minimale 1 ignoree
+D3 8945 -> 11313 (type IA 0)
+    effet 293 : delai de 3 tour(s) ignore
+    effet 293 retire (pas d'equivalent Retro)
+D3 8946 -> 11314 (type IA 0)
+    conversion complete
+D3 8947 -> 11315 (type IA 0)
+    conversion complete
+D3 9054 -> 11316 (type IA 2)
+    condition de lancer (etat) ignoree
+    sous-sort 9053 integre
+    type de cible simplifie : L
+D3 9055 -> 11317 (type IA 0)
+    condition de lancer (etat) ignoree
+    etat 218 retire (pas d'equivalent)
+D3 9056 -> 11318 (type IA 0)
+    condition de lancer (etat) ignoree
+    effet 776 retire (pas d'equivalent Retro)
+    zone C : taille minimale 1 ignoree
+D3 9057 -> 11319 (type IA 1)
+    effet 1061 retire (declencheur D)
+    etat 557 retire (pas d'equivalent)
+    etat 558 retire (pas d'equivalent)
+    sous-sort 9058 integre
+    sous-sort 9058 non integre
+    zone a (toute la carte) -> cercle 63
+D3 9059 -> 11320 (type IA 0)
+    conversion complete
+D3 9060 -> 11321 (type IA 2)
+    condition de cible retiree : E556
+    etat 556 retire (pas d'equivalent)
+D3 9061 -> 11322 (type IA 0)
+    sous-sort 9062 integre
+D3 9063 -> 11323 (type IA 0)
+    conversion complete
+D3 9064 -> 11324 (type IA 0)
+    condition de cible retiree : E556
+    etat 556 retire (pas d'equivalent)
+    sous-sort 9065 integre
+    zone X : taille minimale 1 ignoree
+D3 9066 : NON CONVERTI
+    effet 1014 retire (pas d'equivalent Retro)
+    etat 76 retire (pas d'equivalent)
+D3 9067 -> 11325 (type IA 0)
+    conversion complete
+D3 9068 -> 11326 (type IA 1)
+    condition de cible retiree : E556
+    condition de cible retiree : e556
+    duree infinie -> 99 tours
+    etat 556 retire (pas d'equivalent)
+    sous-sort 9069 integre
+    zone C : taille minimale 1 ignoree
+D3 9070 -> 11327 (type IA 0)
+    condition de lancer (etat) ignoree
+    etat 7 -> etat Retro 7
+    sous-sort 9071 integre
+D3 9072 -> 11328 (type IA 0)
+    conversion complete
+D3 9073 -> 11329 (type IA 2)
+    condition de cible retiree : E556
+    effet 1042 retire (pas d'equivalent Retro)
+    etat 556 retire (pas d'equivalent)
+D3 9074 -> 11330 (type IA 0)
+    etat 559 retire (pas d'equivalent)
+D3 9076 : NON CONVERTI
+    condition de cible retiree : E556
+    effet 1099 retire (pas d'equivalent Retro)
+    effet 1163 retire (declencheur D)
+    etat 556 retire (pas d'equivalent)
+    sous-sort 9077 integre
+D3 9452 -> 11331 (type IA 0)
+    effet 417 retire (pas d'equivalent Retro)
+    etat 871 retire (pas d'equivalent)
+    zone G approchee en C
+D3 9453 -> 11332 (type IA 0)
+    effet 417 retire (pas d'equivalent Retro)
+D3 9454 : NON CONVERTI
+    effet 117 retire (declencheur MA|P|EON8)
+    effet 117 retire (declencheur MPA)
+    effet 128 retire (declencheur MA|P|EON8)
+    effet 128 retire (declencheur R)
+D3 9455 -> 11333 (type IA 0)
+    condition de lancer (etat) ignoree
+    effet 1163 retire (declencheur D)
+    zone l approchee en L
+D3 9456 -> 11334 (type IA 0)
+    zone B approchee en C
+D3 9457 -> 11335 (type IA 2)
+    effet 754 retire (pas d'equivalent Retro)
+    effet 755 retire (pas d'equivalent Retro)
+    zone Q approchee en X
+D3 9458 -> 11336 (type IA 0)
+    effet 792 retire (declencheur APA)
+    effet 792 retire (declencheur MPA)
+    etat 663 retire (pas d'equivalent)
+D3 9459 -> 11337 (type IA 2)
+    effet 1137 retire (declencheur TE)
+    zone I (toute la carte) -> cercle 63
+D3 9460 : NON CONVERTI
+    effet 1017 retire (declencheur D)
+    effet 1123 retire (pas d'equivalent Retro)
+D3 9461 -> 11338 (type IA 0)
+    effet 776 retire (pas d'equivalent Retro)
+    effet 98 retire (declencheur P)
+    effet 98 retire (declencheur TB)
+    etat 872 retire (pas d'equivalent)
+D3 9462 -> 11339 (type IA 0)
+    A VERIFIER : effets differents selon le grade, grades incompatibles remplaces par un grade voisin
+    piege/glyphe -> sort 11339 (D3 9462)
+D3 9463 : NON CONVERTI
+    etat 96 retire (pas d'equivalent)
+D3 9464 -> 11340 (type IA 0)
+    condition de cible retiree : E872
+    effet 406 retire (pas d'equivalent Retro)
+D3 9465 -> 11341 (type IA 0)
+    effet 1135 retire (declencheur TE)
+D3 9466 -> 11342 (type IA 0)
+    conversion complete
+D3 9544 -> 11343 (type IA 0)
+    condition de cible retiree : *E884
+    etat 885 retire (pas d'equivalent)
+    type de cible simplifie : J
+    zone Q approchee en X
+D3 9545 : NON CONVERTI
+    effet 792 retire (declencheur APA)
+    effet 792 retire (declencheur D)
+    effet 792 retire (declencheur MPA)
+D3 9552 -> 11344 (type IA 2)
+    A CREER : monstre invoque 5124
+    condition de lancer (etat) ignoree
+    duree infinie -> 99 tours
+    etat 885 retire (pas d'equivalent)
+    sous-sort 9553 integre
+    sous-sort 9554 integre
+    type de cible simplifie : A,U,a
+    type de cible simplifie : D,H,M
+    type de cible simplifie : c,d,h,m
+    zone I (toute la carte) -> cercle 63
+    zone Q approchee en X
+D3 9555 -> 11345 (type IA 4)
+    A VERIFIER : effets differents selon le grade, grades incompatibles remplaces par un grade voisin
+    condition de cible retiree : *e7
+    condition de lancer (etat) ignoree
+    duree infinie -> 99 tours
+    effet 1091 retire (pas d'equivalent Retro)
+    piege/glyphe -> sort 11345 (D3 9555)
+    zone ; approchee en C
+D3 10333 -> 11346 (type IA 0)
+    condition de cible retiree : *E695
+    effet 406 retire (pas d'equivalent Retro)
+    effet 754 retire (pas d'equivalent Retro)
+    etat 696 retire (pas d'equivalent)
+    sous-sort 10336 integre
+D3 10334 -> 11347 (type IA 1)
+    effet 1039 retire (pas d'equivalent Retro)
+    effet 765 retire (declencheur D)
+D3 10335 -> 11348 (type IA 4)
+    condition de cible retiree : *e7
+    condition de lancer (etat) ignoree
+    effet 406 retire (pas d'equivalent Retro)
+    etat 97 -> etat Retro 6
+    sous-sort 10410 integre
+    zone Q approchee en X
+D3 10337 -> 11349 (type IA 0)
+    condition de cible retiree : *E695
+    condition de cible retiree : *e695
+    effet 406 retire (pas d'equivalent Retro)
+    effet 666 retire (pas d'equivalent Retro)
+    etat 218 retire (pas d'equivalent)
+    etat 696 retire (pas d'equivalent)
+    sous-sort 10336 integre
+    sous-sort 10367 integre
+    sous-sort 10368 integre
+D3 10338 -> 11350 (type IA 2)
+    effet 1041 retire (pas d'equivalent Retro)
+D3 10339 -> 11351 (type IA 0)
+    condition de cible retiree : *E695
+    condition de cible retiree : *e695
+    duree infinie -> 99 tours
+    effet 1033 retire (pas d'equivalent Retro)
+    effet 406 retire (pas d'equivalent Retro)
+    effet 666 retire (pas d'equivalent Retro)
+    effet 776 retire (pas d'equivalent Retro)
+    etat 696 retire (pas d'equivalent)
+    sous-sort 10336 integre
+    sous-sort 10369 integre
+D3 10340 : NON CONVERTI
+    effet 1039 retire (pas d'equivalent Retro)
+    effet 1042 retire (pas d'equivalent Retro)
+D3 10341 -> 11352 (type IA 0)
+    condition de cible retiree : *E695
+    condition de cible retiree : *e695
+    effet 406 retire (pas d'equivalent Retro)
+    effet 666 retire (pas d'equivalent Retro)
+    etat 696 retire (pas d'equivalent)
+    sous-sort 10336 integre
+    sous-sort 10371 integre
+    sous-sort 10372 integre
+    zone C : taille minimale 1 ignoree
+D3 10342 -> 11353 (type IA 2)
+    effet 1042 retire (pas d'equivalent Retro)
+D3 10343 -> 11354 (type IA 0)
+    condition de cible retiree : *E695
+    effet 406 retire (pas d'equivalent Retro)
+    etat 696 retire (pas d'equivalent)
+    sous-sort 10336 integre
+D3 10344 -> 11355 (type IA 2)
+    condition de lancer (etat) ignoree
+    effet 406 retire (pas d'equivalent Retro)
+    sous-sort 10404 integre
+    zone a (toute la carte) -> cercle 63
+D3 10345 -> 11356 (type IA 1)
+    etat 7 -> etat Retro 7
+D3 10348 -> 11357 (type IA 0)
+    condition de cible retiree : *E695
+    duree infinie -> 99 tours
+    effet 406 retire (pas d'equivalent Retro)
+    effet 776 retire (pas d'equivalent Retro)
+    etat 696 retire (pas d'equivalent)
+    sous-sort 10336 integre
+D3 10349 -> 11358 (type IA 0)
+    condition de lancer (etat) ignoree
+    zone G approchee en C
+D3 10350 -> 11359 (type IA 1)
+    effet 1040 retire (pas d'equivalent Retro)
+    zone a (toute la carte) -> cercle 63
+D3 12341 -> 11360 (type IA 0)
+    conversion complete
+D3 12342 -> 11361 (type IA 1)
+    zone C : taille minimale 1 ignoree
+D3 12343 : NON CONVERTI
+    effet 1109 retire (declencheur TE)
+D3 29413 : NON CONVERTI
+    effet 1020 retire (pas d'equivalent Retro)
+    effet 1109 retire (pas d'equivalent Retro)
+D3 29414 -> 11362 (type IA 0)
+    effet 1041 retire (pas d'equivalent Retro)
+    effet 1109 retire (pas d'equivalent Retro)
+D3 29415 -> 11363 (type IA 1)
+    effet 1171 retire (pas d'equivalent Retro)
+    etat 5356 retire (pas d'equivalent)
+    etat 96 retire (pas d'equivalent)
+D3 32604 -> 11364 (type IA 1)
+    condition de cible retiree : *E56
+    condition de cible retiree : *e56
+    effet 1020 retire (pas d'equivalent Retro)
+    effet 752 retire (pas d'equivalent Retro)
+D3 32666 -> 11365 (type IA 0)
+    condition de lancer (etat) ignoree
+    effet 2853 retire (pas d'equivalent Retro)
+D3 3555 -> 11239 (type IA 0)
+    conversion complete
+D3 3557 -> 11241 (type IA 1)
+    etat 7 -> etat Retro 7
+D3 3559 -> 11243 (type IA 2)
+    conversion complete
+D3 3563 -> 11245 (type IA 2)
+    effet 952 retire (pas d'equivalent Retro)

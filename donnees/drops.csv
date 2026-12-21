@@ -1,0 +1,1735 @@
+﻿monstre;nom;objet;nom_objet;taux_par_grade;nombre;condition
+2819;Minotoboule de Nowel;12840;Kama Doré en Chocolat;100.0/100.0/100.0/100.0/100.0/100.0;63;
+2819;Minotoboule de Nowel;6962;Cadeau Dofusien;100.0/100.0/100.0/100.0/100.0/100.0;63;
+2819;Minotoboule de Nowel;12131;Bouclier qui pète;100.0/100.0/0.0/0.0/0.0/0.0;63;PO!12131
+2819;Minotoboule de Nowel;6963;Boules du Minotoboule;100.0/100.0/100.0/100.0/100.0/100.0;63;
+2819;Minotoboule de Nowel;17144;Viande Saignante;24.0/24.0/24.0/24.0/24.0/48.0;63;Pj>41,119&CU>0
+2819;Minotoboule de Nowel;12970;Paquet Cadeau du Minotoboule de Nowel;24.0/24.0/24.0/24.0/24.0/24.0;63;
+2819;Minotoboule de Nowel;13526;Barre Rabmarac au Nougat;6.0/6.0/6.0/6.0/6.0/6.0;63;Qa=1198
+2819;Minotoboule de Nowel;17148;Viande Macérée;0.0/0.0/20.0/20.0/0.0/0.0;63;Pj>41,139&CU>0
+2819;Minotoboule de Nowel;12893;Écu qui pète;0.0/0.0/0.0/0.0/100.0/100.0;63;PO!12893
+2819;Minotoboule de Nowel;6962;Cadeau Dofusien;0.0/0.0/100.0/100.0/100.0/100.0;63;PL>99
+2819;Minotoboule de Nowel;17150;Viande de Brousse;0.0/0.0/0.0/0.0/20.0/20.0;63;Pj>41,149&CU>0
+2819;Minotoboule de Nowel;12892;Rondache qui pète;0.0/0.0/100.0/100.0/0.0/0.0;63;PO!12892
+2845;Sanglacier;11140;Graine Ola;100.0/100.0/100.0/100.0/100.0;63;Qa=557&PO<11140,40
+2845;Sanglacier;11158;Rose Nelson;100.0/100.0/100.0/100.0/100.0;63;Qa=567&PO<11158,40
+2845;Sanglacier;11124;Viscères congelés;100.0/100.0/100.0/100.0/100.0;63;Qa=537&PO<11124,50
+2845;Sanglacier;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>119&PL<141&DD<30,21172&Sc=944
+2845;Sanglacier;13957;Poils de Sanglacier;100.0/100.0/100.0/100.0/100.0;63;Qo=7145&PO<13957,4&PO<13958,4
+2845;Sanglacier;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>119&PL<141&PO=21619&Sc=940&PO=30071&DD<91,30071
+2845;Sanglacier;17146;Viande Persillée;29.0/29.0/29.0/29.0/29.0;63;Pj>41,129&CU>0
+2845;Sanglacier;11243;Cuir du Sanglacier;29.0/29.0/29.0/29.0/29.0;63;
+2845;Sanglacier;13112;Viande fraîche;24.0/24.0/24.0/24.0/24.0;63;Qa=534&PO<13112,10
+2845;Sanglacier;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2845;Sanglacier;11475;Eau calme;4.88/4.88/4.88/4.88/4.88;63;
+2845;Sanglacier;11242;Défense du Sanglacier;4.88/4.88/4.88/4.88/4.88;63;
+2845;Sanglacier;11269;Gomme à mâcher;1.2/1.2/1.2/1.2/1.2;1;Qc=600&PO!11269
+2845;Sanglacier;16832;Sachet d'Oignons;1.0/1.0/1.0/1.0/1.0;63;
+2845;Sanglacier;32309;Fragment de carte de Katigrou 5/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2846;Fricochère;11158;Rose Nelson;100.0/100.0/100.0/100.0/100.0;63;Qa=567&PO<11158,40
+2846;Fricochère;11124;Viscères congelés;100.0/100.0/100.0/100.0/100.0;63;Qa=537&PO<11124,50
+2846;Fricochère;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>119&PL<141&DD<30,21172&Sc=944
+2846;Fricochère;11140;Graine Ola;100.0/100.0/100.0/100.0/100.0;63;Qa=557&PO<11140,40
+2846;Fricochère;13955;Graisse de Fricochère;100.0/100.0/100.0/100.0/100.0;63;Qo=7144&PO<13955,4&PO<13956,4
+2846;Fricochère;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>119&PL<141&PO=21619&Sc=940&PO=30071&DD<91,30071
+2846;Fricochère;17146;Viande Persillée;27.0/27.0/27.0/27.0/27.0;63;Pj>41,129&CU>0
+2846;Fricochère;11247;Oreille percée du Fricochère;27.0/27.0/27.0/27.0/27.0;63;
+2846;Fricochère;13112;Viande fraîche;24.0/24.0/24.0/24.0/24.0;63;Qa=534&PO<13112,10
+2846;Fricochère;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2846;Fricochère;11246;Œil torve de Fricochère;4.56/4.56/4.56/4.56/4.56;63;
+2846;Fricochère;11475;Eau calme;4.56/4.56/4.56/4.56/4.56;63;
+2846;Fricochère;11269;Gomme à mâcher;1.2/1.2/1.2/1.2/1.2;1;Qc=600&PO!11269
+2846;Fricochère;16832;Sachet d'Oignons;1.0/1.0/1.0/1.0/1.0;63;
+2846;Fricochère;32308;Fragment de carte de Katigrou 4/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2847;Kaniglou;11124;Viscères congelés;100.0/100.0/100.0/100.0/100.0;63;Qa=537&PO<11124,50
+2847;Kaniglou;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>119&PL<141&DD<30,21172&Sc=944
+2847;Kaniglou;34276;Kaniglou apprivoisé;100.0/100.0/100.0/100.0/100.0;63;Qo>3937&Qo<3938&PO!34276
+2847;Kaniglou;11465;Long poil de Kaniglou;100.0/100.0/100.0/100.0/100.0;63;Qs=1194&PO<11465,10
+2847;Kaniglou;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>119&PL<141&PO=21619&Sc=940&PO=30071&DD<91,30071
+2847;Kaniglou;11140;Graine Ola;100.0/100.0/100.0/100.0/100.0;63;Qa=557&PO<11140,40
+2847;Kaniglou;11158;Rose Nelson;100.0/100.0/100.0/100.0/100.0;63;Qa=567&PO<11158,40
+2847;Kaniglou;14019;Bave de Kaniglou;30.0/30.0/30.0/30.0/30.0;63;Qa=1317&Qo>7196&Qo<7197&PO<14019,5
+2847;Kaniglou;11248;Oreille de Kaniglou;26.0/26.0/26.0/26.0/26.0;63;
+2847;Kaniglou;17146;Viande Persillée;26.0/26.0/26.0/26.0/26.0;63;Pj>41,129&CU>0
+2847;Kaniglou;13112;Viande fraîche;24.0/24.0/24.0/24.0/24.0;63;Qa=534&PO<13112,10
+2847;Kaniglou;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2847;Kaniglou;11475;Eau calme;4.28/4.28/4.28/4.28/4.28;63;
+2847;Kaniglou;11249;Étoffe de Kaniglou;4.28/4.28/4.28/4.28/4.28;63;
+2847;Kaniglou;11269;Gomme à mâcher;1.2/1.2/1.2/1.2/1.2;1;Qc=600&PO!11269
+2847;Kaniglou;32307;Fragment de carte de Katigrou 3/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2847;Kaniglou;16832;Sachet d'Oignons;1.0/1.0/1.0/1.0/1.0;63;
+2848;Mansot Royal;10918;Caisse de cadeaux;100.0/100.0/100.0/100.0/100.0;63;Sc=996&Qa=885&PO!10917&PO!10918&PO!10919&((POX8334&POE8333)|(POE8334&POX8333))&Mt=1
+2848;Mansot Royal;12233;Énorme Boîte de Cœur;100.0/100.0/100.0/100.0/100.0;63;Sc=982&Qa=713&PL>109&PO!12230&PO!12231&PO!12232&PO!12233&PO!12234&Mt=1
+2848;Mansot Royal;11125;Pied de Mansot;100.0/100.0/100.0/100.0/100.0;63;Qa=538&PO<11125,50
+2848;Mansot Royal;11260;Graisse de mansot;100.0/100.0/100.0/100.0/100.0;63;Qs=1149&Qo<3777&PO<11260,50
+2848;Mansot Royal;34272;Mansoclier Royal;100.0/100.0/100.0/100.0/100.0;63;Sc=3069&Mt=1&PO!34270
+2848;Mansot Royal;10919;Grosse caisse de cadeaux;100.0/100.0/100.0/100.0/100.0;63;Sc=996&Qa=885&PO!10917&PO!10918&PO!10919&POE8334&POE8333&Mt=1
+2848;Mansot Royal;11183;Poisskaille royal;100.0/100.0/100.0/100.0/100.0;63;Qa=620&PO!11183&Pm=56102912&Mt=1
+2848;Mansot Royal;22318;Fève Woyale;100.0/100.0/100.0/100.0/100.0;63;Ms=0&Mt=1&Sc=947
+2848;Mansot Royal;11160;Rhubarbe à papa;100.0/100.0/100.0/100.0/100.0;63;Qa=568&PO<11160,40
+2848;Mansot Royal;11142;Graine de Lentille;100.0/100.0/100.0/100.0/100.0;63;Qa=558&PO<11142,40
+2848;Mansot Royal;10917;Petite caisse de cadeaux;100.0/100.0/100.0/100.0/100.0;63;Sc=996&Qa=885&PO!10917&PO!10918&PO!10919&POX8334&POX8333&Mt=1
+2848;Mansot Royal;11262;Alliance de Damar;100.0/100.0/100.0/100.0/100.0;63;PB=618&Qo=3780&PO!11262&Mt=1
+2848;Mansot Royal;11245;Bijoux de famille de Gérard;100.0/100.0/100.0/100.0/100.0;63;(Qo=3761|(Qo>3761&Qo<3762))&PO!11245&Pm=56102912&Mt=1
+2848;Mansot Royal;11475;Eau calme;27.0/27.0/27.0/27.0/27.0;63;
+2848;Mansot Royal;11232;Plume du Mansot Royal;27.0/27.0/27.0/27.0/27.0;63;
+2848;Mansot Royal;11197;La Zinuzide;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO=11195
+2848;Mansot Royal;13526;Barre Rabmarac au Nougat;6.0/6.0/6.0/6.0/6.0;63;Qa=1198
+2848;Mansot Royal;11233;Œuf du Mansot Royal;4.44/4.44/4.44/4.44/4.44;63;
+2848;Mansot Royal;16824;Tonneau d'Eau Potable;3.0/3.0/3.0/3.0/3.0;63;
+2848;Mansot Royal;17149;Bidoche Macérée;1.33/1.33/1.33/1.33/1.33;63;Pj>41,139&CU>0
+2848;Mansot Royal;11133;Plume Vibrante de mansot;1.2/1.2/1.2/1.2/1.2;63;Qf=577&Qa!555&Qf!555&PO!11133
+2848;Mansot Royal;20739;Couwonne du Wa Dunow;0.66/0.66/0.66/0.66/0.66;63;Ms=0&Mt=1&Sc=947
+2848;Mansot Royal;26256;Boucliew du Wa Dunow;0.66/0.66/0.66/0.66/0.66;63;Ms=0&Mt=1&Sc=947
+2848;Mansot Royal;29498;Couwonne de la Weine Dussud;0.66/0.66/0.66/0.66/0.66;63;Ms=0&Mt=1&Sc=947
+2848;Mansot Royal;22322;Cape du Wa Dunow;0.66/0.66/0.66/0.66/0.66;63;Ms=0&Mt=1&Sc=947
+2848;Mansot Royal;24188;Épée du Wa Dunow;0.66/0.66/0.66/0.66/0.66;63;Ms=0&Mt=1&Sc=947
+2848;Mansot Royal;31042;Cape de la Weine Dussud;0.66/0.66/0.66/0.66/0.66;63;Ms=0&Mt=1&Sc=947
+2848;Mansot Royal;27848;Boucliew de la Weine Dussud;0.66/0.66/0.66/0.66/0.66;63;Ms=0&Mt=1&Sc=947
+2848;Mansot Royal;20136;Bouloute d'Halouine;0.66/0.66/0.66/0.66/0.66;63;Sc=967&Ms=0&Mt=1
+2848;Mansot Royal;32985;Baguette de la Weine Dussud;0.66/0.66/0.66/0.66/0.66;63;Ms=0&Mt=1&Sc=947
+2848;Mansot Royal;35058;Arc du Wa Dunow;0.05/0.05/0.05/0.05/0.05;63;Ms=0&Mt=1&Sc=947
+2848;Mansot Royal;21147;Lagon-dinde;0.0033/0.0033/0.0033/0.0033/0.0033;63;Ms=0&Mt=1
+2848;Mansot Royal;21148;Muldo d'eau;0.0033/0.0033/0.0033/0.0033/0.0033;63;Ms=0&Mt=1
+2848;Mansot Royal;20052;Minowang;0.0033/0.0033/0.0033/0.0033/0.0033;63;Ms=0&Mt=1
+2849;Timansot;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>129&PL<151&DD<30,21172&Sc=944
+2849;Timansot;11264;Peau déchiquetée de Mansot;100.0/100.0/100.0/100.0/100.0;63;Pm=54165815&Qo=3782&PO!11264
+2849;Timansot;11125;Pied de Mansot;100.0/100.0/100.0/100.0/100.0;63;Qa=538&PO<11125,50
+2849;Timansot;11142;Graine de Lentille;100.0/100.0/100.0/100.0/100.0;63;Qa=558&PO<11142,40
+2849;Timansot;11260;Graisse de mansot;100.0/100.0/100.0/100.0/100.0;63;Qs=1149&Qo<3777&PO<11260,50
+2849;Timansot;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>129&PL<151&PO=21619&Sc=940&PO=30071&DD<91,30071
+2849;Timansot;11160;Rhubarbe à papa;100.0/100.0/100.0/100.0/100.0;63;Qa=568&PO<11160,40
+2849;Timansot;11223;Plume du Timansot;32.0/32.0/32.0/32.0/32.0;63;
+2849;Timansot;17148;Viande Macérée;32.0/32.0/32.0/32.0/32.0;63;Pj>41,139&CU>0
+2849;Timansot;13112;Viande fraîche;24.0/24.0/24.0/24.0/24.0;63;Qa=534&PO<13112,10
+2849;Timansot;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2849;Timansot;11222;Bec du Timansot;5.28/5.28/5.28/5.28/5.28;63;
+2849;Timansot;11475;Eau calme;5.28/5.28/5.28/5.28/5.28;63;
+2849;Timansot;16824;Tonneau d'Eau Potable;1.0/1.0/1.0/1.0/1.0;63;
+2849;Timansot;32304;Fragment de carte de Monsieur Pingouin 5/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2849;Timansot;11133;Plume Vibrante de mansot;0.24/0.24/0.24/0.24/0.24;63;Qf=577&PO!11133&Qc=555
+2850;Boufmouth;11156;Yucca Lélé;100.0/100.0/100.0/100.0/100.0;63;Qa=566&PO<11156,40
+2850;Boufmouth;11138;Graine de Pois;100.0/100.0/100.0/100.0/100.0;63;Qa=556&PO<11138,40
+2850;Boufmouth;11123;Dent de sagesse de Boufmouth;100.0/100.0/100.0/100.0/100.0;63;Qa=536&PO<11123,50
+2850;Boufmouth;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>109&PL<131&PO=21619&Sc=940&PO=30071&DD<91,30071
+2850;Boufmouth;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>109&PL<131&DD<30,21172&Sc=944
+2850;Boufmouth;11117;Laine de Boufmouth;33.0/33.0/33.0/33.0/33.0;63;
+2850;Boufmouth;17144;Viande Saignante;33.0/33.0/33.0/33.0/33.0;63;Pj>41,119&CU>0
+2850;Boufmouth;11201;Echantillon de sang de Boufmouth;30.0/30.0/30.0/30.0/30.0;63;(Qs=1137&PO<11201,6)|(DD>7,11198&Qf=615&PO!11201)|(Qs=1300&PO!11201)
+2850;Boufmouth;11214;Sang de Boufmouth parasité;25.0/25.0/25.0/25.0/25.0;63;PB=602&Qs=1140&Qo>3730&PO!11214
+2850;Boufmouth;13112;Viande fraîche;24.0/24.0/24.0/24.0/24.0;63;Qa=534&PO<13112,10
+2850;Boufmouth;11213;Tiques de Boufmouth;12.0/12.0/12.0/12.0/12.0;63;PB=602&Qs=1140&Qo>3730&PO<11213,10
+2850;Boufmouth;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2850;Boufmouth;11118;Clavicule de Boufmouth;5.48/5.48/5.48/5.48/5.48;63;
+2850;Boufmouth;11475;Eau calme;5.48/5.48/5.48/5.48/5.48;63;
+2850;Boufmouth;11268;Vieille peluche Féca;1.2/1.2/1.2/1.2/1.2;1;Qc=599&PO!11268
+2850;Boufmouth;32298;Fragment de carte de Bouflouth 4/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2850;Boufmouth;16819;Sachet d'Aubergines;1.0/1.0/1.0/1.0/1.0;63;
+2850;Boufmouth;32299;Fragment de carte de Bouflouth 5/5;0.5/0.5/0.5/0.5/0.5;1;Mt=0&Ms=0
+2851;Boufmouth de guerre;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>109&PL<131&DD<30,21172&Sc=944
+2851;Boufmouth de guerre;11156;Yucca Lélé;100.0/100.0/100.0/100.0/100.0;63;Qa=566&PO<11156,40
+2851;Boufmouth de guerre;11123;Dent de sagesse de Boufmouth;100.0/100.0/100.0/100.0/100.0;63;Qa=536&PO<11123,50
+2851;Boufmouth de guerre;11138;Graine de Pois;100.0/100.0/100.0/100.0/100.0;63;Qa=556&PO<11138,40
+2851;Boufmouth de guerre;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>109&PL<131&PO=21619&Sc=940&PO=30071&DD<91,30071
+2851;Boufmouth de guerre;11122;Corne de Boufmouth de guerre;31.0/31.0/31.0/31.0/31.0;63;
+2851;Boufmouth de guerre;17144;Viande Saignante;31.0/31.0/31.0/31.0/31.0;63;Pj>41,119&CU>0
+2851;Boufmouth de guerre;11215;Sang de Boufmouth de guerre parasité;25.0/25.0/25.0/25.0/25.0;63;PB=602&Qs=1140&Qo>3730&PO!11215
+2851;Boufmouth de guerre;13112;Viande fraîche;24.0/24.0/24.0/24.0/24.0;63;Qa=534&PO<13112,10
+2851;Boufmouth de guerre;11213;Tiques de Boufmouth;15.0/15.0/15.0/15.0/15.0;63;PB=602&Qs=1140&Qo>3730&PO<11213,10
+2851;Boufmouth de guerre;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2851;Boufmouth de guerre;11121;Œil de Boufmouth de guerre;5.16/5.16/5.16/5.16/5.16;63;
+2851;Boufmouth de guerre;11475;Eau calme;5.16/5.16/5.16/5.16/5.16;63;
+2851;Boufmouth de guerre;11268;Vieille peluche Féca;1.2/1.2/1.2/1.2/1.2;1;Qc=599&PO!11268
+2851;Boufmouth de guerre;16819;Sachet d'Aubergines;1.0/1.0/1.0/1.0/1.0;63;
+2851;Boufmouth de guerre;32297;Fragment de carte de Bouflouth 3/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2851;Boufmouth de guerre;32299;Fragment de carte de Bouflouth 5/5;0.5/0.5/0.5/0.5/0.5;1;Mt=0&Ms=0
+2852;Boufmouth légendaire;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>109&PL<131&DD<30,21172&Sc=944
+2852;Boufmouth légendaire;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>109&PL<131&PO=21619&Sc=940&PO=30071&DD<91,30071
+2852;Boufmouth légendaire;11138;Graine de Pois;100.0/100.0/100.0/100.0/100.0;63;Qa=556&PO<11138,40
+2852;Boufmouth légendaire;11123;Dent de sagesse de Boufmouth;100.0/100.0/100.0/100.0/100.0;63;Qa=536&PO<11123,50
+2852;Boufmouth légendaire;11156;Yucca Lélé;100.0/100.0/100.0/100.0/100.0;63;Qa=566&PO<11156,40
+2852;Boufmouth légendaire;17144;Viande Saignante;30.0/30.0/30.0/30.0/30.0;63;Pj>41,119&CU>0
+2852;Boufmouth légendaire;11136;Laine de Boufmouth légendaire;30.0/30.0/30.0/30.0/30.0;63;
+2852;Boufmouth légendaire;11216;Sang de Boufmouth légendaire parasité;25.0/25.0/25.0/25.0/25.0;63;PB=602&Qs=1140&Qo>3730&PO!11216
+2852;Boufmouth légendaire;13112;Viande fraîche;24.0/24.0/24.0/24.0/24.0;63;Qa=534&PO<13112,10
+2852;Boufmouth légendaire;11213;Tiques de Boufmouth;20.0/20.0/20.0/20.0/20.0;63;PB=602&Qs=1140&Qo>3730&PO<11213,10
+2852;Boufmouth légendaire;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2852;Boufmouth légendaire;11475;Eau calme;4.92/4.92/4.92/4.92/4.92;63;
+2852;Boufmouth légendaire;11135;Queue du Boufmouth légendaire;4.92/4.92/4.92/4.92/4.92;63;
+2852;Boufmouth légendaire;11268;Vieille peluche Féca;1.2/1.2/1.2/1.2/1.2;1;Qc=599&PO!11268
+2852;Boufmouth légendaire;16819;Sachet d'Aubergines;1.0/1.0/1.0/1.0/1.0;63;
+2852;Boufmouth légendaire;32296;Fragment de carte de Bouflouth 2/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2852;Boufmouth légendaire;32299;Fragment de carte de Bouflouth 5/5;0.5/0.5/0.5/0.5/0.5;1;Mt=0&Ms=0
+2853;Bouftonmouth;11138;Graine de Pois;100.0/100.0/100.0/100.0/100.0;63;Qa=556&PO<11138,40
+2853;Bouftonmouth;11156;Yucca Lélé;100.0/100.0/100.0/100.0/100.0;63;Qa=566&PO<11156,40
+2853;Bouftonmouth;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>109&PL<131&DD<30,21172&Sc=944
+2853;Bouftonmouth;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>109&PL<131&PO=21619&Sc=940&PO=30071&DD<91,30071
+2853;Bouftonmouth;11123;Dent de sagesse de Boufmouth;100.0/100.0/100.0/100.0/100.0;63;Qa=536&PO<11123,50
+2853;Bouftonmouth;11119;Oreille de Bouftonmouth;36.0/36.0/36.0/36.0/36.0;63;
+2853;Bouftonmouth;17144;Viande Saignante;36.0/36.0/36.0/36.0/36.0;63;Pj>41,119&CU>0
+2853;Bouftonmouth;11217;Sang de Bouftonmouth parasité;25.0/25.0/25.0/25.0/25.0;63;PB=602&Qs=1140&Qo>3730&PO!11217
+2853;Bouftonmouth;13112;Viande fraîche;24.0/24.0/24.0/24.0/24.0;63;Qa=534&PO<13112,10
+2853;Bouftonmouth;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2853;Bouftonmouth;11213;Tiques de Boufmouth;6.0/6.0/6.0/6.0/6.0;63;PB=602&Qs=1140&Qo>3730&PO<11213,10
+2853;Bouftonmouth;11475;Eau calme;5.96/5.96/5.96/5.96/5.96;63;
+2853;Bouftonmouth;11120;Cuir de Bouftonmouth;5.96/5.96/5.96/5.96/5.96;63;
+2853;Bouftonmouth;11268;Vieille peluche Féca;1.2/1.2/1.2/1.2/1.2;1;Qc=599&PO!11268
+2853;Bouftonmouth;16819;Sachet d'Aubergines;1.0/1.0/1.0/1.0/1.0;63;
+2853;Bouftonmouth;32295;Fragment de carte de Bouflouth 1/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2853;Bouftonmouth;32299;Fragment de carte de Bouflouth 5/5;0.5/0.5/0.5/0.5/0.5;1;Mt=0&Ms=0
+2854;Royalmouth;12233;Énorme Boîte de Cœur;100.0/100.0/100.0/100.0/100.0;63;Sc=982&Qa=713&PL>109&PO!12230&PO!12231&PO!12232&PO!12233&PO!12234&Mt=1
+2854;Royalmouth;11123;Dent de sagesse de Boufmouth;100.0/100.0/100.0/100.0/100.0;63;Qa=536&PO<11123,50
+2854;Royalmouth;11138;Graine de Pois;100.0/100.0/100.0/100.0/100.0;63;Qa=556&PO<11138,40
+2854;Royalmouth;11182;Moumoute du Royalmouth;100.0/100.0/100.0/100.0/100.0;63;Qa=619&PO!11182&Pm=55053312&Mt=1
+2854;Royalmouth;10917;Petite caisse de cadeaux;100.0/100.0/100.0/100.0/100.0;63;Sc=996&Qa=514&PO!10917&PO!10918&PO!10919&POX8334&POX8333&Mt=1
+2854;Royalmouth;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>109&PL<131&PO=21619&Sc=940&PO=30071&DD<91,30071
+2854;Royalmouth;31439;Royalmouclier;100.0/100.0/100.0/100.0/100.0;63;Sc=3059&Mt=1&PO!31440
+2854;Royalmouth;10919;Grosse caisse de cadeaux;100.0/100.0/100.0/100.0/100.0;63;Sc=996&Qa=514&PO!10917&PO!10918&PO!10919&POE8334&POE8333&Mt=1
+2854;Royalmouth;22318;Fève Woyale;100.0/100.0/100.0/100.0/100.0;63;Ms=0&Mt=1&Sc=947
+2854;Royalmouth;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>109&PL<131&DD<30,21172&Sc=944
+2854;Royalmouth;10918;Caisse de cadeaux;100.0/100.0/100.0/100.0/100.0;63;Sc=996&Qa=514&PO!10917&PO!10918&PO!10919&((POX8334&POE8333)|(POE8334&POX8333))&Mt=1
+2854;Royalmouth;32378;Trésor archéologique;100.0/100.0/100.0/100.0/100.0;63;(Qa=1522|Qa=1523)&Qo<8672&PO!15400&PO!15391&(PO!15394|PO!15395|PO!15396|PO!15397|PO!15398)&Ms=0&Mt=1
+2854;Royalmouth;11156;Yucca Lélé;100.0/100.0/100.0/100.0/100.0;63;Qa=566&PO<11156,40
+2854;Royalmouth;11697;Echantillon de Sang du Royalmouth;100.0/100.0/100.0/100.0/100.0;63;Qs=1243&PO!11697&Pm=55053312&Mt=1
+2854;Royalmouth;11221;Laine du Royalmouth;31.0/31.0/31.0/31.0/31.0;63;
+2854;Royalmouth;11475;Eau calme;31.0/31.0/31.0/31.0/31.0;63;
+2854;Royalmouth;11197;La Zinuzide;6.0/6.0/6.0/6.0/6.0;63;PO!11197&PO=11195
+2854;Royalmouth;13526;Barre Rabmarac au Nougat;6.0/6.0/6.0/6.0/6.0;63;Qa=1198
+2854;Royalmouth;11219;Queue du Royalmouth;5.24/5.24/5.24/5.24/5.24;63;
+2854;Royalmouth;16819;Sachet d'Aubergines;3.0/3.0/3.0/3.0/3.0;63;
+2854;Royalmouth;17145;Bidoche Saignante;1.57/1.57/1.57/1.57/1.57;63;Pj>41,119&CU>0
+2854;Royalmouth;11268;Vieille peluche Féca;1.2/1.2/1.2/1.2/1.2;63;Qc=599&PO!11268
+2854;Royalmouth;20739;Couwonne du Wa Dunow;0.49/0.49/0.49/0.49/0.49;63;Ms=0&Mt=1&Sc=947
+2854;Royalmouth;31042;Cape de la Weine Dussud;0.49/0.49/0.49/0.49/0.49;63;Ms=0&Mt=1&Sc=947
+2854;Royalmouth;22322;Cape du Wa Dunow;0.49/0.49/0.49/0.49/0.49;63;Ms=0&Mt=1&Sc=947
+2854;Royalmouth;32985;Baguette de la Weine Dussud;0.49/0.49/0.49/0.49/0.49;63;Ms=0&Mt=1&Sc=947
+2854;Royalmouth;29498;Couwonne de la Weine Dussud;0.49/0.49/0.49/0.49/0.49;63;Ms=0&Mt=1&Sc=947
+2854;Royalmouth;20136;Bouloute d'Halouine;0.49/0.49/0.49/0.49/0.49;63;Sc=967&Ms=0&Mt=1
+2854;Royalmouth;24188;Épée du Wa Dunow;0.49/0.49/0.49/0.49/0.49;63;Ms=0&Mt=1&Sc=947
+2854;Royalmouth;27848;Boucliew de la Weine Dussud;0.45/0.45/0.45/0.45/0.45;63;Ms=0&Mt=1&Sc=947
+2854;Royalmouth;26256;Boucliew du Wa Dunow;0.45/0.45/0.45/0.45/0.45;63;Ms=0&Mt=1&Sc=947
+2854;Royalmouth;35058;Arc du Wa Dunow;0.05/0.05/0.05/0.05/0.05;63;Ms=0&Mt=1&Sc=947
+2854;Royalmouth;20052;Minowang;0.00245/0.00245/0.00245/0.00245/0.00245;63;Ms=0&Mt=1
+2854;Royalmouth;21147;Lagon-dinde;0.00245/0.00245/0.00245/0.00245/0.00245;63;Ms=0&Mt=1
+2854;Royalmouth;21148;Muldo d'eau;0.00245/0.00245/0.00245/0.00245/0.00245;63;Ms=0&Mt=1
+2855;Shamansot;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>129&PL<151&DD<30,21172&Sc=944
+2855;Shamansot;11125;Pied de Mansot;100.0/100.0/100.0/100.0/100.0;63;Qa=538&PO<11125,50
+2855;Shamansot;11142;Graine de Lentille;100.0/100.0/100.0/100.0/100.0;63;Qa=558&PO<11142,40
+2855;Shamansot;11260;Graisse de mansot;100.0/100.0/100.0/100.0/100.0;63;Qs=1149&Qo<3777&PO<11260,50
+2855;Shamansot;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>129&PL<151&PO=21619&Sc=940&PO=30071&DD<91,30071
+2855;Shamansot;11160;Rhubarbe à papa;100.0/100.0/100.0/100.0/100.0;63;Qa=568&PO<11160,40
+2855;Shamansot;11229;Poil de barbe du Shamansot;27.0/27.0/27.0/27.0/27.0;63;
+2855;Shamansot;17148;Viande Macérée;27.0/27.0/27.0/27.0/27.0;63;Pj>41,139&CU>0
+2855;Shamansot;13112;Viande fraîche;24.0/24.0/24.0/24.0/24.0;63;Qa=534&PO<13112,10
+2855;Shamansot;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2855;Shamansot;11228;Arête géante du Shamansot;4.56/4.56/4.56/4.56/4.56;63;
+2855;Shamansot;11475;Eau calme;4.56/4.56/4.56/4.56/4.56;63;
+2855;Shamansot;32303;Fragment de carte de Monsieur Pingouin 4/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2855;Shamansot;16824;Tonneau d'Eau Potable;1.0/1.0/1.0/1.0/1.0;63;
+2855;Shamansot;11133;Plume Vibrante de mansot;0.24/0.24/0.24/0.24/0.24;63;Qf=577&PO!11133&Qc=555
+2856;Mansobèse;11125;Pied de Mansot;100.0/100.0/100.0/100.0/100.0;63;Qa=538&PO<11125,50
+2856;Mansobèse;13953;Graisse de Mansobèse;100.0/100.0/100.0/100.0/100.0;63;Qo=7143&PO<13953,4&PO<13954,4
+2856;Mansobèse;11260;Graisse de mansot;100.0/100.0/100.0/100.0/100.0;63;Qs=1149&Qo<3777&PO<11260,50
+2856;Mansobèse;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>129&PL<151&DD<30,21172&Sc=944
+2856;Mansobèse;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>129&PL<151&PO=21619&Sc=940&PO=30071&DD<91,30071
+2856;Mansobèse;11160;Rhubarbe à papa;100.0/100.0/100.0/100.0/100.0;63;Qa=568&PO<11160,40
+2856;Mansobèse;11142;Graine de Lentille;100.0/100.0/100.0/100.0/100.0;63;Qa=558&PO<11142,40
+2856;Mansobèse;11225;Peau de Mansobèse;30.0/30.0/30.0/30.0/30.0;63;
+2856;Mansobèse;17148;Viande Macérée;30.0/30.0/30.0/30.0/30.0;63;Pj>41,139&CU>0
+2856;Mansobèse;13112;Viande fraîche;24.0/24.0/24.0/24.0/24.0;63;Qa=534&PO<13112,10
+2856;Mansobèse;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2856;Mansobèse;11224;Aile de Mansobèse;4.92/4.92/4.92/4.92/4.92;63;
+2856;Mansobèse;11475;Eau calme;4.92/4.92/4.92/4.92/4.92;63;
+2856;Mansobèse;32302;Fragment de carte de Monsieur Pingouin 3/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2856;Mansobèse;16824;Tonneau d'Eau Potable;1.0/1.0/1.0/1.0/1.0;63;
+2856;Mansobèse;11133;Plume Vibrante de mansot;0.24/0.24/0.24/0.24/0.24;63;Qf=577&PO!11133&Qc=555
+2857;Mamansot;11142;Graine de Lentille;100.0/100.0/100.0/100.0/100.0;63;Qa=558&PO<11142,40
+2857;Mamansot;13951;Lailait de Mamansot;100.0/100.0/100.0/100.0/100.0;63;Qo=7142&PO<13951,4&PO<13952,4
+2857;Mamansot;11125;Pied de Mansot;100.0/100.0/100.0/100.0/100.0;63;Qa=538&PO<11125,50
+2857;Mamansot;11264;Peau déchiquetée de Mansot;100.0/100.0/100.0/100.0/100.0;63;Pm=54165815&Qo=3784&PO!11264
+2857;Mamansot;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>129&PL<151&DD<30,21172&Sc=944
+2857;Mamansot;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>129&PL<151&PO=21619&Sc=940&PO=30071&DD<91,30071
+2857;Mamansot;11160;Rhubarbe à papa;100.0/100.0/100.0/100.0/100.0;63;Qa=568&PO<11160,40
+2857;Mamansot;11260;Graisse de mansot;100.0/100.0/100.0/100.0/100.0;63;Qs=1149&Qo<3777&PO<11260,50
+2857;Mamansot;11368;Mamansot;100.0/100.0/100.0/100.0/100.0;63;Qa=543&Qo<3856&PO!11368&PO!11299
+2857;Mamansot;17148;Viande Macérée;28.0/28.0/28.0/28.0/28.0;63;Pj>41,139&CU>0
+2857;Mamansot;11227;Duvet de Mamansot;28.0/28.0/28.0/28.0/28.0;63;
+2857;Mamansot;13112;Viande fraîche;24.0/24.0/24.0/24.0/24.0;63;Qa=534&PO<13112,10
+2857;Mamansot;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2857;Mamansot;11226;Huile de Mamansot;4.68/4.68/4.68/4.68/4.68;63;
+2857;Mamansot;11475;Eau calme;4.68/4.68/4.68/4.68/4.68;63;
+2857;Mamansot;32301;Fragment de carte de Monsieur Pingouin 2/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2857;Mamansot;16824;Tonneau d'Eau Potable;1.0/1.0/1.0/1.0/1.0;63;
+2857;Mamansot;11133;Plume Vibrante de mansot;0.24/0.24/0.24/0.24/0.24;63;Qf=577&PO!11133&Qc=555
+2858;Fu Mansot;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>129&PL<151&DD<30,21172&Sc=944
+2858;Fu Mansot;11125;Pied de Mansot;100.0/100.0/100.0/100.0/100.0;63;Qa=538&PO<11125,50
+2858;Fu Mansot;11264;Peau déchiquetée de Mansot;100.0/100.0/100.0/100.0/100.0;63;Pm=54165815&Qo=3786&PO!11264
+2858;Fu Mansot;11142;Graine de Lentille;100.0/100.0/100.0/100.0/100.0;63;Qa=558&PO<11142,40
+2858;Fu Mansot;11260;Graisse de mansot;100.0/100.0/100.0/100.0/100.0;63;Qs=1149&Qo<3777&PO<11260,50
+2858;Fu Mansot;11160;Rhubarbe à papa;100.0/100.0/100.0/100.0/100.0;63;Qa=568&PO<11160,40
+2858;Fu Mansot;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>129&PL<151&PO=21619&Sc=940&PO=30071&DD<91,30071
+2858;Fu Mansot;11230;Queue du Fu Mansot;26.0/26.0/26.0/26.0/26.0;63;
+2858;Fu Mansot;17148;Viande Macérée;26.0/26.0/26.0/26.0/26.0;63;Pj>41,139&CU>0
+2858;Fu Mansot;13112;Viande fraîche;24.0/24.0/24.0/24.0/24.0;63;Qa=534&PO<13112,10
+2858;Fu Mansot;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2858;Fu Mansot;11475;Eau calme;4.32/4.32/4.32/4.32/4.32;63;
+2858;Fu Mansot;11231;Oreille du Fu Mansot;4.32/4.32/4.32/4.32/4.32;63;
+2858;Fu Mansot;16824;Tonneau d'Eau Potable;1.0/1.0/1.0/1.0/1.0;63;
+2858;Fu Mansot;32300;Fragment de carte de Monsieur Pingouin 1/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2858;Fu Mansot;11133;Plume Vibrante de mansot;0.24/0.24/0.24/0.24/0.24;63;Qf=577&PO!11133&Qc=555
+2859;Écumouth;11140;Graine Ola;100.0/100.0/100.0/100.0/100.0;63;Qa=557&PO<11140,40
+2859;Écumouth;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>119&PL<141&PO=21619&Sc=940&PO=30071&DD<91,30071
+2859;Écumouth;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>119&PL<141&DD<30,21172&Sc=944
+2859;Écumouth;11124;Viscères congelés;100.0/100.0/100.0/100.0/100.0;63;Qa=537&PO<11124,50
+2859;Écumouth;11158;Rose Nelson;100.0/100.0/100.0/100.0/100.0;63;Qa=567&PO<11158,40
+2859;Écumouth;11238;Queue d'Écumouth;32.0/32.0/32.0/32.0/32.0;63;
+2859;Écumouth;17146;Viande Persillée;32.0/32.0/32.0/32.0/32.0;63;Pj>41,129&CU>0
+2859;Écumouth;13112;Viande fraîche;24.0/24.0/24.0/24.0/24.0;63;Qa=534&PO<13112,10
+2859;Écumouth;11466;Sève de Mycos;13.2/13.2/13.2/13.2/13.2;63;PO<11466,5&Qs=1194
+2859;Écumouth;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2859;Écumouth;11239;Gland de l'Écumouth;5.28/5.28/5.28/5.28/5.28;63;
+2859;Écumouth;11475;Eau calme;5.28/5.28/5.28/5.28/5.28;63;
+2859;Écumouth;11269;Gomme à mâcher;1.2/1.2/1.2/1.2/1.2;1;Qc=600&PO!11269
+2859;Écumouth;11278;Écumouth Collant;1.2/1.2/1.2/1.2/1.2;1;PO!11278
+2859;Écumouth;32306;Fragment de carte de Katigrou 2/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2859;Écumouth;16832;Sachet d'Oignons;1.0/1.0/1.0/1.0/1.0;63;
+2860;Smilomouth;11140;Graine Ola;100.0/100.0/100.0/100.0/100.0;63;Qa=557&PO<11140,40
+2860;Smilomouth;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>119&PL<141&PO=21619&Sc=940&PO=30071&DD<91,30071
+2860;Smilomouth;11124;Viscères congelés;100.0/100.0/100.0/100.0/100.0;63;Qa=537&PO<11124,50
+2860;Smilomouth;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>119&PL<141&DD<30,21172&Sc=944
+2860;Smilomouth;13959;Griffes de Smilomouth;100.0/100.0/100.0/100.0/100.0;63;Qo=7146&PO<13959,4&PO<13960,4
+2860;Smilomouth;11158;Rose Nelson;100.0/100.0/100.0/100.0/100.0;63;Qa=567&PO<11158,40
+2860;Smilomouth;11241;Poils de Smilomouth;30.0/30.0/30.0/30.0/30.0;63;
+2860;Smilomouth;17146;Viande Persillée;30.0/30.0/30.0/30.0/30.0;63;Pj>41,129&CU>0
+2860;Smilomouth;13112;Viande fraîche;24.0/24.0/24.0/24.0/24.0;63;Qa=534&PO<13112,10
+2860;Smilomouth;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2860;Smilomouth;11240;Dent de Smilomouth;5.08/5.08/5.08/5.08/5.08;63;
+2860;Smilomouth;11475;Eau calme;5.08/5.08/5.08/5.08/5.08;63;
+2860;Smilomouth;11498;Viande d'aventurier;1.52/1.52/1.52/1.52/1.52;1;
+2860;Smilomouth;11269;Gomme à mâcher;1.2/1.2/1.2/1.2/1.2;1;Qc=600&PO!11269
+2860;Smilomouth;16832;Sachet d'Oignons;1.0/1.0/1.0/1.0/1.0;63;
+2860;Smilomouth;32305;Fragment de carte de Katigrou 1/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2861;Apériglours;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>179&DD<30,21172&Sc=944
+2861;Apériglours;11172;Pétunia Fron;100.0/100.0/100.0/100.0/100.0;63;Qa=575&PO<11172,40
+2861;Apériglours;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>179&PO=21619&Sc=940&PO=30071&DD<91,30071
+2861;Apériglours;11132;Cuillère;100.0/100.0/100.0/100.0/100.0;63;Qa=588&PO<11132,50
+2861;Apériglours;11154;Graine Pops;100.0/100.0/100.0/100.0/100.0;63;Qa=565&PO<11154,40
+2861;Apériglours;17158;Viande Noire;15.0/15.0/15.0/15.0/15.0;63;Pj>41,189&CU>0
+2861;Apériglours;11934;Oreille d'Apériglours;15.0/15.0/15.0/15.0/15.0;63;
+2861;Apériglours;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2861;Apériglours;11475;Eau calme;2.44/2.44/2.44/2.44/2.44;63;
+2861;Apériglours;11933;Vomer d'Apériglours;2.44/2.44/2.44/2.44/2.44;63;
+2861;Apériglours;11275;Œuf de larve;1.2/1.2/1.2/1.2/1.2;1;Qc=606&PO!11275
+2861;Apériglours;32344;Fragment de carte de Viti Glourson 5/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2861;Apériglours;16835;Sachet de Résine;1.0/1.0/1.0/1.0/1.0;63;
+2861;Apériglours;17246;Fragment de carte du Guerrier du K.O. 5/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2862;Boulglours;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>179&PO=21619&Sc=940&PO=30071&DD<91,30071
+2862;Boulglours;11132;Cuillère;100.0/100.0/100.0/100.0/100.0;63;Qa=588&PO<11132,50
+2862;Boulglours;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>179&DD<30,21172&Sc=944
+2862;Boulglours;19948;Miel de Boulglours;100.0/100.0/100.0/100.0/100.0;63;Qa=2014&Qo<14333&PO<19948,10
+2862;Boulglours;11154;Graine Pops;100.0/100.0/100.0/100.0/100.0;63;Qa=565&PO<11154,40
+2862;Boulglours;11172;Pétunia Fron;100.0/100.0/100.0/100.0/100.0;63;Qa=575&PO<11172,40
+2862;Boulglours;11936;Poils de Boulglours;15.0/15.0/15.0/15.0/15.0;63;
+2862;Boulglours;17158;Viande Noire;15.0/15.0/15.0/15.0/15.0;63;Pj>41,189&CU>0
+2862;Boulglours;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2862;Boulglours;11935;Iris de Boulglours;2.44/2.44/2.44/2.44/2.44;63;
+2862;Boulglours;11475;Eau calme;2.44/2.44/2.44/2.44/2.44;63;
+2862;Boulglours;11275;Œuf de larve;1.2/1.2/1.2/1.2/1.2;1;Qc=606&PO!11275
+2862;Boulglours;16835;Sachet de Résine;1.0/1.0/1.0/1.0/1.0;63;
+2862;Boulglours;32340;Fragment de carte de Viti Glourson 1/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2862;Boulglours;17242;Fragment de carte du Guerrier du K.O. 1/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2863;Gloursaya;11172;Pétunia Fron;100.0/100.0/100.0/100.0/100.0;63;Qa=575&PO<11172,40
+2863;Gloursaya;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>179&PO=21619&Sc=940&PO=30071&DD<91,30071
+2863;Gloursaya;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>179&DD<30,21172&Sc=944
+2863;Gloursaya;11132;Cuillère;100.0/100.0/100.0/100.0/100.0;63;Qa=588&PO<11132,50
+2863;Gloursaya;11154;Graine Pops;100.0/100.0/100.0/100.0/100.0;63;Qa=565&PO<11154,40
+2863;Gloursaya;17158;Viande Noire;15.0/15.0/15.0/15.0/15.0;63;Pj>41,189&CU>0
+2863;Gloursaya;11942;Antenne de Gloursaya;15.0/15.0/15.0/15.0/15.0;63;
+2863;Gloursaya;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2863;Gloursaya;11475;Eau calme;2.44/2.44/2.44/2.44/2.44;63;
+2863;Gloursaya;11941;Aile de Gloursaya;2.44/2.44/2.44/2.44/2.44;63;
+2863;Gloursaya;11275;Œuf de larve;1.2/1.2/1.2/1.2/1.2;1;Qc=606&PO!11275
+2863;Gloursaya;32341;Fragment de carte de Viti Glourson 2/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2863;Gloursaya;17243;Fragment de carte du Guerrier du K.O. 2/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2863;Gloursaya;16835;Sachet de Résine;1.0/1.0/1.0/1.0/1.0;63;
+2864;Glourséleste;18267;Nectar céleste;100.0/100.0/100.0/100.0/100.0;63;Qa=1786&Qo>11555&Qo<11566&PO!18267&Mt=1
+2864;Glourséleste;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>179&PO=21619&Sc=940&PO=30071&DD<91,30071
+2864;Glourséleste;11172;Pétunia Fron;100.0/100.0/100.0/100.0/100.0;63;Qa=575&PO<11172,40
+2864;Glourséleste;31441;Glourclier;100.0/100.0/100.0/100.0/100.0;63;Sc=3060&Mt=1&PO!31442
+2864;Glourséleste;22318;Fève Woyale;100.0/100.0/100.0/100.0/100.0;63;Ms=0&Mt=1&Sc=947
+2864;Glourséleste;11132;Cuillère;100.0/100.0/100.0/100.0/100.0;63;Qa=588&PO<11132,50
+2864;Glourséleste;12234;Gigantesque Boîte de Cœur;100.0/100.0/100.0/100.0/100.0;63;Sc=982&Qa=713&PL>159&PO!12230&PO!12231&PO!12232&PO!12233&PO!12234&Mt=1
+2864;Glourséleste;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>179&DD<30,21172&Sc=944
+2864;Glourséleste;11154;Graine Pops;100.0/100.0/100.0/100.0/100.0;63;Qa=565&PO<11154,40
+2864;Glourséleste;11943;Queue de Glourséleste;15.0/15.0/15.0/15.0/15.0;63;
+2864;Glourséleste;11475;Eau calme;15.0/15.0/15.0/15.0/15.0;63;
+2864;Glourséleste;11197;La Zinuzide;6.0/6.0/6.0/6.0/6.0;63;PO!11197&PO=11195
+2864;Glourséleste;13526;Barre Rabmarac au Nougat;6.0/6.0/6.0/6.0/6.0;63;Qa=1198
+2864;Glourséleste;16835;Sachet de Résine;3.0/3.0/3.0/3.0/3.0;63;
+2864;Glourséleste;11944;Hamatum de Glourséleste;2.44/2.44/2.44/2.44/2.44;63;
+2864;Glourséleste;24188;Épée du Wa Dunow;0.8/0.8/0.8/0.8/0.8;63;Ms=0&Mt=1&Sc=947
+2864;Glourséleste;20136;Bouloute d'Halouine;0.8/0.8/0.8/0.8/0.8;63;Sc=967&Ms=0&Mt=1
+2864;Glourséleste;29498;Couwonne de la Weine Dussud;0.8/0.8/0.8/0.8/0.8;63;Ms=0&Mt=1&Sc=947
+2864;Glourséleste;31042;Cape de la Weine Dussud;0.8/0.8/0.8/0.8/0.8;63;Ms=0&Mt=1&Sc=947
+2864;Glourséleste;20739;Couwonne du Wa Dunow;0.8/0.8/0.8/0.8/0.8;63;Ms=0&Mt=1&Sc=947
+2864;Glourséleste;32985;Baguette de la Weine Dussud;0.8/0.8/0.8/0.8/0.8;63;Ms=0&Mt=1&Sc=947
+2864;Glourséleste;26256;Boucliew du Wa Dunow;0.8/0.8/0.8/0.8/0.8;63;Ms=0&Mt=1&Sc=947
+2864;Glourséleste;27848;Boucliew de la Weine Dussud;0.8/0.8/0.8/0.8/0.8;63;Ms=0&Mt=1&Sc=947
+2864;Glourséleste;22322;Cape du Wa Dunow;0.8/0.8/0.8/0.8/0.8;63;Ms=0&Mt=1&Sc=947
+2864;Glourséleste;17159;Bidoche Noire;0.73/0.73/0.73/0.73/0.73;63;Pj>41,189&CU>0
+2864;Glourséleste;35058;Arc du Wa Dunow;0.05/0.05/0.05/0.05/0.05;63;Ms=0&Mt=1&Sc=947
+2864;Glourséleste;20052;Minowang;0.004/0.004/0.004/0.004/0.004;63;Ms=0&Mt=1
+2864;Glourséleste;21148;Muldo d'eau;0.004/0.004/0.004/0.004/0.004;63;Ms=0&Mt=1
+2864;Glourséleste;21147;Lagon-dinde;0.004/0.004/0.004/0.004/0.004;63;Ms=0&Mt=1
+2865;Crapeur;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>149&PL<171&DD<30,21172&Sc=944
+2865;Crapeur;11144;Graine Hade;100.0/100.0/100.0/100.0/100.0;63;Qa=560&PO<11144,40&PB!620
+2865;Crapeur;11127;Larme au Rikain;100.0/100.0/100.0/100.0/100.0;63;Qa=540&PO<11127,50&PB!620
+2865;Crapeur;11162;Rose à lys Cullen;100.0/100.0/100.0/100.0/100.0;63;Qa=570&PO<11162,40&PB!620
+2865;Crapeur;11146;Graine de Basalte;100.0/100.0/100.0/100.0/100.0;63;Qa=561&PO<11146,40&PB=620
+2865;Crapeur;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>149&PL<171&PO=21619&Sc=940&PO=30071&DD<91,30071
+2865;Crapeur;11164;Ellébore d'Hel;100.0/100.0/100.0/100.0/100.0;63;Qa=571&PO<11164,40&PB=620
+2865;Crapeur;11128;Larme magmatique;100.0/100.0/100.0/100.0/100.0;63;Qa=541&PO<11128,40&PB=620
+2865;Crapeur;11462;Rose à Lysa;20.0/20.0/20.0/20.0/20.0;63;Qo>3984&Qo<3985&PO<11462,10
+2865;Crapeur;11327;Cœur de Crapeur;16.0/16.0/16.0/16.0/16.0;63;
+2865;Crapeur;17152;Viande Fraîche;16.0/16.0/16.0/16.0/16.0;63;Pj>41,159&CU>0
+2865;Crapeur;11328;Œuf de Crapeur;2.68/2.68/2.68/2.68/2.68;63;
+2865;Crapeur;11274;Broche en nacre;1.2/1.2/1.2/1.2/1.2;1;Qc=605&PO!11274
+2865;Crapeur;16820;Sachet de Cendres Éternelles;1.0/1.0/1.0/1.0/1.0;63;
+2865;Crapeur;32317;Fragment de carte de la Vengeuse Masquée 3/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2865;Crapeur;32318;Fragment de carte de la Vengeuse Masquée 4/5;0.65/0.65/0.65/0.65/0.65;1;Mt=0&Ms=0
+2865;Crapeur;32319;Fragment de carte de la Vengeuse Masquée 5/5;0.65/0.65/0.65/0.65/0.65;1;Mt=0&Ms=0
+2866;Atomystique;11462;Rose à Lysa;100.0/100.0/100.0/100.0/100.0;63;Qo>3984&Qo<3985&PO<11462,10
+2866;Atomystique;11162;Rose à lys Cullen;100.0/100.0/100.0/100.0/100.0;63;Qa=570&PO<11162,40&PB!620
+2866;Atomystique;11164;Ellébore d'Hel;100.0/100.0/100.0/100.0/100.0;63;Qa=571&PO<11164,40&PB=620
+2866;Atomystique;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>149&PL<171&PO=21619&Sc=940&PO=30071&DD<91,30071
+2866;Atomystique;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>149&PL<171&DD<30,21172&Sc=944
+2866;Atomystique;11128;Larme magmatique;100.0/100.0/100.0/100.0/100.0;63;Qa=541&PO<11128,40&PB=620
+2866;Atomystique;11144;Graine Hade;100.0/100.0/100.0/100.0/100.0;63;Qa=560&PO<11144,40&PB!620
+2866;Atomystique;11127;Larme au Rikain;100.0/100.0/100.0/100.0/100.0;63;Qa=540&PO<11127,50&PB!620
+2866;Atomystique;11146;Graine de Basalte;100.0/100.0/100.0/100.0/100.0;63;Qa=561&PO<11146,40&PB=620
+2866;Atomystique;11461;Atomystique intrigant;100.0/100.0/100.0/100.0/100.0;63;Qa=593&Qo=3983&PO!11461
+2866;Atomystique;11323;Pierre d'Atomystique;18.0/18.0/18.0/18.0/18.0;63;
+2866;Atomystique;17152;Viande Fraîche;18.0/18.0/18.0/18.0/18.0;63;Pj>41,159&CU>0
+2866;Atomystique;14022;Morceau de Futur;15.0/15.0/15.0/15.0/15.0;63;Qa=1317&Qo>7200&Qo<7201&PO<14022,1
+2866;Atomystique;11324;Téphra d'Atomystique;2.96/2.96/2.96/2.96/2.96;63;
+2866;Atomystique;11274;Broche en nacre;1.2/1.2/1.2/1.2/1.2;1;Qc=605&PO!11274
+2866;Atomystique;32316;Fragment de carte de la Vengeuse Masquée 2/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2866;Atomystique;16820;Sachet de Cendres Éternelles;1.0/1.0/1.0/1.0/1.0;63;
+2866;Atomystique;32319;Fragment de carte de la Vengeuse Masquée 5/5;0.65/0.65/0.65/0.65/0.65;1;Mt=0&Ms=0
+2866;Atomystique;32318;Fragment de carte de la Vengeuse Masquée 4/5;0.65/0.65/0.65/0.65/0.65;1;Mt=0&Ms=0
+2867;Mofette;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>149&PL<171&PO=21619&Sc=940&PO=30071&DD<91,30071
+2867;Mofette;11164;Ellébore d'Hel;100.0/100.0/100.0/100.0/100.0;63;Qa=571&PO<11164,40
+2867;Mofette;11128;Larme magmatique;100.0/100.0/100.0/100.0/100.0;63;Qa=541&PO<11128,40
+2867;Mofette;11146;Graine de Basalte;100.0/100.0/100.0/100.0/100.0;63;Qa=561&PO<11146,40
+2867;Mofette;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>149&PL<171&DD<30,21172&Sc=944
+2867;Mofette;11331;Pierre de Mofette;17.0/17.0/17.0/17.0/17.0;63;
+2867;Mofette;17152;Viande Fraîche;17.0/17.0/17.0/17.0/17.0;63;Pj>41,159&CU>0
+2867;Mofette;11332;Tuf de Mofette;2.76/2.76/2.76/2.76/2.76;63;
+2867;Mofette;16820;Sachet de Cendres Éternelles;1.0/1.0/1.0/1.0/1.0;63;
+2868;Fumrirolle;11164;Ellébore d'Hel;100.0/100.0/100.0/100.0/100.0;63;Qa=571&PO<11164,40
+2868;Fumrirolle;11146;Graine de Basalte;100.0/100.0/100.0/100.0/100.0;63;Qa=561&PO<11146,40
+2868;Fumrirolle;11128;Larme magmatique;100.0/100.0/100.0/100.0/100.0;63;Qa=541&PO<11128,40
+2868;Fumrirolle;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>149&PL<171&PO=21619&Sc=940&PO=30071&DD<91,30071
+2868;Fumrirolle;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>149&PL<171&DD<30,21172&Sc=944
+2868;Fumrirolle;11329;Pierre de Fumrirolle;18.0/18.0/18.0/18.0/18.0;63;
+2868;Fumrirolle;17152;Viande Fraîche;18.0/18.0/18.0/18.0/18.0;63;Pj>41,159&CU>0
+2868;Fumrirolle;11330;Artefact de Fumrirolle;2.96/2.96/2.96/2.96/2.96;63;
+2868;Fumrirolle;16820;Sachet de Cendres Éternelles;1.0/1.0/1.0/1.0/1.0;63;
+2869;Solfataré;11146;Graine de Basalte;100.0/100.0/100.0/100.0/100.0;63;Qa=561&PO<11146,40&PB=620
+2869;Solfataré;11128;Larme magmatique;100.0/100.0/100.0/100.0/100.0;63;Qa=541&PO<11128,40&PB=620
+2869;Solfataré;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>149&PL<171&DD<30,21172&Sc=944
+2869;Solfataré;11127;Larme au Rikain;100.0/100.0/100.0/100.0/100.0;63;Qa=540&PO<11127,50&PB!620
+2869;Solfataré;11144;Graine Hade;100.0/100.0/100.0/100.0/100.0;63;Qa=560&PO<11144,40&PB!620
+2869;Solfataré;11164;Ellébore d'Hel;100.0/100.0/100.0/100.0/100.0;63;Qa=571&PO<11164,40&PB=620
+2869;Solfataré;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>149&PL<171&PO=21619&Sc=940&PO=30071&DD<91,30071
+2869;Solfataré;11162;Rose à lys Cullen;100.0/100.0/100.0/100.0/100.0;63;Qa=570&PO<11162,40&PB!620
+2869;Solfataré;11325;Résidu de Solfataré;22.0/22.0/22.0/22.0/22.0;63;
+2869;Solfataré;17152;Viande Fraîche;22.0/22.0/22.0/22.0/22.0;63;Pj>41,159&CU>0
+2869;Solfataré;11462;Rose à Lysa;20.0/20.0/20.0/20.0/20.0;63;Qo>3984&Qo<3985&PO<11462,10
+2869;Solfataré;11326;Ulna de Solfataré;3.64/3.64/3.64/3.64/3.64;63;
+2869;Solfataré;11274;Broche en nacre;1.2/1.2/1.2/1.2/1.2;1;Qc=605&PO!11274
+2869;Solfataré;32315;Fragment de carte de la Vengeuse Masquée 1/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2869;Solfataré;16820;Sachet de Cendres Éternelles;1.0/1.0/1.0/1.0/1.0;63;
+2869;Solfataré;32319;Fragment de carte de la Vengeuse Masquée 5/5;0.65/0.65/0.65/0.65/0.65;1;Mt=0&Ms=0
+2869;Solfataré;32318;Fragment de carte de la Vengeuse Masquée 4/5;0.65/0.65/0.65/0.65/0.65;1;Mt=0&Ms=0
+2874;Fancrôme;11161;Saule en si;100.0/100.0/100.0/100.0/100.0;63;Qa=569&PO<11161,40
+2874;Fancrôme;11126;Crâne éthéré;100.0/100.0/100.0/100.0/100.0;63;Qa=539&PO<11126,50
+2874;Fancrôme;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>139&PL<161&DD<30,21172&Sc=944
+2874;Fancrôme;11143;Grain de Sel;100.0/100.0/100.0/100.0/100.0;63;Qa=559&PO<11143,40
+2874;Fancrôme;17150;Viande de Brousse;24.0/24.0/24.0/24.0/24.0;63;Pj>41,149&CU>0
+2874;Fancrôme;11309;Pince du Fancrôme;24.0/24.0/24.0/24.0/24.0;63;
+2874;Fancrôme;13424;Troma du Vieux John;12.0/12.0/12.0/12.0/12.0;63;Sc=968&PO!13424&((SG=08&Sd>18&Sd<27)|PX=A)
+2874;Fancrôme;14021;Écho du Passé;12.0/12.0/12.0/12.0/12.0;63;Qa=1317&Qo>7200&Qo<7201&PO<14021,1
+2874;Fancrôme;11310;Corde du Fancrôme;4.04/4.04/4.04/4.04/4.04;63;
+2874;Fancrôme;11270;Coffre familial;1.2/1.2/1.2/1.2/1.2;1;Qc=601&PO!11270
+2874;Fancrôme;16831;Sachet de Sel;1.0/1.0/1.0/1.0/1.0;63;
+2874;Fancrôme;32314;Fragment de carte de Fantômayte 5/5;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+2875;Fantomalamère;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>139&PL<161&DD<30,21172&Sc=944
+2875;Fantomalamère;11126;Crâne éthéré;100.0/100.0/100.0/100.0/100.0;63;Qa=539&PO<11126,50
+2875;Fantomalamère;11143;Grain de Sel;100.0/100.0/100.0/100.0/100.0;63;Qa=559&PO<11143,40
+2875;Fantomalamère;11161;Saule en si;100.0/100.0/100.0/100.0/100.0;63;Qa=569&PO<11161,40
+2875;Fantomalamère;11312;Queue de Fantomalamère;24.0/24.0/24.0/24.0/24.0;63;
+2875;Fantomalamère;17150;Viande de Brousse;24.0/24.0/24.0/24.0/24.0;63;Pj>41,149&CU>0
+2875;Fantomalamère;14021;Écho du Passé;12.0/12.0/12.0/12.0/12.0;63;Qa=1317&Qo>7200&Qo<7201&PO<14021,1
+2875;Fantomalamère;13424;Troma du Vieux John;12.0/12.0/12.0/12.0/12.0;63;Sc=968&PO!13424&((SG=08&Sd>18&Sd<27)|PX=A)
+2875;Fantomalamère;11311;Bouée de Fantomalamère;4.04/4.04/4.04/4.04/4.04;63;
+2875;Fantomalamère;11270;Coffre familial;1.2/1.2/1.2/1.2/1.2;1;Qc=601&PO!11270
+2875;Fantomalamère;16831;Sachet de Sel;1.0/1.0/1.0/1.0/1.0;63;
+2875;Fantomalamère;32313;Fragment de carte de Fantômayte 4/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2876;Vigie pirate;11143;Grain de Sel;100.0/100.0/100.0/100.0/100.0;63;Qa=559&PO<11143,40
+2876;Vigie pirate;11161;Saule en si;100.0/100.0/100.0/100.0/100.0;63;Qa=569&PO<11161,40
+2876;Vigie pirate;11126;Crâne éthéré;100.0/100.0/100.0/100.0/100.0;63;Qa=539&PO<11126,50
+2876;Vigie pirate;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>139&PL<161&DD<30,21172&Sc=944
+2876;Vigie pirate;17150;Viande de Brousse;21.0/21.0/21.0/21.0/21.0;63;Pj>41,149&CU>0
+2876;Vigie pirate;11319;Étoffe de Vigie Pirate;21.0/21.0/21.0/21.0/21.0;63;
+2876;Vigie pirate;13424;Troma du Vieux John;12.0/12.0/12.0/12.0/12.0;63;Sc=968&PO!13424&((SG=08&Sd>18&Sd<27)|PX=A)
+2876;Vigie pirate;14021;Écho du Passé;12.0/12.0/12.0/12.0/12.0;63;Qa=1317&Qo>7200&Qo<7201&PO<14021,1
+2876;Vigie pirate;11320;Œil de Vigie Pirate;3.48/3.48/3.48/3.48/3.48;63;
+2876;Vigie pirate;11270;Coffre familial;1.2/1.2/1.2/1.2/1.2;1;Qc=601&PO!11270
+2876;Vigie pirate;16831;Sachet de Sel;1.0/1.0/1.0/1.0/1.0;63;
+2876;Vigie pirate;32314;Fragment de carte de Fantômayte 5/5;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+2877;Ben le Ripate;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>139&PL<161&DD<30,21172&Sc=944
+2877;Ben le Ripate;12233;Énorme Boîte de Cœur;100.0/100.0/100.0/100.0/100.0;63;Sc=982&Qa=713&PL>109&PO!12230&PO!12231&PO!12232&PO!12233&PO!12234&Mt=1
+2877;Ben le Ripate;11126;Crâne éthéré;100.0/100.0/100.0/100.0/100.0;63;Qa=539&PO<11126,50
+2877;Ben le Ripate;11184;Prothèse de Ben le Ripate;100.0/100.0/100.0/100.0/100.0;63;Qa=621&PO!11184&Pm=56365056&Mt=1
+2877;Ben le Ripate;11161;Saule en si;100.0/100.0/100.0/100.0/100.0;63;Qa=569&PO<11161,40
+2877;Ben le Ripate;11143;Grain de Sel;100.0/100.0/100.0/100.0/100.0;63;Qa=559&PO<11143,40
+2877;Ben le Ripate;11321;Poil de Ben le Ripate;24.0/24.0/24.0/24.0/24.0;63;
+2877;Ben le Ripate;13424;Troma du Vieux John;12.0/12.0/12.0/12.0/12.0;63;Sc=968&PO!13424&((SG=08&Sd>18&Sd<27)|PX=A)
+2877;Ben le Ripate;14021;Écho du Passé;12.0/12.0/12.0/12.0/12.0;63;Qa=1317&Qo>7200&Qo<7201&PO<14021,1
+2877;Ben le Ripate;13526;Barre Rabmarac au Nougat;6.0/6.0/6.0/6.0/6.0;63;Qa=1198
+2877;Ben le Ripate;11322;Scapula de Ben le Ripate;4.04/4.04/4.04/4.04/4.04;63;
+2877;Ben le Ripate;16831;Sachet de Sel;3.0/3.0/3.0/3.0/3.0;63;
+2877;Ben le Ripate;17151;Bidoche de Brousse;1.21/1.21/1.21/1.21/1.21;63;Pj>41,149&CU>0
+2877;Ben le Ripate;11270;Coffre familial;1.2/1.2/1.2/1.2/1.2;63;Qc=601&PO!11270
+2877;Ben le Ripate;20136;Bouloute d'Halouine;0.6/0.6/0.6/0.6/0.6;63;Sc=967&Ms=0&Mt=1
+2877;Ben le Ripate;21147;Lagon-dinde;0.003/0.003/0.003/0.003/0.003;63;Ms=0&Mt=1
+2877;Ben le Ripate;21148;Muldo d'eau;0.003/0.003/0.003/0.003/0.003;63;Ms=0&Mt=1
+2877;Ben le Ripate;20052;Minowang;0.003/0.003/0.003/0.003/0.003;63;Ms=0&Mt=1
+2878;Harpirate;11126;Crâne éthéré;100.0/100.0/100.0/100.0/100.0;63;Qa=539&PO<11126,50
+2878;Harpirate;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>139&PL<161&DD<30,21172&Sc=944
+2878;Harpirate;11161;Saule en si;100.0/100.0/100.0/100.0/100.0;63;Qa=569&PO<11161,40
+2878;Harpirate;11143;Grain de Sel;100.0/100.0/100.0/100.0/100.0;63;Qa=559&PO<11143,40
+2878;Harpirate;17150;Viande de Brousse;24.0/24.0/24.0/24.0/24.0;63;Pj>41,149&CU>0
+2878;Harpirate;11318;Écaille de Harpirate;24.0/24.0/24.0/24.0/24.0;63;
+2878;Harpirate;13424;Troma du Vieux John;12.0/12.0/12.0/12.0/12.0;63;Sc=968&PO!13424&((SG=08&Sd>18&Sd<27)|PX=A)
+2878;Harpirate;14021;Écho du Passé;12.0/12.0/12.0/12.0/12.0;63;Qa=1317&Qo>7200&Qo<7201&PO<14021,1
+2878;Harpirate;11317;Coquille de Harpirate;4.04/4.04/4.04/4.04/4.04;63;
+2878;Harpirate;11270;Coffre familial;1.2/1.2/1.2/1.2/1.2;1;Qc=601&PO!11270
+2878;Harpirate;32312;Fragment de carte de Fantômayte 3/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2878;Harpirate;16831;Sachet de Sel;1.0/1.0/1.0/1.0/1.0;63;
+2880;Fantômat;11161;Saule en si;100.0/100.0/100.0/100.0/100.0;63;Qa=569&PO<11161,40
+2880;Fantômat;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>139&PL<161&DD<30,21172&Sc=944
+2880;Fantômat;11126;Crâne éthéré;100.0/100.0/100.0/100.0/100.0;63;Qa=539&PO<11126,50
+2880;Fantômat;11143;Grain de Sel;100.0/100.0/100.0/100.0/100.0;63;Qa=559&PO<11143,40
+2880;Fantômat;17150;Viande de Brousse;24.0/24.0/24.0/24.0/24.0;63;Pj>41,149&CU>0
+2880;Fantômat;11315;Mât de Fantômat;24.0/24.0/24.0/24.0/24.0;63;
+2880;Fantômat;14021;Écho du Passé;12.0/12.0/12.0/12.0/12.0;63;Qa=1317&Qo>7200&Qo<7201&PO<14021,1
+2880;Fantômat;13424;Troma du Vieux John;12.0/12.0/12.0/12.0/12.0;63;Sc=968&PO!13424&((SG=08&Sd>18&Sd<27)|PX=A)
+2880;Fantômat;11316;Dent de Fantômat;4.04/4.04/4.04/4.04/4.04;63;
+2880;Fantômat;11270;Coffre familial;1.2/1.2/1.2/1.2/1.2;1;Qc=601&PO!11270
+2880;Fantômat;32311;Fragment de carte de Fantômayte 2/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2880;Fantômat;16831;Sachet de Sel;1.0/1.0/1.0/1.0/1.0;63;
+2881;Fantimonier;11161;Saule en si;100.0/100.0/100.0/100.0/100.0;63;Qa=569&PO<11161,40
+2881;Fantimonier;11143;Grain de Sel;100.0/100.0/100.0/100.0/100.0;63;Qa=559&PO<11143,40
+2881;Fantimonier;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>139&PL<161&DD<30,21172&Sc=944
+2881;Fantimonier;11126;Crâne éthéré;100.0/100.0/100.0/100.0/100.0;63;Qa=539&PO<11126,50
+2881;Fantimonier;17150;Viande de Brousse;24.0/24.0/24.0/24.0/24.0;63;Pj>41,149&CU>0
+2881;Fantimonier;11314;Coquille de Fantimonier;24.0/24.0/24.0/24.0/24.0;63;
+2881;Fantimonier;13424;Troma du Vieux John;12.0/12.0/12.0/12.0/12.0;63;Sc=968&PO!13424&((SG=08&Sd>18&Sd<27)|PX=A)
+2881;Fantimonier;14021;Écho du Passé;12.0/12.0/12.0/12.0/12.0;63;Qa=1317&Qo>7200&Qo<7201&PO<14021,1
+2881;Fantimonier;11313;Huile de Fantimonier;4.04/4.04/4.04/4.04/4.04;63;
+2881;Fantimonier;11270;Coffre familial;1.2/1.2/1.2/1.2/1.2;1;Qc=601&PO!11270
+2881;Fantimonier;32310;Fragment de carte de Fantômayte 1/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2881;Fantimonier;16831;Sachet de Sel;1.0/1.0/1.0/1.0/1.0;63;
+2883;Blérauve;11131;Objet bizarre;100.0/100.0/100.0/100.0/100.0;63;Qa=587&PO<11131,50
+2883;Blérauve;11170;Muguet Ridon;100.0/100.0/100.0/100.0/100.0;63;Qa=574&PO<11170,40
+2883;Blérauve;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>179&DD<30,21172&Sc=944
+2883;Blérauve;11152;Graine de Comique;100.0/100.0/100.0/100.0/100.0;63;Qa=564&PO<11152,40
+2883;Blérauve;12052;Museau de Blérauve;100.0/100.0/100.0/100.0/100.0;63;Qs=1285&Qo>4425&Qo<4430&PO<12052,10
+2883;Blérauve;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>179&PO=21619&Sc=940&PO=30071&DD<91,30071
+2883;Blérauve;11984;Prélèvement de Blérauve;37.2/37.2/37.2/37.2/37.2;63;Qs=1278&PO!11984
+2883;Blérauve;17158;Viande Noire;15.0/15.0/15.0/15.0/15.0;63;Pj>41,189&CU>0
+2883;Blérauve;11923;Griffe de Blérauve;15.0/15.0/15.0/15.0/15.0;63;
+2883;Blérauve;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2883;Blérauve;11924;Poil de Blérauve;2.44/2.44/2.44/2.44/2.44;63;
+2883;Blérauve;11475;Eau calme;2.44/2.44/2.44/2.44/2.44;63;
+2883;Blérauve;11273;Crystal de résonance;1.2/1.2/1.2/1.2/1.2;1;Qc=604&PO!11273
+2883;Blérauve;16819;Sachet d'Aubergines;1.0/1.0/1.0/1.0/1.0;63;
+2883;Blérauve;32334;Fragment de carte de Flasho 5/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2884;Blérom;11131;Objet bizarre;100.0/100.0/100.0/100.0/100.0;63;Qa=587&PO<11131,50
+2884;Blérom;11960;Relique de Blérice;100.0/100.0/100.0/100.0/100.0;63;Pm=61998084&PO<11960,5
+2884;Blérom;11170;Muguet Ridon;100.0/100.0/100.0/100.0/100.0;63;Qa=574&PO<11170,40
+2884;Blérom;11152;Graine de Comique;100.0/100.0/100.0/100.0/100.0;63;Qa=564&PO<11152,40
+2884;Blérom;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>179&DD<30,21172&Sc=944
+2884;Blérom;12049;Poil de Blérom;100.0/100.0/100.0/100.0/100.0;63;Qs=1285&Qo>4425&Qo<4427&PO<12049,10
+2884;Blérom;11963;Relique de Blérauve;100.0/100.0/100.0/100.0/100.0;63;Pm=61998338&PO<11963,5
+2884;Blérom;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>179&PO=21619&Sc=940&PO=30071&DD<91,30071
+2884;Blérom;11964;Relique de Fleuro;100.0/100.0/100.0/100.0/100.0;63;Pm=61998340&PO<11964,5
+2884;Blérom;11986;Prélèvement de Blérom;37.2/37.2/37.2/37.2/37.2;63;Qs=1278&PO!11986
+2884;Blérom;17158;Viande Noire;15.0/15.0/15.0/15.0/15.0;63;Pj>41,189&CU>0
+2884;Blérom;11930;Omoplate de Blérom;15.0/15.0/15.0/15.0/15.0;63;
+2884;Blérom;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2884;Blérom;11929;Queue de Blérom;2.44/2.44/2.44/2.44/2.44;63;
+2884;Blérom;11475;Eau calme;2.44/2.44/2.44/2.44/2.44;63;
+2884;Blérom;11273;Crystal de résonance;1.2/1.2/1.2/1.2/1.2;1;Qc=604&PO!11273
+2884;Blérom;16819;Sachet d'Aubergines;1.0/1.0/1.0/1.0/1.0;63;
+2885;Wolvero;11170;Muguet Ridon;100.0/100.0/100.0/100.0/100.0;63;Qa=574&PO<11170,40
+2885;Wolvero;11131;Objet bizarre;100.0/100.0/100.0/100.0/100.0;63;Qa=587&PO<11131,50
+2885;Wolvero;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>179&PO=21619&Sc=940&PO=30071&DD<91,30071
+2885;Wolvero;12047;Cuir de Wolvero;100.0/100.0/100.0/100.0/100.0;63;Qs=1285&Qo>4421&Qo<4423&PO<12047,10
+2885;Wolvero;12048;Sang de Wolvero;100.0/100.0/100.0/100.0/100.0;63;Qs=1285&Qo>4425&Qo<4426&PO<12048,10
+2885;Wolvero;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>179&DD<30,21172&Sc=944
+2885;Wolvero;11152;Graine de Comique;100.0/100.0/100.0/100.0/100.0;63;Qa=564&PO<11152,40
+2885;Wolvero;11989;Prélèvement de Wolvero;37.2/37.2/37.2/37.2/37.2;63;Qs=1278&PO!11989
+2885;Wolvero;17158;Viande Noire;15.0/15.0/15.0/15.0/15.0;63;Pj>41,189&CU>0
+2885;Wolvero;11921;Queue de Wolvero;15.0/15.0/15.0/15.0/15.0;63;
+2885;Wolvero;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2885;Wolvero;11922;Manubrium de Wolvero;2.44/2.44/2.44/2.44/2.44;63;
+2885;Wolvero;11475;Eau calme;2.44/2.44/2.44/2.44/2.44;63;
+2885;Wolvero;11273;Crystal de résonance;1.2/1.2/1.2/1.2/1.2;1;Qc=604&PO!11273
+2885;Wolvero;32333;Fragment de carte de Flasho 4/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2885;Wolvero;16819;Sachet d'Aubergines;1.0/1.0/1.0/1.0/1.0;63;
+2886;Croleur;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>179&DD<30,21172&Sc=944
+2886;Croleur;11152;Graine de Comique;100.0/100.0/100.0/100.0/100.0;63;Qa=564&PO<11152,40
+2886;Croleur;11961;Relique de Blérom;100.0/100.0/100.0/100.0/100.0;63;Pm=61998082&PO<11961,5
+2886;Croleur;11131;Objet bizarre;100.0/100.0/100.0/100.0/100.0;63;Qa=587&PO<11131,50
+2886;Croleur;11170;Muguet Ridon;100.0/100.0/100.0/100.0/100.0;63;Qa=574&PO<11170,40
+2886;Croleur;12053;Museau de Croleur;100.0/100.0/100.0/100.0/100.0;63;Qs=1285&Qo>4425&Qo<4431&PO<12053,10
+2886;Croleur;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>179&PO=21619&Sc=940&PO=30071&DD<91,30071
+2886;Croleur;11987;Prélèvement de Croleur;37.2/37.2/37.2/37.2/37.2;63;Qs=1278&PO!11987
+2886;Croleur;17158;Viande Noire;15.0/15.0/15.0/15.0/15.0;63;Pj>41,189&CU>0
+2886;Croleur;11926;Oreille de Croleur;15.0/15.0/15.0/15.0/15.0;63;
+2886;Croleur;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2886;Croleur;11925;Étoffe de Croleur;2.44/2.44/2.44/2.44/2.44;63;
+2886;Croleur;11475;Eau calme;2.44/2.44/2.44/2.44/2.44;63;
+2886;Croleur;11273;Crystal de résonance;1.2/1.2/1.2/1.2/1.2;1;Qc=604&PO!11273
+2886;Croleur;16819;Sachet d'Aubergines;1.0/1.0/1.0/1.0/1.0;63;
+2886;Croleur;32332;Fragment de carte de Flasho 3/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2888;Yokaï Givrefoux;11129;Givranchy;100.0/100.0/100.0/100.0/100.0;63;Qa=585&PO<11129,50
+2888;Yokaï Givrefoux;11148;Grain de Malice;100.0/100.0/100.0/100.0/100.0;63;Qa=562&PO<11148,40
+2888;Yokaï Givrefoux;11903;Dentier de Givrefoux;100.0/100.0/100.0/100.0/100.0;63;Qs=1273&PO<11903,10&PB=603
+2888;Yokaï Givrefoux;11166;Lys Ander;100.0/100.0/100.0/100.0/100.0;63;Qa=572&PO<11166,40
+2888;Yokaï Givrefoux;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>159&PL<181&DD<30,21172&Sc=944
+2888;Yokaï Givrefoux;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>159&PL<181&PO=21619&Sc=940&PO=30071&DD<91,30071
+2888;Yokaï Givrefoux;11339;Laine de Yokaï Givrefoux;19.0/19.0/19.0/19.0/19.0;63;
+2888;Yokaï Givrefoux;17154;Viande Maigre;19.0/19.0/19.0/19.0/19.0;63;Pj>41,169&CU>0
+2888;Yokaï Givrefoux;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2888;Yokaï Givrefoux;11340;Crâne de Yokaï Givrefoux;3.24/3.24/3.24/3.24/3.24;63;
+2888;Yokaï Givrefoux;11475;Eau calme;3.24/3.24/3.24/3.24/3.24;63;
+2888;Yokaï Givrefoux;11385;Fourrure intacte de Givrefoux;3.0/3.0/3.0/3.0/3.0;63;Qa=641&PO<11385,5
+2888;Yokaï Givrefoux;11271;Livre scellé;1.2/1.2/1.2/1.2/1.2;1;Qc=602&PO!11271
+2888;Yokaï Givrefoux;12001;Larme de Givrefoux;1.2/1.2/1.2/1.2/1.2;63;PB=603&Ss!622,2970
+2888;Yokaï Givrefoux;16830;Sachet de Poivre;1.0/1.0/1.0/1.0/1.0;63;
+2888;Yokaï Givrefoux;32323;Fragment de carte du YeCh'Ti 4/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2888;Yokaï Givrefoux;32328;Fragment de carte de la Fuji Givrefoux 4/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2888;Yokaï Givrefoux;32324;Fragment de carte du YeCh'Ti 5/5;0.5/0.5/0.5/0.5/0.5;1;Mt=0&Ms=0
+2888;Yokaï Givrefoux;32329;Fragment de carte de la Fuji Givrefoux 5/5;0.5/0.5/0.5/0.5/0.5;1;Mt=0&Ms=0
+2889;Maho Givrefoux;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>159&PL<181&DD<30,21172&Sc=944
+2889;Maho Givrefoux;11903;Dentier de Givrefoux;100.0/100.0/100.0/100.0/100.0;63;Qs=1273&PO<11903,10&PB=603
+2889;Maho Givrefoux;11148;Grain de Malice;100.0/100.0/100.0/100.0/100.0;63;Qa=562&PO<11148,40
+2889;Maho Givrefoux;11166;Lys Ander;100.0/100.0/100.0/100.0/100.0;63;Qa=572&PO<11166,40
+2889;Maho Givrefoux;11129;Givranchy;100.0/100.0/100.0/100.0/100.0;63;Qa=585&PO<11129,50
+2889;Maho Givrefoux;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>159&PL<181&PO=21619&Sc=940&PO=30071&DD<91,30071
+2889;Maho Givrefoux;17154;Viande Maigre;19.0/19.0/19.0/19.0/19.0;63;Pj>41,169&CU>0
+2889;Maho Givrefoux;11338;Laine de Maho Givrefoux;19.0/19.0/19.0/19.0/19.0;63;
+2889;Maho Givrefoux;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2889;Maho Givrefoux;11337;Cuir de Maho Givrefoux;3.24/3.24/3.24/3.24/3.24;63;
+2889;Maho Givrefoux;11475;Eau calme;3.24/3.24/3.24/3.24/3.24;63;
+2889;Maho Givrefoux;11385;Fourrure intacte de Givrefoux;3.0/3.0/3.0/3.0/3.0;63;Qa=641&PO<11385,5
+2889;Maho Givrefoux;12001;Larme de Givrefoux;1.2/1.2/1.2/1.2/1.2;63;PB=603&Ss!622,2970
+2889;Maho Givrefoux;11271;Livre scellé;1.2/1.2/1.2/1.2/1.2;1;Qc=602&PO!11271
+2889;Maho Givrefoux;16830;Sachet de Poivre;1.0/1.0/1.0/1.0/1.0;63;
+2889;Maho Givrefoux;32327;Fragment de carte de la Fuji Givrefoux 3/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2889;Maho Givrefoux;32322;Fragment de carte du YeCh'Ti 3/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2889;Maho Givrefoux;32324;Fragment de carte du YeCh'Ti 5/5;0.5/0.5/0.5/0.5/0.5;1;Mt=0&Ms=0
+2889;Maho Givrefoux;32329;Fragment de carte de la Fuji Givrefoux 5/5;0.5/0.5/0.5/0.5/0.5;1;Mt=0&Ms=0
+2890;Soryo Givrefoux;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>159&PL<181&DD<30,21172&Sc=944
+2890;Soryo Givrefoux;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>159&PL<181&PO=21619&Sc=940&PO=30071&DD<91,30071
+2890;Soryo Givrefoux;11166;Lys Ander;100.0/100.0/100.0/100.0/100.0;63;Qa=572&PO<11166,40
+2890;Soryo Givrefoux;11129;Givranchy;100.0/100.0/100.0/100.0/100.0;63;Qa=585&PO<11129,50
+2890;Soryo Givrefoux;11148;Grain de Malice;100.0/100.0/100.0/100.0/100.0;63;Qa=562&PO<11148,40
+2890;Soryo Givrefoux;11903;Dentier de Givrefoux;100.0/100.0/100.0/100.0/100.0;63;Qs=1273&PO<11903,10&PB=603
+2890;Soryo Givrefoux;17154;Viande Maigre;19.0/19.0/19.0/19.0/19.0;63;Pj>41,169&CU>0
+2890;Soryo Givrefoux;11336;Oreille de Soryo Givrefoux;19.0/19.0/19.0/19.0/19.0;63;
+2890;Soryo Givrefoux;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2890;Soryo Givrefoux;11335;Patte de Soryo Givrefoux;3.24/3.24/3.24/3.24/3.24;63;
+2890;Soryo Givrefoux;11475;Eau calme;3.24/3.24/3.24/3.24/3.24;63;
+2890;Soryo Givrefoux;11385;Fourrure intacte de Givrefoux;3.0/3.0/3.0/3.0/3.0;63;Qa=641&PO<11385,5
+2890;Soryo Givrefoux;11271;Livre scellé;1.2/1.2/1.2/1.2/1.2;1;Qc=602&PO!11271
+2890;Soryo Givrefoux;12001;Larme de Givrefoux;1.2/1.2/1.2/1.2/1.2;63;PB=603&Ss!622,2970
+2890;Soryo Givrefoux;32326;Fragment de carte de la Fuji Givrefoux 2/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2890;Soryo Givrefoux;32321;Fragment de carte du YeCh'Ti 2/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2890;Soryo Givrefoux;16830;Sachet de Poivre;1.0/1.0/1.0/1.0/1.0;63;
+2890;Soryo Givrefoux;32324;Fragment de carte du YeCh'Ti 5/5;0.5/0.5/0.5/0.5/0.5;1;Mt=0&Ms=0
+2890;Soryo Givrefoux;32329;Fragment de carte de la Fuji Givrefoux 5/5;0.5/0.5/0.5/0.5/0.5;1;Mt=0&Ms=0
+2891;Yomi Givrefoux;11129;Givranchy;100.0/100.0/100.0/100.0/100.0;63;Qa=585&PO<11129,50
+2891;Yomi Givrefoux;11166;Lys Ander;100.0/100.0/100.0/100.0/100.0;63;Qa=572&PO<11166,40
+2891;Yomi Givrefoux;11903;Dentier de Givrefoux;100.0/100.0/100.0/100.0/100.0;63;Qs=1273&PO<11903,10&PB=603
+2891;Yomi Givrefoux;11148;Grain de Malice;100.0/100.0/100.0/100.0/100.0;63;Qa=562&PO<11148,40
+2891;Yomi Givrefoux;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>159&PL<181&DD<30,21172&Sc=944
+2891;Yomi Givrefoux;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>159&PL<181&PO=21619&Sc=940&PO=30071&DD<91,30071
+2891;Yomi Givrefoux;17154;Viande Maigre;19.0/19.0/19.0/19.0/19.0;63;Pj>41,169&CU>0
+2891;Yomi Givrefoux;11880;Malléole de Yomi Givrefoux;19.0/19.0/19.0/19.0/19.0;63;
+2891;Yomi Givrefoux;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2891;Yomi Givrefoux;11475;Eau calme;3.24/3.24/3.24/3.24/3.24;63;
+2891;Yomi Givrefoux;11882;Queue de Yomi Givrefoux;3.24/3.24/3.24/3.24/3.24;63;
+2891;Yomi Givrefoux;11385;Fourrure intacte de Givrefoux;3.0/3.0/3.0/3.0/3.0;63;Qa=641&PO<11385,5
+2891;Yomi Givrefoux;12001;Larme de Givrefoux;1.2/1.2/1.2/1.2/1.2;63;PB=603&Ss!622,2970
+2891;Yomi Givrefoux;11271;Livre scellé;1.2/1.2/1.2/1.2/1.2;1;Qc=602&PO!11271
+2891;Yomi Givrefoux;32320;Fragment de carte du YeCh'Ti 1/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2891;Yomi Givrefoux;32325;Fragment de carte de la Fuji Givrefoux 1/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2891;Yomi Givrefoux;16830;Sachet de Poivre;1.0/1.0/1.0/1.0/1.0;63;
+2891;Yomi Givrefoux;32324;Fragment de carte du YeCh'Ti 5/5;0.5/0.5/0.5/0.5/0.5;1;Mt=0&Ms=0
+2891;Yomi Givrefoux;32329;Fragment de carte de la Fuji Givrefoux 5/5;0.5/0.5/0.5/0.5/0.5;1;Mt=0&Ms=0
+2892;Rat Bougri;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>69&PL<91&PO=21619&Sc=940&PO=30071&DD<91,30071
+2892;Rat Bougri;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>69&PL<91&DD<30,21172&Sc=944
+2892;Rat Bougri;11253;Étoffe de Rat Bougri;36.0/36.0/36.0/36.0/36.0;63;
+2892;Rat Bougri;17140;Viande Exsudative;36.0/36.0/36.0/36.0/36.0;63;Pj>41,99&CU>0
+2892;Rat Bougri;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2892;Rat Bougri;11252;Patte de Rat Bougri;6.04/6.04/6.04/6.04/6.04;63;
+2892;Rat Bougri;11475;Eau calme;6.04/6.04/6.04/6.04/6.04;63;
+2892;Rat Bougri;16827;Sachet de Graisse Gélatineuse;1.0/1.0/1.0/1.0/1.0;63;
+2893;Crabe Hijacob;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>69&PL<91&PO=21619&Sc=940&PO=30071&DD<91,30071
+2893;Crabe Hijacob;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>69&PL<91&DD<30,21172&Sc=944
+2893;Crabe Hijacob;11254;Pince de Crabe Hijacob;39.0/39.0/39.0/39.0/39.0;63;
+2893;Crabe Hijacob;17140;Viande Exsudative;39.0/39.0/39.0/39.0/39.0;63;Pj>41,99&CU>0
+2893;Crabe Hijacob;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2893;Crabe Hijacob;11475;Eau calme;6.52/6.52/6.52/6.52/6.52;63;
+2893;Crabe Hijacob;11255;Œil de Crabe Hijacob;6.52/6.52/6.52/6.52/6.52;63;
+2893;Crabe Hijacob;16827;Sachet de Graisse Gélatineuse;1.0/1.0/1.0/1.0/1.0;63;
+2895;Dramanite;11150;Graine de Ricin;100.0/100.0/100.0/100.0/100.0;63;Qa=563&PO<11150,40
+2895;Dramanite;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>159&PL<181&PO=21619&Sc=940&PO=30071&DD<91,30071
+2895;Dramanite;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>159&PL<181&DD<30,21172&Sc=944
+2895;Dramanite;11130;Lichen pétrifié;100.0/100.0/100.0/100.0/100.0;63;Qa=586&PO<11130,50
+2895;Dramanite;10329;Cœur de Dramanite;100.0/100.0/100.0/100.0/100.0;63;Qa=343&Qo>1324&Qo<3187&PO!10329
+2895;Dramanite;11168;Ortyde;100.0/100.0/100.0/100.0/100.0;63;Qa=573&PO<11168,40
+2895;Dramanite;11466;Sève de Mycos;25.0/25.0/25.0/25.0/25.0;63;PO<11466,5&Qs=1194
+2895;Dramanite;17156;Viande Gâtée;17.0/17.0/17.0/17.0/17.0;63;Pj>41,179&CU>0
+2895;Dramanite;11885;Lamelle de Dramanite;17.0/17.0/17.0/17.0/17.0;63;
+2895;Dramanite;16900;Globe Mystique;12.0/12.0/12.0/12.0/12.0;63;Qa=1663&Qo<10063&PO<16900,5
+2895;Dramanite;11475;Eau calme;2.84/2.84/2.84/2.84/2.84;63;
+2895;Dramanite;11886;Œil de Dramanite;2.84/2.84/2.84/2.84/2.84;63;
+2895;Dramanite;11272;Clef végétale pétrifiée;1.2/1.2/1.2/1.2/1.2;1;Qc=603&PO!11272
+2895;Dramanite;15480;Fragment de carte de Dremoan 1/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2895;Dramanite;16832;Sachet d'Oignons;1.0/1.0/1.0/1.0/1.0;63;
+2895;Dramanite;15484;Fragment de carte de Dremoan 5/5;0.5/0.5/0.5/0.5/0.5;1;Mt=0&Ms=0
+2896;Fistulor;11150;Graine de Ricin;100.0/100.0/100.0/100.0/100.0;63;Qa=563&PO<11150,40
+2896;Fistulor;11168;Ortyde;100.0/100.0/100.0/100.0/100.0;63;Qa=573&PO<11168,40
+2896;Fistulor;11130;Lichen pétrifié;100.0/100.0/100.0/100.0/100.0;63;Qa=586&PO<11130,50
+2896;Fistulor;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>159&PL<181&DD<30,21172&Sc=944
+2896;Fistulor;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>159&PL<181&PO=21619&Sc=940&PO=30071&DD<91,30071
+2896;Fistulor;11466;Sève de Mycos;25.0/25.0/25.0/25.0/25.0;63;PO<11466,5&Qs=1194
+2896;Fistulor;17156;Viande Gâtée;17.0/17.0/17.0/17.0/17.0;63;Pj>41,179&CU>0
+2896;Fistulor;11888;Volve de Fistulor;17.0/17.0/17.0/17.0/17.0;63;
+2896;Fistulor;16900;Globe Mystique;12.0/12.0/12.0/12.0/12.0;63;Qa=1663&Qo<10063&PO<16900,5
+2896;Fistulor;11475;Eau calme;2.84/2.84/2.84/2.84/2.84;63;
+2896;Fistulor;11887;Oreille de Fistulor;2.84/2.84/2.84/2.84/2.84;63;
+2896;Fistulor;11272;Clef végétale pétrifiée;1.2/1.2/1.2/1.2/1.2;1;Qc=603&PO!11272
+2896;Fistulor;15481;Fragment de carte de Dremoan 2/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2896;Fistulor;16832;Sachet d'Oignons;1.0/1.0/1.0/1.0/1.0;63;
+2896;Fistulor;15484;Fragment de carte de Dremoan 5/5;0.5/0.5/0.5/0.5/0.5;1;Mt=0&Ms=0
+2897;Fongeur;11150;Graine de Ricin;100.0/100.0/100.0/100.0/100.0;63;Qa=563&PO<11150,40
+2897;Fongeur;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>159&PL<181&PO=21619&Sc=940&PO=30071&DD<91,30071
+2897;Fongeur;11130;Lichen pétrifié;100.0/100.0/100.0/100.0/100.0;63;Qa=586&PO<11130,50
+2897;Fongeur;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>159&PL<181&DD<30,21172&Sc=944
+2897;Fongeur;11168;Ortyde;100.0/100.0/100.0/100.0/100.0;63;Qa=573&PO<11168,40
+2897;Fongeur;11466;Sève de Mycos;25.0/25.0/25.0/25.0/25.0;63;PO<11466,5&Qs=1194
+2897;Fongeur;11890;Volve de Fongeur;17.0/17.0/17.0/17.0/17.0;63;
+2897;Fongeur;17156;Viande Gâtée;17.0/17.0/17.0/17.0/17.0;63;Pj>41,179&CU>0
+2897;Fongeur;16900;Globe Mystique;12.0/12.0/12.0/12.0/12.0;63;Qa=1663&Qo<10063&PO<16900,5
+2897;Fongeur;11475;Eau calme;2.84/2.84/2.84/2.84/2.84;63;
+2897;Fongeur;11889;Pédoncule de Fongeur;2.84/2.84/2.84/2.84/2.84;63;
+2897;Fongeur;11272;Clef végétale pétrifiée;1.2/1.2/1.2/1.2/1.2;1;Qc=603&PO!11272
+2897;Fongeur;16832;Sachet d'Oignons;1.0/1.0/1.0/1.0/1.0;63;
+2897;Fongeur;15482;Fragment de carte de Dremoan 3/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2897;Fongeur;15484;Fragment de carte de Dremoan 5/5;0.5/0.5/0.5/0.5/0.5;1;Mt=0&Ms=0
+2898;Abrazif;11150;Graine de Ricin;100.0/100.0/100.0/100.0/100.0;63;Qa=563&PO<11150,40
+2898;Abrazif;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>159&PL<181&PO=21619&Sc=940&PO=30071&DD<91,30071
+2898;Abrazif;11168;Ortyde;100.0/100.0/100.0/100.0/100.0;63;Qa=573&PO<11168,40
+2898;Abrazif;11130;Lichen pétrifié;100.0/100.0/100.0/100.0/100.0;63;Qa=586&PO<11130,50
+2898;Abrazif;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>159&PL<181&DD<30,21172&Sc=944
+2898;Abrazif;11466;Sève de Mycos;25.0/25.0/25.0/25.0/25.0;63;PO<11466,5&Qs=1194
+2898;Abrazif;11891;Écorce d'Abrazif;17.0/17.0/17.0/17.0/17.0;63;
+2898;Abrazif;17156;Viande Gâtée;17.0/17.0/17.0/17.0/17.0;63;Pj>41,179&CU>0
+2898;Abrazif;16900;Globe Mystique;12.0/12.0/12.0/12.0/12.0;63;Qa=1663&Qo<10063&PO<16900,5
+2898;Abrazif;11475;Eau calme;2.84/2.84/2.84/2.84/2.84;63;
+2898;Abrazif;11892;Racine d'Abrazif;2.84/2.84/2.84/2.84/2.84;63;
+2898;Abrazif;11272;Clef végétale pétrifiée;1.2/1.2/1.2/1.2/1.2;1;Qc=603&PO!11272
+2898;Abrazif;15483;Fragment de carte de Dremoan 4/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2898;Abrazif;16832;Sachet d'Oignons;1.0/1.0/1.0/1.0/1.0;63;
+2898;Abrazif;15484;Fragment de carte de Dremoan 5/5;0.5/0.5/0.5/0.5/0.5;1;Mt=0&Ms=0
+2900;Mérulette;11130;Lichen pétrifié;100.0/100.0/100.0/100.0/100.0;63;Qa=586&PO<11130,50
+2900;Mérulette;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>159&PL<181&DD<30,21172&Sc=944
+2900;Mérulette;11150;Graine de Ricin;100.0/100.0/100.0/100.0/100.0;63;Qa=563&PO<11150,40
+2900;Mérulette;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>159&PL<181&PO=21619&Sc=940&PO=30071&DD<91,30071
+2900;Mérulette;11168;Ortyde;100.0/100.0/100.0/100.0/100.0;63;Qa=573&PO<11168,40
+2900;Mérulette;11466;Sève de Mycos;25.0/25.0/25.0/25.0/25.0;63;PO<11466,5&Qs=1194
+2900;Mérulette;11893;Lamelle de Mérulette;17.0/17.0/17.0/17.0/17.0;63;
+2900;Mérulette;17156;Viande Gâtée;17.0/17.0/17.0/17.0/17.0;63;Pj>41,179&CU>0
+2900;Mérulette;16900;Globe Mystique;12.0/12.0/12.0/12.0/12.0;63;Qa=1663&Qo<10063&PO<16900,5
+2900;Mérulette;11894;Pédoncule de Mérulette;2.84/2.84/2.84/2.84/2.84;63;
+2900;Mérulette;11475;Eau calme;2.84/2.84/2.84/2.84/2.84;63;
+2900;Mérulette;11272;Clef végétale pétrifiée;1.2/1.2/1.2/1.2/1.2;1;Qc=603&PO!11272
+2900;Mérulette;16832;Sachet d'Oignons;1.0/1.0/1.0/1.0/1.0;63;
+2901;Bouflouth;11298;Bouflouth;100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;Qs=1216&PO!11298&PB!812
+2901;Bouflouth;11197;La Zinuzide;10.0/10.0/10.0/10.0/10.0/0.0/0.0;63;PO!11197&PO=11195
+2901;Bouflouth;14920;Feuille de formation remplie;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Qo=8029&(PO=14899|PO=14900|PO=14901|PO=14902)&PB=812
+2901;Bouflouth;14940;Fiche de la recrue assoiffée;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,2&OO!3125&PO!14940&Qo=8029&(PO=14899|PO=14900|PO=14901|PO=14902)&PB=812
+2901;Bouflouth;14938;Fiche de la recrue explosive;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,0&OO!3123&PO!14938&Qo=8029&(PO=14899|PO=14900|PO=14901|PO=14902)&PB=812
+2901;Bouflouth;14942;Fiche de la recrue emballée;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,4&OO!3127&PO!14942&Qo=8029&(PO=14899|PO=14900|PO=14901|PO=14902)&PB=812
+2901;Bouflouth;14943;Fiche de la recrue princière;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,5&OO!3128&PO!14943&Qo=8029&(PO=14899|PO=14900|PO=14901|PO=14902)&PB=812
+2901;Bouflouth;14941;Fiche de la recrue lugubre;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,3&OO!3126&PO!14941&Qo=8029&(PO=14899|PO=14900|PO=14901|PO=14902)&PB=812
+2901;Bouflouth;14939;Fiche de la recrue brigandine;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,1&OO!3124&PO!14939&Qo=8029&(PO=14899|PO=14900|PO=14901|PO=14902)&PB=812
+2902;Monsieur Pingouin;11299;Monsieur Pingouin;100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;Qs=1173&PO!11299&PB!812
+2902;Monsieur Pingouin;11197;La Zinuzide;10.0/10.0/10.0/10.0/10.0/0.0/0.0;63;PO!11197&PO=11195
+2902;Monsieur Pingouin;14939;Fiche de la recrue brigandine;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,1&OO!3124&PO!14939&Qo=8029&(PO=14899|PO=14900|PO=14901|PO=14902)&PB=812
+2902;Monsieur Pingouin;14943;Fiche de la recrue princière;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,5&OO!3128&PO!14943&Qo=8029&(PO=14899|PO=14900|PO=14901|PO=14902)&PB=812
+2902;Monsieur Pingouin;14940;Fiche de la recrue assoiffée;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,2&OO!3125&PO!14940&Qo=8029&(PO=14899|PO=14900|PO=14901|PO=14902)&PB=812
+2902;Monsieur Pingouin;14941;Fiche de la recrue lugubre;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,3&OO!3126&PO!14941&Qo=8029&(PO=14899|PO=14900|PO=14901|PO=14902)&PB=812
+2902;Monsieur Pingouin;14920;Feuille de formation remplie;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Qo=8029&(PO=14899|PO=14900|PO=14901|PO=14902)&PB=812
+2902;Monsieur Pingouin;14942;Fiche de la recrue emballée;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,4&OO!3127&PO!14942&Qo=8029&(PO=14899|PO=14900|PO=14901|PO=14902)&PB=812
+2902;Monsieur Pingouin;14938;Fiche de la recrue explosive;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,0&OO!3123&PO!14938&Qo=8029&(PO=14899|PO=14900|PO=14901|PO=14902)&PB=812
+2903;Katigrou;11300;Katigrou;100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;Qs=1215&PO!11300&PB!812
+2903;Katigrou;11197;La Zinuzide;10.0/10.0/10.0/10.0/10.0/0.0/0.0;63;PO!11197&PO=11195
+2903;Katigrou;14938;Fiche de la recrue explosive;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,0&OO!3123&PO!14938&Qo=8033&(PO=14903|PO=14904|PO=14905|PO=14906|PO=15329)&PB=812
+2903;Katigrou;14942;Fiche de la recrue emballée;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,4&OO!3127&PO!14942&Qo=8033&(PO=14903|PO=14904|PO=14905|PO=14906|PO=15329)&PB=812
+2903;Katigrou;14939;Fiche de la recrue brigandine;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,1&OO!3124&PO!14939&Qo=8033&(PO=14903|PO=14904|PO=14905|PO=14906|PO=15329)&PB=812
+2903;Katigrou;14941;Fiche de la recrue lugubre;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,3&OO!3126&PO!14941&Qo=8033&(PO=14903|PO=14904|PO=14905|PO=14906|PO=15329)&PB=812
+2903;Katigrou;14940;Fiche de la recrue assoiffée;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,2&OO!3125&PO!14940&Qo=8033&(PO=14903|PO=14904|PO=14905|PO=14906|PO=15329)&PB=812
+2903;Katigrou;14920;Feuille de formation remplie;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Qo=8033&(PO=14903|PO=14904|PO=14905|PO=14906)&PB=812
+2903;Katigrou;14943;Fiche de la recrue princière;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,5&OO!3128&PO!14943&Qo=8033&(PO=14903|PO=14904|PO=14905|PO=14906|PO=15329)&PB=812
+2904;Fantômayte;11301;Fantômayte;100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;Qs=1172&PO!11301&PB!812
+2904;Fantômayte;14938;Fiche de la recrue explosive;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,0&OO!3123&PO!14938&Qo=8033&(PO=14903|PO=14904|PO=14905|PO=14906|PO=15329)&PB=812
+2904;Fantômayte;14940;Fiche de la recrue assoiffée;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,2&OO!3125&PO!14940&Qo=8033&(PO=14903|PO=14904|PO=14905|PO=14906|PO=15329)&PB=812
+2904;Fantômayte;14943;Fiche de la recrue princière;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,5&OO!3128&PO!14943&Qo=8033&(PO=14903|PO=14904|PO=14905|PO=14906|PO=15329)&PB=812
+2904;Fantômayte;14939;Fiche de la recrue brigandine;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,1&OO!3124&PO!14939&Qo=8033&(PO=14903|PO=14904|PO=14905|PO=14906|PO=15329)&PB=812
+2904;Fantômayte;14942;Fiche de la recrue emballée;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,4&OO!3127&PO!14942&Qo=8033&(PO=14903|PO=14904|PO=14905|PO=14906|PO=15329)&PB=812
+2904;Fantômayte;14920;Feuille de formation remplie;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Qo=8033&(PO=14903|PO=14904|PO=14905|PO=14906)&PB=812
+2904;Fantômayte;14941;Fiche de la recrue lugubre;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,3&OO!3126&PO!14941&Qo=8033&(PO=14903|PO=14904|PO=14905|PO=14906|PO=15329)&PB=812
+2905;Vengeuse Masquée;11302;Vengeuse Masquée;100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;Qs=1171&PO!11302&PB!812
+2905;Vengeuse Masquée;13847;Perle d'Âme;35.0/35.0/35.0/35.0/35.0/0.0/0.0;63;POE13848
+2905;Vengeuse Masquée;14942;Fiche de la recrue emballée;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,4&OO!3127&PO!14942&Qo=8037&(PO=14907|PO=14908|PO=14909)&PB=812
+2905;Vengeuse Masquée;14938;Fiche de la recrue explosive;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,0&OO!3123&PO!14938&Qo=8037&(PO=14907|PO=14908|PO=14909)&PB=812
+2905;Vengeuse Masquée;14920;Feuille de formation remplie;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Qo=8037&(PO=14907|PO=14908|PO=14909)&PB=812
+2905;Vengeuse Masquée;14939;Fiche de la recrue brigandine;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,1&OO!3124&PO!14939&Qo=8037&(PO=14907|PO=14908|PO=14909)&PB=812
+2905;Vengeuse Masquée;14941;Fiche de la recrue lugubre;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,3&OO!3126&PO!14941&Qo=8037&(PO=14907|PO=14908|PO=14909)&PB=812
+2905;Vengeuse Masquée;14943;Fiche de la recrue princière;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,5&OO!3128&PO!14943&Qo=8037&(PO=14907|PO=14908|PO=14909)&PB=812
+2905;Vengeuse Masquée;14940;Fiche de la recrue assoiffée;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,2&OO!3125&PO!14940&Qo=8037&(PO=14907|PO=14908|PO=14909)&PB=812
+2906;YeCh'Ti;11303;YeCh'Ti;100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;Qs=1170&PO!11303&PB!812
+2906;YeCh'Ti;11197;La Zinuzide;10.0/10.0/10.0/10.0/10.0/0.0/0.0;63;PO!11197&PO=11195
+2906;YeCh'Ti;14938;Fiche de la recrue explosive;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,0&OO!3123&PO!14938&Qo=8037&(PO=14907|PO=14908|PO=14909)&PB=812
+2906;YeCh'Ti;14920;Feuille de formation remplie;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Qo=8037&(PO=14907|PO=14908|PO=14909)&PB=812
+2906;YeCh'Ti;14939;Fiche de la recrue brigandine;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,1&OO!3124&PO!14939&Qo=8037&(PO=14907|PO=14908|PO=14909)&PB=812
+2906;YeCh'Ti;14941;Fiche de la recrue lugubre;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,3&OO!3126&PO!14941&Qo=8037&(PO=14907|PO=14908|PO=14909)&PB=812
+2906;YeCh'Ti;14940;Fiche de la recrue assoiffée;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,2&OO!3125&PO!14940&Qo=8037&(PO=14907|PO=14908|PO=14909)&PB=812
+2906;YeCh'Ti;14942;Fiche de la recrue emballée;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,4&OO!3127&PO!14942&Qo=8037&(PO=14907|PO=14908|PO=14909)&PB=812
+2906;YeCh'Ti;14943;Fiche de la recrue princière;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,5&OO!3128&PO!14943&Qo=8037&(PO=14907|PO=14908|PO=14909)&PB=812
+2908;Dremoan;11305;Dremoan;100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;Qs=1270&PO!11305&PB!812
+2908;Dremoan;11197;La Zinuzide;10.0/10.0/10.0/10.0/10.0/0.0/0.0;63;PO!11197&PO=11195
+2908;Dremoan;14939;Fiche de la recrue brigandine;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,1&OO!3124&PO!14939&Qo=8041&(PO=14910|PO=14911|PO=14912|PO=14913)&PB=812
+2908;Dremoan;14920;Feuille de formation remplie;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Qo=8041&(PO=14910|PO=14911|PO=14912|PO=14913)&PB=812
+2908;Dremoan;14942;Fiche de la recrue emballée;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,4&OO!3127&PO!14942&Qo=8041&(PO=14910|PO=14911|PO=14912|PO=14913)&PB=812
+2908;Dremoan;14938;Fiche de la recrue explosive;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,0&OO!3123&PO!14938&Qo=8041&(PO=14910|PO=14911|PO=14912|PO=14913)&PB=812
+2908;Dremoan;14940;Fiche de la recrue assoiffée;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,2&OO!3125&PO!14940&Qo=8041&(PO=14910|PO=14911|PO=14912|PO=14913)&PB=812
+2908;Dremoan;14941;Fiche de la recrue lugubre;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,3&OO!3126&PO!14941&Qo=8041&(PO=14910|PO=14911|PO=14912|PO=14913)&PB=812
+2908;Dremoan;14943;Fiche de la recrue princière;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,5&OO!3128&PO!14943&Qo=8041&(PO=14910|PO=14911|PO=14912|PO=14913)&PB=812
+2909;Flasho;11901;Flasho;100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;Qs=1271&PO!11901&PB!812
+2909;Flasho;11197;La Zinuzide;10.0/10.0/10.0/10.0/10.0/0.0/0.0;63;PO!11197&PO=11195
+2909;Flasho;14938;Fiche de la recrue explosive;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,0&OO!3123&PO!14938&Qo=8041&(PO=14910|PO=14911|PO=14912|PO=14913)&PB=812
+2909;Flasho;14942;Fiche de la recrue emballée;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,4&OO!3127&PO!14942&Qo=8041&(PO=14910|PO=14911|PO=14912|PO=14913)&PB=812
+2909;Flasho;14939;Fiche de la recrue brigandine;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,1&OO!3124&PO!14939&Qo=8041&(PO=14910|PO=14911|PO=14912|PO=14913)&PB=812
+2909;Flasho;14920;Feuille de formation remplie;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Qo=8041&(PO=14910|PO=14911|PO=14912|PO=14913)&PB=812
+2909;Flasho;14940;Fiche de la recrue assoiffée;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,2&OO!3125&PO!14940&Qo=8041&(PO=14910|PO=14911|PO=14912|PO=14913)&PB=812
+2909;Flasho;14941;Fiche de la recrue lugubre;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,3&OO!3126&PO!14941&Qo=8041&(PO=14910|PO=14911|PO=14912|PO=14913)&PB=812
+2909;Flasho;14943;Fiche de la recrue princière;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,5&OO!3128&PO!14943&Qo=8041&(PO=14910|PO=14911|PO=14912|PO=14913)&PB=812
+2910;Viti Glourson;11902;Viti Glourson;100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;Qs=1272&PO!11902&PB!812
+2910;Viti Glourson;11197;La Zinuzide;10.0/10.0/10.0/10.0/10.0/0.0/0.0;63;PO!11197&PO=11195
+2910;Viti Glourson;14939;Fiche de la recrue brigandine;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,1&OO!3124&PO!14939&Qo=8041&(PO=14910|PO=14911|PO=14912|PO=14913)&PB=812
+2910;Viti Glourson;14938;Fiche de la recrue explosive;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,0&OO!3123&PO!14938&Qo=8041&(PO=14910|PO=14911|PO=14912|PO=14913)&PB=812
+2910;Viti Glourson;14920;Feuille de formation remplie;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Qo=8041&(PO=14910|PO=14911|PO=14912|PO=14913)&PB=812
+2910;Viti Glourson;14943;Fiche de la recrue princière;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,5&OO!3128&PO!14943&Qo=8041&(PO=14910|PO=14911|PO=14912|PO=14913)&PB=812
+2910;Viti Glourson;14942;Fiche de la recrue emballée;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,4&OO!3127&PO!14942&Qo=8041&(PO=14910|PO=14911|PO=14912|PO=14913)&PB=812
+2910;Viti Glourson;14941;Fiche de la recrue lugubre;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,3&OO!3126&PO!14941&Qo=8041&(PO=14910|PO=14911|PO=14912|PO=14913)&PB=812
+2910;Viti Glourson;14940;Fiche de la recrue assoiffée;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,2&OO!3125&PO!14940&Qo=8041&(PO=14910|PO=14911|PO=14912|PO=14913)&PB=812
+2911;La Bête;11204;Echantillon de sang de La Bête;100.0/100.0/100.0/100.0/100.0;63;Qs=1139&PO!11204
+2911;La Bête;11196;Kama de glace;12.0/12.0/12.0/12.0/12.0;63;PL>99&Qf=615&EM<2911,50
+2913;Chachachovage;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>69&PL<91&PO=21619&Sc=940&PO=30071&DD<91,30071
+2913;Chachachovage;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>69&PL<91&DD<30,21172&Sc=944
+2913;Chachachovage;17140;Viande Exsudative;37.0/37.0/37.0/37.0/37.0;63;Pj>41,99&CU>0
+2913;Chachachovage;11250;Poil de Chachachovage;37.0/37.0/37.0/37.0/37.0;63;
+2913;Chachachovage;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674&Po=48
+2913;Chachachovage;11475;Eau calme;6.2/6.2/6.2/6.2/6.2;63;
+2913;Chachachovage;11251;Sternum de Chachachovage;6.2/6.2/6.2/6.2/6.2;63;
+2913;Chachachovage;16827;Sachet de Graisse Gélatineuse;1.0/1.0/1.0/1.0/1.0;63;
+2914;Gélikan;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>69&PL<91&DD<30,21172&Sc=944
+2914;Gélikan;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>69&PL<91&PO=21619&Sc=940&PO=30071&DD<91,30071
+2914;Gélikan;17140;Viande Exsudative;38.0/38.0/38.0/38.0/38.0;63;Pj>41,99&CU>0
+2914;Gélikan;11257;Plume de Gélikan;38.0/38.0/38.0/38.0/38.0;63;
+2914;Gélikan;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674&Po=48
+2914;Gélikan;11256;Bec de Gélikan;6.36/6.36/6.36/6.36/6.36;63;
+2914;Gélikan;11475;Eau calme;6.36/6.36/6.36/6.36/6.36;63;
+2914;Gélikan;16827;Sachet de Graisse Gélatineuse;1.0/1.0/1.0/1.0/1.0;63;
+2918;Esprit rebelle;11403;Mal de mer;100.0/100.0/100.0/100.0/100.0;63;
+2918;Esprit rebelle;11196;Kama de glace;12.0/12.0/12.0/12.0/12.0;63;
+2918;Esprit rebelle;11110;Obsidienne;12.0/12.0/12.0/12.0/12.0;63;
+2918;Esprit rebelle;11307;Trésor maudit d'Az le Tech;5.1/5.1/5.1/5.1/5.1;63;
+2918;Esprit rebelle;11316;Dent de Fantômat;2.04/2.04/2.04/2.04/2.04;63;
+2924;Obsidiantre;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>149&PL<171&PO=21619&Sc=940&PO=30071&DD<91,30071
+2924;Obsidiantre;11185;Crâne enfoncé;100.0/100.0/100.0/100.0/100.0;63;Qa=622&PO!11185&Pm=57155841&Mt=1
+2924;Obsidiantre;20071;Bouclier de l'Obsidiantre;100.0/100.0/100.0/100.0/100.0;63;Sc=3026&Mt=1&PO!30391
+2924;Obsidiantre;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>149&PL<171&DD<30,21172&Sc=944
+2924;Obsidiantre;12234;Gigantesque Boîte de Cœur;100.0/100.0/100.0/100.0/100.0;63;Sc=982&Qa=713&PL>159&PO!12230&PO!12231&PO!12232&PO!12233&PO!12234&Mt=1
+2924;Obsidiantre;11164;Ellébore d'Hel;100.0/100.0/100.0/100.0/100.0;63;Qa=571&PO<11164,40
+2924;Obsidiantre;11146;Graine de Basalte;100.0/100.0/100.0/100.0/100.0;63;Qa=561&PO<11146,40
+2924;Obsidiantre;11128;Larme magmatique;100.0/100.0/100.0/100.0/100.0;63;Qa=541&PO<11128,40
+2924;Obsidiantre;11333;Scorie d'Obsidiantre;22.0/22.0/22.0/22.0/22.0;63;
+2924;Obsidiantre;11877;Clef secrète de l'Hypogée de l'Obsidiantre;6.0/6.0/6.0/6.0/6.0;63;Qc=608&PO!11877&Sc=702&Mt=1
+2924;Obsidiantre;13526;Barre Rabmarac au Nougat;6.0/6.0/6.0/6.0/6.0;63;Qa=1198
+2924;Obsidiantre;11334;Vertèbre d'Obsidiantre;3.64/3.64/3.64/3.64/3.64;63;
+2924;Obsidiantre;16820;Sachet de Cendres Éternelles;3.0/3.0/3.0/3.0/3.0;63;
+2924;Obsidiantre;17153;Bidoche Fraîche;1.09/1.09/1.09/1.09/1.09;63;Pj>41,159&CU>0
+2924;Obsidiantre;20136;Bouloute d'Halouine;0.65/0.65/0.65/0.65/0.65;63;Sc=967&Ms=0&Mt=1
+2924;Obsidiantre;20052;Minowang;0.00325/0.00325/0.00325/0.00325/0.00325;63;Ms=0&Mt=1
+2924;Obsidiantre;21148;Muldo d'eau;0.00325/0.00325/0.00325/0.00325/0.00325;63;Ms=0&Mt=1
+2924;Obsidiantre;21147;Lagon-dinde;0.00325/0.00325/0.00325/0.00325/0.00325;63;Ms=0&Mt=1
+2965;Fleuro;11170;Muguet Ridon;100.0/100.0/100.0/100.0/100.0;63;Qa=574&PO<11170,40
+2965;Fleuro;12050;Cervelle de Fleuro;100.0/100.0/100.0/100.0/100.0;63;Qs=1285&Qo>4425&Qo<4428&PO<12050,10
+2965;Fleuro;11131;Objet bizarre;100.0/100.0/100.0/100.0/100.0;63;Qa=587&PO<11131,50
+2965;Fleuro;11152;Graine de Comique;100.0/100.0/100.0/100.0/100.0;63;Qa=564&PO<11152,40
+2965;Fleuro;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>179&DD<30,21172&Sc=944
+2965;Fleuro;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>179&PO=21619&Sc=940&PO=30071&DD<91,30071
+2965;Fleuro;11988;Prélèvement de Fleuro;37.2/37.2/37.2/37.2/37.2;63;Qs=1278&PO!11988
+2965;Fleuro;11920;Oreille de Fleuro;14.0/14.0/14.0/14.0/14.0;63;
+2965;Fleuro;17158;Viande Noire;14.0/14.0/14.0/14.0/14.0;63;Pj>41,189&CU>0
+2965;Fleuro;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2965;Fleuro;11475;Eau calme;2.36/2.36/2.36/2.36/2.36;63;
+2965;Fleuro;11919;Œil de Fleuro;2.36/2.36/2.36/2.36/2.36;63;
+2965;Fleuro;11273;Crystal de résonance;1.2/1.2/1.2/1.2/1.2;1;Qc=604&PO!11273
+2965;Fleuro;32331;Fragment de carte de Flasho 2/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2965;Fleuro;16819;Sachet d'Aubergines;1.0/1.0/1.0/1.0/1.0;63;
+2966;Blérice;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>179&DD<30,21172&Sc=944
+2966;Blérice;11152;Graine de Comique;100.0/100.0/100.0/100.0/100.0;63;Qa=564&PO<11152,40
+2966;Blérice;11131;Objet bizarre;100.0/100.0/100.0/100.0/100.0;63;Qa=587&PO<11131,50
+2966;Blérice;12051;Corne de Blérice;100.0/100.0/100.0/100.0/100.0;63;Qs=1285&Qo>4425&Qo<4429&PO<12051,10
+2966;Blérice;11170;Muguet Ridon;100.0/100.0/100.0/100.0/100.0;63;Qa=574&PO<11170,40
+2966;Blérice;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>179&PO=21619&Sc=940&PO=30071&DD<91,30071
+2966;Blérice;11985;Prélèvement de Blérice;37.2/37.2/37.2/37.2/37.2;63;Qs=1278&PO!11985
+2966;Blérice;14023;Cœur de Blérice;25.0/25.0/25.0/25.0/25.0;63;Qa=1318&Qo>7214&Qo<7215&PO<14023,10
+2966;Blérice;11927;Molaire de Blérice;15.0/15.0/15.0/15.0/15.0;63;
+2966;Blérice;17158;Viande Noire;15.0/15.0/15.0/15.0/15.0;63;Pj>41,189&CU>0
+2966;Blérice;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2966;Blérice;11475;Eau calme;2.44/2.44/2.44/2.44/2.44;63;
+2966;Blérice;11928;Oreille de Blérice;2.44/2.44/2.44/2.44/2.44;63;
+2966;Blérice;11273;Crystal de résonance;1.2/1.2/1.2/1.2/1.2;1;Qc=604&PO!11273
+2966;Blérice;32330;Fragment de carte de Flasho 1/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2966;Blérice;16819;Sachet d'Aubergines;1.0/1.0/1.0/1.0/1.0;63;
+2967;Tengu Givrefoux;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>159&PL<181&PO=21619&Sc=940&PO=30071&DD<91,30071
+2967;Tengu Givrefoux;22318;Fève Woyale;100.0/100.0/100.0/100.0/100.0;63;Ms=0&Mt=1&Sc=947
+2967;Tengu Givrefoux;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>159&PL<181&DD<30,21172&Sc=944
+2967;Tengu Givrefoux;12234;Gigantesque Boîte de Cœur;100.0/100.0/100.0/100.0/100.0;63;Sc=982&Qa=713&PL>159&PO!12230&PO!12231&PO!12232&PO!12233&PO!12234&Mt=1
+2967;Tengu Givrefoux;31953;Tenguclier;100.0/100.0/100.0/100.0/100.0;63;Mt=1&Sc=3065&PO!31952
+2967;Tengu Givrefoux;11166;Lys Ander;100.0/100.0/100.0/100.0/100.0;63;Qa=572&PO<11166,40
+2967;Tengu Givrefoux;11148;Grain de Malice;100.0/100.0/100.0/100.0/100.0;63;Qa=562&PO<11148,40
+2967;Tengu Givrefoux;11129;Givranchy;100.0/100.0/100.0/100.0/100.0;63;Qa=585&PO<11129,50
+2967;Tengu Givrefoux;11475;Eau calme;19.0/19.0/19.0/19.0/19.0;63;
+2967;Tengu Givrefoux;11341;Laine de Tengu Givrefoux;19.0/19.0/19.0/19.0/19.0;63;
+2967;Tengu Givrefoux;11197;La Zinuzide;6.0/6.0/6.0/6.0/6.0;63;PO!11197&PO=11195
+2967;Tengu Givrefoux;11878;Clef secrète de la crevasse Perge;6.0/6.0/6.0/6.0/6.0;63;Qc=609&PO!11878&Sc=702&Mt=1
+2967;Tengu Givrefoux;13526;Barre Rabmarac au Nougat;6.0/6.0/6.0/6.0/6.0;63;Qa=1198
+2967;Tengu Givrefoux;11342;Cuir de Tengu Givrefoux;3.24/3.24/3.24/3.24/3.24;63;
+2967;Tengu Givrefoux;16830;Sachet de Poivre;3.0/3.0/3.0/3.0/3.0;63;
+2967;Tengu Givrefoux;11385;Fourrure intacte de Givrefoux;3.0/3.0/3.0/3.0/3.0;63;Qa=641&PO<11385,5
+2967;Tengu Givrefoux;11271;Livre scellé;1.2/1.2/1.2/1.2/1.2;63;Qc=602&PO!11271
+2967;Tengu Givrefoux;17155;Bidoche Maigre;0.97/0.97/0.97/0.97/0.97;63;Pj>41,169&CU>0
+2967;Tengu Givrefoux;20136;Bouloute d'Halouine;0.7/0.7/0.7/0.7/0.7;63;Sc=967&Pm!59515904&Ms=0&Mt=1
+2967;Tengu Givrefoux;32985;Baguette de la Weine Dussud;0.7/0.7/0.7/0.7/0.7;63;Ms=0&Mt=1&Sc=947
+2967;Tengu Givrefoux;29498;Couwonne de la Weine Dussud;0.7/0.7/0.7/0.7/0.7;63;Ms=0&Mt=1&Sc=947
+2967;Tengu Givrefoux;24188;Épée du Wa Dunow;0.7/0.7/0.7/0.7/0.7;63;Ms=0&Mt=1&Sc=947
+2967;Tengu Givrefoux;22322;Cape du Wa Dunow;0.7/0.7/0.7/0.7/0.7;63;Ms=0&Mt=1&Sc=947
+2967;Tengu Givrefoux;31042;Cape de la Weine Dussud;0.7/0.7/0.7/0.7/0.7;63;Ms=0&Mt=1&Sc=947
+2967;Tengu Givrefoux;26256;Boucliew du Wa Dunow;0.7/0.7/0.7/0.7/0.7;63;Ms=0&Mt=1&Sc=947
+2967;Tengu Givrefoux;27848;Boucliew de la Weine Dussud;0.7/0.7/0.7/0.7/0.7;63;Ms=0&Mt=1&Sc=947
+2967;Tengu Givrefoux;20739;Couwonne du Wa Dunow;0.7/0.7/0.7/0.7/0.7;63;Ms=0&Mt=1&Sc=947
+2967;Tengu Givrefoux;35058;Arc du Wa Dunow;0.05/0.05/0.05/0.05/0.05;63;Ms=0&Mt=1&Sc=947
+2967;Tengu Givrefoux;21147;Lagon-dinde;0.0035/0.0035/0.0035/0.0035/0.0035;63;Ms=0&Mt=1&Pm!59515904
+2967;Tengu Givrefoux;21148;Muldo d'eau;0.0035/0.0035/0.0035/0.0035/0.0035;63;Ms=0&Mt=1&Pm!59515904
+2967;Tengu Givrefoux;20052;Minowang;0.0035/0.0035/0.0035/0.0035/0.0035;63;Ms=0&Mt=1&Pm!59515904
+2968;Korriandre;11130;Lichen pétrifié;100.0/100.0/100.0/100.0/100.0;63;Qa=586&PO<11130,50
+2968;Korriandre;11150;Graine de Ricin;100.0/100.0/100.0/100.0/100.0;63;Qa=563&PO<11150,40
+2968;Korriandre;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>159&PL<181&PO=21619&Sc=940&PO=30071&DD<91,30071
+2968;Korriandre;17780;Fleur de Korriandre;100.0/100.0/100.0/100.0/100.0;63;((Qa=1719&Qo>10810&Qo<10812)|(Qa=1720&Qo>10824&Qo<10826))&PO!17780&PO!17781&Mt=1
+2968;Korriandre;18096;Bouclier du Korriandre;100.0/100.0/100.0/100.0/100.0;63;Sc=3007&Mt=1&PO!30371
+2968;Korriandre;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>159&PL<181&DD<30,21172&Sc=944
+2968;Korriandre;11168;Ortyde;100.0/100.0/100.0/100.0/100.0;63;Qa=573&PO<11168,40
+2968;Korriandre;12234;Gigantesque Boîte de Cœur;100.0/100.0/100.0/100.0/100.0;63;Sc=982&Qa=713&PL>159&PO!12230&PO!12231&PO!12232&PO!12233&PO!12234&Mt=1
+2968;Korriandre;16900;Globe Mystique;18.0/18.0/18.0/18.0/18.0;63;Qa=1663&Qo<10063&PO<16900,5
+2968;Korriandre;11895;Patte de Korriandre;17.0/17.0/17.0/17.0/17.0;63;
+2968;Korriandre;11475;Eau calme;17.0/17.0/17.0/17.0/17.0;63;
+2968;Korriandre;13526;Barre Rabmarac au Nougat;6.0/6.0/6.0/6.0/6.0;63;Qa=1198
+2968;Korriandre;11879;Clef secrète de la forêt pétrifiée;6.0/6.0/6.0/6.0/6.0;63;Qc=610&PO!11879&Sc=702&Mt=1
+2968;Korriandre;16832;Sachet d'Oignons;3.0/3.0/3.0/3.0/3.0;63;
+2968;Korriandre;11896;Œil de Korriandre;2.84/2.84/2.84/2.84/2.84;63;
+2968;Korriandre;11272;Clef végétale pétrifiée;1.2/1.2/1.2/1.2/1.2;63;Qc=603&PO!11272
+2968;Korriandre;17157;Bidoche Gâtée;0.85/0.85/0.85/0.85/0.85;63;Pj>41,179&CU>0
+2968;Korriandre;20136;Bouloute d'Halouine;0.75/0.75/0.75/0.75/0.75;63;Sc=967&Ms=0&Mt=1
+2968;Korriandre;21148;Muldo d'eau;0.00375/0.00375/0.00375/0.00375/0.00375;63;Ms=0&Mt=1
+2968;Korriandre;20052;Minowang;0.00375/0.00375/0.00375/0.00375/0.00375;63;Ms=0&Mt=1
+2968;Korriandre;21147;Lagon-dinde;0.00375/0.00375/0.00375/0.00375/0.00375;63;Ms=0&Mt=1
+2970;Fuji Givrefoux;11196;Kama de glace;100.0/100.0/100.0/100.0/100.0/0.0/0.0;63;PB=622
+2970;Fuji Givrefoux;11304;Fuji Givrefoux;100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;Qs=1269&PO!11304&PB!812
+2970;Fuji Givrefoux;15092;Fuji Givrefoux;100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;Qa!550&PO!11304&PO!15092&PB=622
+2970;Fuji Givrefoux;11197;La Zinuzide;10.0/10.0/10.0/10.0/10.0/0.0/0.0;63;PO!11197&PO=11195
+2970;Fuji Givrefoux;11195;Le rube;10.0/10.0/10.0/10.0/10.0/0.0/0.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2970;Fuji Givrefoux;13526;Barre Rabmarac au Nougat;5.0/5.0/5.0/5.0/5.0/0.0/0.0;63;Qa=1198&PB!812
+2970;Fuji Givrefoux;14938;Fiche de la recrue explosive;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,0&OO!3123&PO!14938&Qo=8037&(PO=14907|PO=14908|PO=14909)&PB=812
+2970;Fuji Givrefoux;14943;Fiche de la recrue princière;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,5&OO!3128&PO!14943&Qo=8037&(PO=14907|PO=14908|PO=14909)&PB=812
+2970;Fuji Givrefoux;14940;Fiche de la recrue assoiffée;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,2&OO!3125&PO!14940&Qo=8037&(PO=14907|PO=14908|PO=14909)&PB=812
+2970;Fuji Givrefoux;14942;Fiche de la recrue emballée;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,4&OO!3127&PO!14942&Qo=8037&(PO=14907|PO=14908|PO=14909)&PB=812
+2970;Fuji Givrefoux;14941;Fiche de la recrue lugubre;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,3&OO!3126&PO!14941&Qo=8037&(PO=14907|PO=14908|PO=14909)&PB=812
+2970;Fuji Givrefoux;14920;Feuille de formation remplie;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Qo=8037&(PO=14907|PO=14908|PO=14909)&PB=812
+2970;Fuji Givrefoux;14939;Fiche de la recrue brigandine;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,1&OO!3124&PO!14939&Qo=8037&(PO=14907|PO=14908|PO=14909)&PB=812
+2970;Fuji Givrefoux;11304;Fuji Givrefoux;100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;SC=5&Qs=1269&PO!11304&(PB=970|PB=966)
+2982;Kami Givrefoux;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>159&PL<181&PO=21619&Sc=940&PO=30071&DD<91,30071
+2982;Kami Givrefoux;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>159&PL<181&DD<30,21172&Sc=944
+2982;Kami Givrefoux;11148;Grain de Malice;100.0/100.0/100.0/100.0/100.0;63;Qa=562&PO<11148,40
+2982;Kami Givrefoux;11166;Lys Ander;100.0/100.0/100.0/100.0/100.0;63;Qa=572&PO<11166,40
+2982;Kami Givrefoux;11949;Incisive de Kami Givrefoux;19.0/19.0/19.0/19.0/19.0;63;
+2982;Kami Givrefoux;17154;Viande Maigre;19.0/19.0/19.0/19.0/19.0;63;Pj>41,169&CU>0
+2982;Kami Givrefoux;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2982;Kami Givrefoux;11948;Cornée de Kami Givrefoux;3.24/3.24/3.24/3.24/3.24;63;
+2982;Kami Givrefoux;16830;Sachet de Poivre;1.0/1.0/1.0/1.0/1.0;63;
+2986;Kolosso;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>179&PO=21619&Sc=940&PO=30071&DD<91,30071
+2986;Kolosso;11990;Prélèvement de Kolosso;100.0/100.0/100.0/100.0/100.0;63;Qs=1278&PO!11990
+2986;Kolosso;11170;Muguet Ridon;100.0/100.0/100.0/100.0/100.0;63;Qa=574&PO<11170,40
+2986;Kolosso;11131;Objet bizarre;100.0/100.0/100.0/100.0/100.0;63;Qa=587&PO<11131,50
+2986;Kolosso;11152;Graine de Comique;100.0/100.0/100.0/100.0/100.0;63;Qa=564&PO<11152,40
+2986;Kolosso;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>179&DD<30,21172&Sc=944
+2986;Kolosso;12234;Gigantesque Boîte de Cœur;100.0/100.0/100.0/100.0/100.0;63;Sc=982&Qa=713&PL>159&PO!12230&PO!12231&PO!12232&PO!12233&PO!12234&Mt=1
+2986;Kolosso;11475;Eau calme;15.0/15.0/15.0/15.0/15.0;63;
+2986;Kolosso;11931;Griffe de Kolosso;15.0/15.0/15.0/15.0/15.0;63;
+2986;Kolosso;13526;Barre Rabmarac au Nougat;6.0/6.0/6.0/6.0/6.0;63;Qa=1198
+2986;Kolosso;11197;La Zinuzide;6.0/6.0/6.0/6.0/6.0;63;PO!11197&PO=11195
+2986;Kolosso;11881;Clef secrète des crocs de verre;6.0/6.0/6.0/6.0/6.0;63;Qc=611&PO!11881&Sc=702&Mt=1
+2986;Kolosso;16819;Sachet d'Aubergines;3.0/3.0/3.0/3.0/3.0;63;
+2986;Kolosso;11932;Étoffe de Kolosso;2.44/2.44/2.44/2.44/2.44;63;
+2986;Kolosso;11273;Crystal de résonance;1.2/1.2/1.2/1.2/1.2;63;Qc=604&PO!11273
+2986;Kolosso;17159;Bidoche Noire;0.73/0.73/0.73/0.73/0.73;63;Pj>41,189&CU>0
+2987;Glourmand;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>179&DD<30,21172&Sc=944
+2987;Glourmand;11154;Graine Pops;100.0/100.0/100.0/100.0/100.0;63;Qa=565&PO<11154,40
+2987;Glourmand;11132;Cuillère;100.0/100.0/100.0/100.0/100.0;63;Qa=588&PO<11132,50
+2987;Glourmand;11172;Pétunia Fron;100.0/100.0/100.0/100.0/100.0;63;Qa=575&PO<11172,40
+2987;Glourmand;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>179&PO=21619&Sc=940&PO=30071&DD<91,30071
+2987;Glourmand;17158;Viande Noire;15.0/15.0/15.0/15.0/15.0;63;Pj>41,189&CU>0
+2987;Glourmand;11939;Incisive de Glourmand;15.0/15.0/15.0/15.0/15.0;63;
+2987;Glourmand;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2987;Glourmand;11475;Eau calme;2.44/2.44/2.44/2.44/2.44;63;
+2987;Glourmand;11940;Étoffe de Glourmand;2.44/2.44/2.44/2.44/2.44;63;
+2987;Glourmand;11275;Œuf de larve;1.2/1.2/1.2/1.2/1.2;1;Qc=606&PO!11275
+2987;Glourmand;16835;Sachet de Résine;1.0/1.0/1.0/1.0/1.0;63;
+2988;Glouragan;11132;Cuillère;100.0/100.0/100.0/100.0/100.0;63;Qa=588&PO<11132,50
+2988;Glouragan;11172;Pétunia Fron;100.0/100.0/100.0/100.0/100.0;63;Qa=575&PO<11172,40
+2988;Glouragan;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>179&PO=21619&Sc=940&PO=30071&DD<91,30071
+2988;Glouragan;11154;Graine Pops;100.0/100.0/100.0/100.0/100.0;63;Qa=565&PO<11154,40
+2988;Glouragan;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>179&DD<30,21172&Sc=944
+2988;Glouragan;17158;Viande Noire;15.0/15.0/15.0/15.0/15.0;63;Pj>41,189&CU>0
+2988;Glouragan;11938;Cuir de Glouragan;15.0/15.0/15.0/15.0/15.0;63;
+2988;Glouragan;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2988;Glouragan;11475;Eau calme;2.44/2.44/2.44/2.44/2.44;63;
+2988;Glouragan;11937;Laine de Glouragan;2.44/2.44/2.44/2.44/2.44;63;
+2988;Glouragan;11275;Œuf de larve;1.2/1.2/1.2/1.2/1.2;1;Qc=606&PO!11275
+2988;Glouragan;16835;Sachet de Résine;1.0/1.0/1.0/1.0/1.0;63;
+2988;Glouragan;17244;Fragment de carte du Guerrier du K.O. 3/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2988;Glouragan;32342;Fragment de carte de Viti Glourson 3/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2989;Meliglours;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>179&PO=21619&Sc=940&PO=30071&DD<91,30071
+2989;Meliglours;11172;Pétunia Fron;100.0/100.0/100.0/100.0/100.0;63;Qa=575&PO<11172,40
+2989;Meliglours;11132;Cuillère;100.0/100.0/100.0/100.0/100.0;63;Qa=588&PO<11132,50
+2989;Meliglours;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>179&DD<30,21172&Sc=944
+2989;Meliglours;11154;Graine Pops;100.0/100.0/100.0/100.0/100.0;63;Qa=565&PO<11154,40
+2989;Meliglours;17158;Viande Noire;15.0/15.0/15.0/15.0/15.0;63;Pj>41,189&CU>0
+2989;Meliglours;11945;Queue de Meliglours;15.0/15.0/15.0/15.0/15.0;63;
+2989;Meliglours;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+2989;Meliglours;11946;Calcanéus de Meliglours;2.44/2.44/2.44/2.44/2.44;63;
+2989;Meliglours;11475;Eau calme;2.44/2.44/2.44/2.44/2.44;63;
+2989;Meliglours;11275;Œuf de larve;1.2/1.2/1.2/1.2/1.2;1;Qc=606&PO!11275
+2989;Meliglours;32343;Fragment de carte de Viti Glourson 4/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2989;Meliglours;17245;Fragment de carte du Guerrier du K.O. 4/5;1.0/1.0/1.0/1.0/1.0;1;Mt=0&Ms=0
+2989;Meliglours;16835;Sachet de Résine;1.0/1.0/1.0/1.0/1.0;63;
+2992;Professeur Xa;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>179&DD<30,21172&Sc=944
+2992;Professeur Xa;11152;Graine de Comique;100.0/100.0/100.0/100.0/100.0;63;Qa=564&PO<11152,40
+2992;Professeur Xa;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>179&PO=21619&Sc=940&PO=30071&DD<91,30071
+2992;Professeur Xa;11170;Muguet Ridon;100.0/100.0/100.0/100.0/100.0;63;Qa=574&PO<11170,40
+2992;Professeur Xa;13526;Barre Rabmarac au Nougat;6.0/6.0/6.0/6.0/6.0;63;Qa=1198
+2992;Professeur Xa;16819;Sachet d'Aubergines;3.0/3.0/3.0/3.0/3.0;63;
+2992;Professeur Xa;20136;Bouloute d'Halouine;0.8/0.8/0.8/0.8/0.8;63;Sc=967&Ms=0&Mt=1
+2992;Professeur Xa;17159;Bidoche Noire;0.73/0.73/0.73/0.73/0.73;63;Pj>41,189&CU>0
+2992;Professeur Xa;21148;Muldo d'eau;0.004/0.004/0.004/0.004/0.004;63;Ms=0&Mt=1
+2992;Professeur Xa;21147;Lagon-dinde;0.004/0.004/0.004/0.004/0.004;63;Ms=0&Mt=1
+2992;Professeur Xa;20052;Minowang;0.004/0.004/0.004/0.004/0.004;63;Ms=0&Mt=1
+3234;Fuji Givrefoux Nourricière;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>169&PL<191&DD<30,21172&Sc=944
+3234;Fuji Givrefoux Nourricière;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>169&PL<191&PO=21619&Sc=940&PO=30071&DD<91,30071
+3234;Fuji Givrefoux Nourricière;11884;Cuir de Fuji Givrefoux;15.0/15.0/15.0/15.0/15.0;63;
+3234;Fuji Givrefoux Nourricière;12001;Larme de Givrefoux;15.0/15.0/15.0/15.0/15.0;63;
+3234;Fuji Givrefoux Nourricière;11195;Le rube;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+3234;Fuji Givrefoux Nourricière;11197;La Zinuzide;12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO=11195
+3234;Fuji Givrefoux Nourricière;13526;Barre Rabmarac au Nougat;6.0/6.0/6.0/6.0/6.0;63;Qa=1198
+3234;Fuji Givrefoux Nourricière;16830;Sachet de Poivre;3.0/3.0/3.0/3.0/3.0;63;
+3234;Fuji Givrefoux Nourricière;11883;Condyle de Fuji Givrefoux;2.44/2.44/2.44/2.44/2.44;63;
+3234;Fuji Givrefoux Nourricière;20136;Bouloute d'Halouine;0.8/0.8/0.8/0.8/0.8;63;Sc=967&Ms=0&Mt=1
+3234;Fuji Givrefoux Nourricière;17155;Bidoche Maigre;0.73/0.73/0.73/0.73/0.73;63;Pj>41,169&CU>0
+3234;Fuji Givrefoux Nourricière;20052;Minowang;0.004/0.004/0.004/0.004/0.004;63;Ms=0&Mt=1
+3234;Fuji Givrefoux Nourricière;21148;Muldo d'eau;0.004/0.004/0.004/0.004/0.004;63;Ms=0&Mt=1
+3234;Fuji Givrefoux Nourricière;21147;Lagon-dinde;0.004/0.004/0.004/0.004/0.004;63;Ms=0&Mt=1
+3373;Glourdorak;14188;Glourdorak;100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;Qs=1934&PO!14188&PB!812
+3373;Glourdorak;14940;Fiche de la recrue assoiffée;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,2&OO!3125&PO!14940&Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3373;Glourdorak;14943;Fiche de la recrue princière;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,5&OO!3128&PO!14943&Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3373;Glourdorak;14920;Feuille de formation remplie;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3373;Glourdorak;14942;Fiche de la recrue emballée;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,4&OO!3127&PO!14942&Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3373;Glourdorak;14939;Fiche de la recrue brigandine;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,1&OO!3124&PO!14939&Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3373;Glourdorak;14938;Fiche de la recrue explosive;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,0&OO!3123&PO!14938&Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3373;Glourdorak;14941;Fiche de la recrue lugubre;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,3&OO!3126&PO!14941&Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3379;Harrogant;14138;Cuir épais;100.0/100.0/100.0/100.0/100.0;63;Qa=1296&PO<14138,50&Ms=0&Mt=0
+3379;Harrogant;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+3379;Harrogant;13913;Œil de Harrogant;12.0/12.0/12.0/12.0/12.0;63;
+3379;Harrogant;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+3379;Harrogant;19193;Crâne de centoror gelé;5.0/5.0/5.0/5.0/5.0;63;Qa=1914&Qo>13168&Qo<13169&PO<19193,3
+3379;Harrogant;13914;Culotte de Harrogant;2.0/2.0/2.0/2.0/2.0;63;
+3379;Harrogant;14152;String en poils de nez;1.2/1.2/1.2/1.2/1.2;63;Qf=626&PL>179&PO!14152&PB=787&Qa!1301&Qc=1301&Sc=703
+3379;Harrogant;16825;Sachet d'Épices;1.0/1.0/1.0/1.0/1.0;63;
+3379;Harrogant;32376;Fragment de carte de Psikopompe 8/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3379;Harrogant;32372;Fragment de carte de Psikopompe 4/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3380;Grodruche;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+3380;Grodruche;14138;Cuir épais;100.0/100.0/100.0/100.0/100.0;63;Qa=1296&PO<14138,50&Ms=0&Mt=0
+3380;Grodruche;13915;Cuir de Grodruche;12.0/12.0/12.0/12.0/12.0;63;
+3380;Grodruche;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+3380;Grodruche;14032;Cuir Huileux de Grodruche;12.0/12.0/12.0/12.0/12.0;63;Qa=1326&Qo>7276&Qo<7278&PO<14032,3&Mt=0
+3380;Grodruche;19193;Crâne de centoror gelé;5.0/5.0/5.0/5.0/5.0;63;Qa=1914&Qo>13168&Qo<13169&PO<19193,3
+3380;Grodruche;13916;Étoffe de Grodruche;2.0/2.0/2.0/2.0/2.0;63;
+3380;Grodruche;14152;String en poils de nez;1.2/1.2/1.2/1.2/1.2;63;Qf=626&PL>179&PO!14152&PB=787&Qa!1301&Qc=1301&Sc=703
+3380;Grodruche;16825;Sachet d'Épices;1.0/1.0/1.0/1.0/1.0;63;
+3380;Grodruche;32371;Fragment de carte de Psikopompe 3/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3380;Grodruche;32375;Fragment de carte de Psikopompe 7/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3381;Peunch;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+3381;Peunch;13918;Cuir de Peunch;12.0/12.0/12.0/12.0/12.0;63;
+3381;Peunch;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+3381;Peunch;19193;Crâne de centoror gelé;5.0/5.0/5.0/5.0/5.0;63;Qa=1914&Qo>13168&Qo<13169&PO<19193,3
+3381;Peunch;13917;Cervelle de Peunch;2.0/2.0/2.0/2.0/2.0;63;
+3381;Peunch;16825;Sachet d'Épices;1.0/1.0/1.0/1.0/1.0;63;
+3382;Empaillé;14138;Cuir épais;100.0/100.0/100.0/100.0/100.0;63;Qa=1296&PO<14138,50&Ms=0&Mt=0
+3382;Empaillé;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+3382;Empaillé;13919;Cuir d'Empaillé;12.0/12.0/12.0/12.0/12.0;63;
+3382;Empaillé;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+3382;Empaillé;19193;Crâne de centoror gelé;5.0/5.0/5.0/5.0/5.0;63;Qa=1914&Qo>13168&Qo<13169&PO<19193,3
+3382;Empaillé;13920;Cœur d'Empaillé;2.0/2.0/2.0/2.0/2.0;63;
+3382;Empaillé;14152;String en poils de nez;1.2/1.2/1.2/1.2/1.2;63;Qf=626&PL>179&PO!14152&PB=787&Qa!1301&Qc=1301&Sc=703
+3382;Empaillé;16825;Sachet d'Épices;1.0/1.0/1.0/1.0/1.0;63;
+3382;Empaillé;32374;Fragment de carte de Psikopompe 6/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3382;Empaillé;32370;Fragment de carte de Psikopompe 2/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3383;Cuirboule;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+3383;Cuirboule;14138;Cuir épais;100.0/100.0/100.0/100.0/100.0;63;Qa=1296&PO<14138,50&Ms=0&Mt=0
+3383;Cuirboule;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+3383;Cuirboule;13921;Cuir de Cuirboule;12.0/12.0/12.0/12.0/12.0;63;
+3383;Cuirboule;19193;Crâne de centoror gelé;5.0/5.0/5.0/5.0/5.0;63;Qa=1914&Qo>13168&Qo<13169&PO<19193,3
+3383;Cuirboule;13922;Dent de Cuirboule;2.0/2.0/2.0/2.0/2.0;63;
+3383;Cuirboule;14152;String en poils de nez;1.2/1.2/1.2/1.2/1.2;63;Qf=626&PL>179&PO!14152&PB=787&Qa!1301&Qc=1301&Sc=703
+3383;Cuirboule;16825;Sachet d'Épices;1.0/1.0/1.0/1.0/1.0;63;
+3383;Cuirboule;32369;Fragment de carte de Psikopompe 1/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3383;Cuirboule;32373;Fragment de carte de Psikopompe 5/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3384;Klime;26076;Totem de la joie;100.0/100.0/100.0/100.0/100.0;63;Ms=0&Mt=1&Qa=2425&PO!26076&PB=792
+3384;Klime;12234;Gigantesque Boîte de Cœur;100.0/100.0/100.0/100.0/100.0;63;Sc=982&Qa=713&PL>159&PO!12230&PO!12231&PO!12232&PO!12233&PO!12234&Mt=1
+3384;Klime;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+3384;Klime;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>189&PO=21619&Sc=940&PO=30071&DD<91,30071
+3384;Klime;14039;Sang Glacé de Klime;100.0/100.0/100.0/100.0/100.0;63;Qa=1326&Qo>7318&Qo<7319&PO!14039&Mt=1
+3384;Klime;13923;Moustache de Klime;12.0/12.0/12.0/12.0/12.0;63;
+3384;Klime;13526;Barre Rabmarac au Nougat;6.0/6.0/6.0/6.0/6.0;63;Qa=1198
+3384;Klime;16825;Sachet d'Épices;3.0/3.0/3.0/3.0/3.0;63;
+3384;Klime;13924;Scalp de Klime;2.0/2.0/2.0/2.0/2.0;63;
+3384;Klime;20136;Bouloute d'Halouine;1.0/1.0/1.0/1.0/1.0;63;Sc=967&Pm!112203265&Ms=0&Mt=1
+3384;Klime;21189;Parangon de puissance;0.7/0.7/0.7/0.7/0.7;63;Qa=2079&Qo=14995&PO!21189&Mt=1
+3384;Klime;17161;Bidoche Goûtue;0.6/0.6/0.6/0.6/0.6;63;Pj>41,199&CU>0
+3384;Klime;21148;Muldo d'eau;0.00475/0.00475/0.00475/0.00475/0.00475;63;Ms=0&Mt=1&Pm!112203265
+3384;Klime;20052;Minowang;0.00475/0.00475/0.00475/0.00475/0.00475;63;Ms=0&Mt=1&Pm!112203265
+3384;Klime;21147;Lagon-dinde;0.00475/0.00475/0.00475/0.00475/0.00475;63;Ms=0&Mt=1&Pm!112203265
+3385;Ventrublion;21001;Essence glaciale d'armutin;100.0/100.0/100.0/100.0/100.0;1;Qo=14941&PO!21001
+3385;Ventrublion;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+3385;Ventrublion;14139;Frosplasme;100.0/100.0/100.0/100.0/100.0;63;Qa=1297&PO<14139,50&Ms=0&Mt=0
+3385;Ventrublion;19936;Métal maudit;30.0/30.0/30.0/30.0/30.0;63;Qa=2019&Qo>14294&Qo<14295&PO<19936,8
+3385;Ventrublion;13925;Sang de Ventrublion;12.0/12.0/12.0/12.0/12.0;63;
+3385;Ventrublion;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+3385;Ventrublion;19517;Sacrifice d'Armutins;3.6/3.6/3.6/3.6/3.6;63;PO!19517&Qo=13485
+3385;Ventrublion;13926;Molaire de Ventrublion;2.0/2.0/2.0/2.0/2.0;63;
+3385;Ventrublion;14153;Vieux magazine;1.2/1.2/1.2/1.2/1.2;63;Qf=626&PL>179&PO!14153&PB=788&Qa!1302&Qc=1302&Sc=703
+3385;Ventrublion;16829;Tonneau d'Huile à Frire;1.0/1.0/1.0/1.0/1.0;63;
+3385;Ventrublion;19110;Fragment de carte du Chevalier de Glace 4/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3385;Ventrublion;19114;Fragment de carte du Chevalier de Glace 8/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3386;Stalak;14139;Frosplasme;100.0/100.0/100.0/100.0/100.0;63;Qa=1297&PO<14139,50&Ms=0&Mt=0
+3386;Stalak;21001;Essence glaciale d'armutin;100.0/100.0/100.0/100.0/100.0;1;Qo=14941&PO!21001
+3386;Stalak;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+3386;Stalak;19936;Métal maudit;30.0/30.0/30.0/30.0/30.0;63;Qa=2019&Qo>14294&Qo<14295&PO<19936,8
+3386;Stalak;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+3386;Stalak;14033;Casque de Stalak;12.0/12.0/12.0/12.0/12.0;63;Qa=1326&Qo>7276&Qo<7279&PO<14033,3&Mt=0
+3386;Stalak;13927;Incisive de Stalak;12.0/12.0/12.0/12.0/12.0;63;
+3386;Stalak;19517;Sacrifice d'Armutins;3.6/3.6/3.6/3.6/3.6;63;PO!19517&Qo=13485
+3386;Stalak;13928;Ethmoïde de Stalak;2.0/2.0/2.0/2.0/2.0;63;
+3386;Stalak;14153;Vieux magazine;1.2/1.2/1.2/1.2/1.2;63;Qf=626&PL>179&PO!14153&PB=788&Qa!1302&Qc=1302&Sc=703
+3386;Stalak;16829;Tonneau d'Huile à Frire;1.0/1.0/1.0/1.0/1.0;63;
+3386;Stalak;19107;Fragment de carte du Chevalier de Glace 1/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3386;Stalak;19111;Fragment de carte du Chevalier de Glace 5/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3387;Karkanik;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+3387;Karkanik;14139;Frosplasme;100.0/100.0/100.0/100.0/100.0;63;Qa=1297&PO<14139,50&Ms=0&Mt=0
+3387;Karkanik;21001;Essence glaciale d'armutin;100.0/100.0/100.0/100.0/100.0;1;Qo=14941&PO!21001
+3387;Karkanik;19936;Métal maudit;30.0/30.0/30.0/30.0/30.0;63;Qa=2019&Qo>14294&Qo<14295&PO<19936,8
+3387;Karkanik;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+3387;Karkanik;13929;Sang de Karkanik;12.0/12.0/12.0/12.0/12.0;63;
+3387;Karkanik;19517;Sacrifice d'Armutins;3.6/3.6/3.6/3.6/3.6;63;PO!19517&Qo=13485
+3387;Karkanik;13930;Malleus de Karkanik;2.0/2.0/2.0/2.0/2.0;63;
+3387;Karkanik;14153;Vieux magazine;1.2/1.2/1.2/1.2/1.2;63;Qf=626&PL>179&PO!14153&PB=788&Qa!1302&Qc=1302&Sc=703
+3387;Karkanik;16829;Tonneau d'Huile à Frire;1.0/1.0/1.0/1.0/1.0;63;
+3387;Karkanik;19112;Fragment de carte du Chevalier de Glace 6/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3387;Karkanik;19108;Fragment de carte du Chevalier de Glace 2/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3389;Verglasseur;21001;Essence glaciale d'armutin;100.0/100.0/100.0/100.0/100.0;1;Qo=14941&PO!21001
+3389;Verglasseur;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+3389;Verglasseur;14139;Frosplasme;100.0/100.0/100.0/100.0/100.0;63;Qa=1297&PO<14139,50&Ms=0&Mt=0
+3389;Verglasseur;19936;Métal maudit;30.0/30.0/30.0/30.0/30.0;63;Qa=2019&Qo>14294&Qo<14295&PO<19936,8
+3389;Verglasseur;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+3389;Verglasseur;13931;Incus de Verglasseur;12.0/12.0/12.0/12.0/12.0;63;
+3389;Verglasseur;19517;Sacrifice d'Armutins;3.6/3.6/3.6/3.6/3.6;63;PO!19517&Qo=13485
+3389;Verglasseur;13932;Cervelle de Verglasseur;2.0/2.0/2.0/2.0/2.0;63;
+3389;Verglasseur;14153;Vieux magazine;1.2/1.2/1.2/1.2/1.2;63;Qf=626&PL>179&PO!14153&PB=788&Qa!1302&Qc=1302&Sc=703
+3389;Verglasseur;16829;Tonneau d'Huile à Frire;1.0/1.0/1.0/1.0/1.0;63;
+3389;Verglasseur;19109;Fragment de carte du Chevalier de Glace 3/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3389;Verglasseur;19113;Fragment de carte du Chevalier de Glace 7/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3390;Frimar;14238;Métal Éternel;100.0/100.0/100.0/100.0/100.0;63;Qa=1333&Qo>7419&Qo<7422&PO<14238,2
+3390;Frimar;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+3390;Frimar;21001;Essence glaciale d'armutin;100.0/100.0/100.0/100.0/100.0;1;Qo=14941&PO!21001
+3390;Frimar;19936;Métal maudit;30.0/30.0/30.0/30.0/30.0;63;Qa=2019&Qo>14294&Qo<14295&PO<19936,8
+3390;Frimar;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+3390;Frimar;13933;Stapes de Frimar;12.0/12.0/12.0/12.0/12.0;63;
+3390;Frimar;19517;Sacrifice d'Armutins;3.6/3.6/3.6/3.6/3.6;63;PO!19517&Qo=13485
+3390;Frimar;13934;Moustache de Frimar;2.0/2.0/2.0/2.0/2.0;63;
+3390;Frimar;16829;Tonneau d'Huile à Frire;1.0/1.0/1.0/1.0/1.0;63;
+3391;Missiz Frizz;14040;Larme de Missiz Frizz;100.0/100.0/100.0/100.0/100.0;63;Qa=1326&Qo>7318&Qo<7320&PO!14040&Mt=1
+3391;Missiz Frizz;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>189&PO=21619&Sc=940&PO=30071&DD<91,30071
+3391;Missiz Frizz;26079;Totem de la colère;100.0/100.0/100.0/100.0/100.0;63;Ms=0&Mt=1&Qa=2425&PO!26079&PB=793
+3391;Missiz Frizz;14215;Plan d'Invasion du village Enseveli;100.0/100.0/100.0/100.0/100.0;63;Qa=1339&PO!14215&Mt=1
+3391;Missiz Frizz;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+3391;Missiz Frizz;20999;Bouclier de la Congère;100.0/100.0/100.0/100.0/100.0;63;Sc=3030&Mt=1&PO!30395
+3391;Missiz Frizz;12234;Gigantesque Boîte de Cœur;100.0/100.0/100.0/100.0/100.0;63;Sc=982&Qa=713&PL>159&PO!12230&PO!12231&PO!12232&PO!12233&PO!12234&Mt=1
+3391;Missiz Frizz;13935;Poil d'aisselle de Missiz Frizz;12.0/12.0/12.0/12.0/12.0;63;
+3391;Missiz Frizz;13526;Barre Rabmarac au Nougat;6.0/6.0/6.0/6.0/6.0;63;Qa=1198
+3391;Missiz Frizz;16829;Tonneau d'Huile à Frire;3.0/3.0/3.0/3.0/3.0;63;
+3391;Missiz Frizz;13936;Culotte de Missiz Frizz;2.0/2.0/2.0/2.0/2.0;63;
+3391;Missiz Frizz;20136;Bouloute d'Halouine;1.0/1.0/1.0/1.0/1.0;63;Sc=967&Pm!112203269&Ms=0&Mt=1
+3391;Missiz Frizz;21189;Parangon de puissance;0.7/0.7/0.7/0.7/0.7;63;Qa=2079&Qo=14995&PO!21189&Mt=1
+3391;Missiz Frizz;17161;Bidoche Goûtue;0.6/0.6/0.6/0.6/0.6;63;Pj>41,199&CU>0
+3391;Missiz Frizz;20052;Minowang;0.00475/0.00475/0.00475/0.00475/0.00475;63;Ms=0&Mt=1&Pm!112203269
+3391;Missiz Frizz;21147;Lagon-dinde;0.00475/0.00475/0.00475/0.00475/0.00475;63;Ms=0&Mt=1&Pm!112203269
+3391;Missiz Frizz;21148;Muldo d'eau;0.00475/0.00475/0.00475/0.00475/0.00475;63;Ms=0&Mt=1&Pm!112203269
+3392;Nessil;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+3392;Nessil;14136;Cendres élémentaires;100.0/100.0/100.0/100.0/100.0;63;Qa=1294&PO<14136,50&Ms=0&Mt=0
+3392;Nessil;14174;Résidu d'alchillusion;100.0/100.0/100.0/100.0/100.0;63;Qa=1319&Qo>7261&Qo<7263&PO<14174,5
+3392;Nessil;13937;Bave de Nessil;12.0/12.0/12.0/12.0/12.0;63;
+3392;Nessil;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+3392;Nessil;13938;Molaire de Nessil;2.0/2.0/2.0/2.0/2.0;63;
+3392;Nessil;14150;Bouteille de Cocalane;2.0/2.0/2.0/2.0/2.0;63;Qf=626&PL>179&PO!14150&PB=785&Qa!1299&Qc=1299&Sc=703
+3392;Nessil;16826;Sachet de Feuilles de salace;1.0/1.0/1.0/1.0/1.0;63;
+3392;Nessil;32360;Fragment de carte de Glourdorak 8/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3392;Nessil;32356;Fragment de carte de Glourdorak 4/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3393;Krakal;14136;Cendres élémentaires;100.0/100.0/100.0/100.0/100.0;63;Qa=1294&PO<14136,50&Ms=0&Mt=0
+3393;Krakal;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+3393;Krakal;14174;Résidu d'alchillusion;100.0/100.0/100.0/100.0/100.0;63;Qa=1319&Qo>7261&Qo<7263&PO<14174,5
+3393;Krakal;13939;Canine de Krakal;12.0/12.0/12.0/12.0/12.0;63;
+3393;Krakal;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+3393;Krakal;13940;Crinière de Krakal;2.0/2.0/2.0/2.0/2.0;63;
+3393;Krakal;14150;Bouteille de Cocalane;1.2/1.2/1.2/1.2/1.2;63;Qf=626&PL>179&PO!14150&PB=785&Qa!1299&Qc=1299&Sc=703
+3393;Krakal;16826;Sachet de Feuilles de salace;1.0/1.0/1.0/1.0/1.0;63;
+3393;Krakal;32355;Fragment de carte de Glourdorak 3/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3393;Krakal;32359;Fragment de carte de Glourdorak 7/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3394;Dodox;14136;Cendres élémentaires;100.0/100.0/100.0/100.0/100.0;63;Qa=1294&PO<14136,50&Ms=0&Mt=0
+3394;Dodox;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+3394;Dodox;14174;Résidu d'alchillusion;100.0/100.0/100.0/100.0/100.0;63;Qa=1319&Qo>7261&Qo<7263&PO<14174,5
+3394;Dodox;13941;Plume de Dodox;12.0/12.0/12.0/12.0/12.0;63;
+3394;Dodox;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+3394;Dodox;13942;Bec de Dodox;2.0/2.0/2.0/2.0/2.0;63;
+3394;Dodox;14150;Bouteille de Cocalane;1.2/1.2/1.2/1.2/1.2;63;Qf=626&PL>179&PO!14150&PB=785&Qa!1299&Qc=1299&Sc=703
+3394;Dodox;16826;Sachet de Feuilles de salace;1.0/1.0/1.0/1.0/1.0;63;
+3394;Dodox;32358;Fragment de carte de Glourdorak 6/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3394;Dodox;32354;Fragment de carte de Glourdorak 2/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3395;Termystique;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+3395;Termystique;14174;Résidu d'alchillusion;100.0/100.0/100.0/100.0/100.0;63;Qa=1319&Qo>7261&Qo<7263&PO<14174,5
+3395;Termystique;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+3395;Termystique;13943;Patte de Termystique;12.0/12.0/12.0/12.0/12.0;63;
+3395;Termystique;13944;Carapace de Termystique;2.0/2.0/2.0/2.0/2.0;63;
+3395;Termystique;16826;Sachet de Feuilles de salace;1.0/1.0/1.0/1.0/1.0;63;
+3396;Drosérâle;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+3396;Drosérâle;14174;Résidu d'alchillusion;100.0/100.0/100.0/100.0/100.0;63;Qa=1319&Qo>7261&Qo<7263&PO<14174,5
+3396;Drosérâle;14136;Cendres élémentaires;100.0/100.0/100.0/100.0/100.0;63;Qa=1294&PO<14136,50&Ms=0&Mt=0
+3396;Drosérâle;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+3396;Drosérâle;13945;Bractée de Drosérâle;12.0/12.0/12.0/12.0/12.0;63;
+3396;Drosérâle;13946;Sépale de Drosérâle;2.0/2.0/2.0/2.0/2.0;63;
+3396;Drosérâle;14150;Bouteille de Cocalane;1.2/1.2/1.2/1.2/1.2;63;Qf=626&PL>179&PO!14150&PB=785&Qa!1299&Qc=1299&Sc=703
+3396;Drosérâle;16826;Sachet de Feuilles de salace;1.0/1.0/1.0/1.0/1.0;63;
+3396;Drosérâle;32353;Fragment de carte de Glourdorak 1/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3396;Drosérâle;32357;Fragment de carte de Glourdorak 5/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3397;Nileza;26080;Totem du dégoût;100.0/100.0/100.0/100.0/100.0;63;Ms=0&Mt=1&Qa=2425&PO!26080&PB=790
+3397;Nileza;12234;Gigantesque Boîte de Cœur;100.0/100.0/100.0/100.0/100.0;63;Sc=982&Qa=713&PL>159&PO!12230&PO!12231&PO!12232&PO!12233&PO!12234&Mt=1
+3397;Nileza;30076;Nileclier;100.0/100.0/100.0/100.0/100.0;63;Sc=3051&Mt=1&PO!30415
+3397;Nileza;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+3397;Nileza;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>189&PO=21619&Sc=940&PO=30071&DD<91,30071
+3397;Nileza;13947;Broderie de Nileza;12.0/12.0/12.0/12.0/12.0;63;
+3397;Nileza;13526;Barre Rabmarac au Nougat;6.0/6.0/6.0/6.0/6.0;63;Qa=1198
+3397;Nileza;16826;Sachet de Feuilles de salace;3.0/3.0/3.0/3.0/3.0;63;
+3397;Nileza;13948;Braguette de Nileza;2.0/2.0/2.0/2.0/2.0;63;
+3397;Nileza;20136;Bouloute d'Halouine;1.0/1.0/1.0/1.0/1.0;63;Sc=967&Pm!112203271&Ms=0&Mt=1
+3397;Nileza;21189;Parangon de puissance;0.7/0.7/0.7/0.7/0.7;63;Qa=2079&Qo=14995&PO!21189&Mt=1
+3397;Nileza;17161;Bidoche Goûtue;0.6/0.6/0.6/0.6/0.6;63;Pj>41,199&CU>0
+3397;Nileza;20052;Minowang;0.00475/0.00475/0.00475/0.00475/0.00475;63;Ms=0&Mt=1&Pm!112203271
+3397;Nileza;21148;Muldo d'eau;0.00475/0.00475/0.00475/0.00475/0.00475;63;Ms=0&Mt=1&Pm!112203271
+3397;Nileza;21147;Lagon-dinde;0.00475/0.00475/0.00475/0.00475/0.00475;63;Ms=0&Mt=1&Pm!112203271
+3401;Mekamouth;14189;Mekamouth;100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;Qs=1945&PO!14189&PB!812
+3401;Mekamouth;14939;Fiche de la recrue brigandine;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,1&OO!3124&PO!14939&Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3401;Mekamouth;14942;Fiche de la recrue emballée;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,4&OO!3127&PO!14942&Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3401;Mekamouth;14940;Fiche de la recrue assoiffée;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,2&OO!3125&PO!14940&Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3401;Mekamouth;14938;Fiche de la recrue explosive;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,0&OO!3123&PO!14938&Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3401;Mekamouth;14941;Fiche de la recrue lugubre;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,3&OO!3126&PO!14941&Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3401;Mekamouth;14943;Fiche de la recrue princière;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,5&OO!3128&PO!14943&Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3401;Mekamouth;14920;Feuille de formation remplie;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3402;Culbutœuf;14192;Culbutœuf;100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;Qs=1948&PO!14192&PB!812
+3402;Culbutœuf;14941;Fiche de la recrue lugubre;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,3&OO!3126&PO!14941&Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3402;Culbutœuf;14938;Fiche de la recrue explosive;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,0&OO!3123&PO!14938&Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3402;Culbutœuf;14939;Fiche de la recrue brigandine;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,1&OO!3124&PO!14939&Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3402;Culbutœuf;14942;Fiche de la recrue emballée;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,4&OO!3127&PO!14942&Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3402;Culbutœuf;14943;Fiche de la recrue princière;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,5&OO!3128&PO!14943&Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3402;Culbutœuf;14920;Feuille de formation remplie;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3402;Culbutœuf;14940;Fiche de la recrue assoiffée;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,2&OO!3125&PO!14940&Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3403;Chevalier de Glace;14191;Chevalier de Glace;100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;Qs=1947&PO!14191&PB!812
+3403;Chevalier de Glace;14941;Fiche de la recrue lugubre;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,3&OO!3126&PO!14941&Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3403;Chevalier de Glace;14939;Fiche de la recrue brigandine;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,1&OO!3124&PO!14939&Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3403;Chevalier de Glace;14943;Fiche de la recrue princière;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,5&OO!3128&PO!14943&Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3403;Chevalier de Glace;14940;Fiche de la recrue assoiffée;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,2&OO!3125&PO!14940&Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3403;Chevalier de Glace;14942;Fiche de la recrue emballée;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,4&OO!3127&PO!14942&Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3403;Chevalier de Glace;14938;Fiche de la recrue explosive;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,0&OO!3123&PO!14938&Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3403;Chevalier de Glace;14920;Feuille de formation remplie;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3404;Kanimate;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+3404;Kanimate;14137;Planche renforcée;100.0/100.0/100.0/100.0/100.0;63;Qa=1295&PO<14137,50&Ms=0&Mt=0
+3404;Kanimate;19942;Morceau de Brikoléreux;100.0/100.0/100.0/100.0/100.0;63;Qa=2013&Qo<14315&PO<19942,20
+3404;Kanimate;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+3404;Kanimate;13949;Canine de Kanimate;12.0/12.0/12.0/12.0/12.0;63;
+3404;Kanimate;13950;Griffe de Kanimate;2.0/2.0/2.0/2.0/2.0;63;
+3404;Kanimate;14151;Serviette égarée;1.2/1.2/1.2/1.2/1.2;63;Qf=626&PL>179&PO!14151&PB=786&Qa!1300&Qc=1300&Sc=703
+3404;Kanimate;16827;Sachet de Graisse Gélatineuse;1.0/1.0/1.0/1.0/1.0;63;
+3404;Kanimate;32368;Fragment de carte de Mekamouth 8/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3404;Kanimate;32364;Fragment de carte de Mekamouth 4/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3405;Brikoglours;19942;Morceau de Brikoléreux;100.0/100.0/100.0/100.0/100.0;63;Qa=2013&Qo<14315&PO<19942,20
+3405;Brikoglours;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+3405;Brikoglours;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+3405;Brikoglours;13971;Maxillaire de Brikoglours;12.0/12.0/12.0/12.0/12.0;63;
+3405;Brikoglours;13972;Queue de Brikoglours;2.0/2.0/2.0/2.0/2.0;63;
+3405;Brikoglours;16827;Sachet de Graisse Gélatineuse;1.0/1.0/1.0/1.0/1.0;63;
+3406;Mansordide;14137;Planche renforcée;100.0/100.0/100.0/100.0/100.0;63;Qa=1295&PO<14137,50&Ms=0&Mt=0
+3406;Mansordide;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+3406;Mansordide;19942;Morceau de Brikoléreux;100.0/100.0/100.0/100.0/100.0;63;Qa=2013&Qo<14315&PO<19942,20
+3406;Mansordide;14031;Valve Étanche de Mansordide;12.0/12.0/12.0/12.0/12.0;63;Qa=1326&Qo>7276&Qo<7277&PO<14031,3&Mt=0
+3406;Mansordide;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+3406;Mansordide;13973;Bec de Mansordide;12.0/12.0/12.0/12.0/12.0;63;
+3406;Mansordide;13974;Sternum de Mansordide;2.0/2.0/2.0/2.0/2.0;63;
+3406;Mansordide;14151;Serviette égarée;1.2/1.2/1.2/1.2/1.2;63;Qf=626&PL>179&PO!14151&PB=786&Qa!1300&Qc=1300&Sc=703
+3406;Mansordide;16827;Sachet de Graisse Gélatineuse;1.0/1.0/1.0/1.0/1.0;63;
+3406;Mansordide;32367;Fragment de carte de Mekamouth 7/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3406;Mansordide;32363;Fragment de carte de Mekamouth 3/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3407;Mécanofoux;19942;Morceau de Brikoléreux;100.0/100.0/100.0/100.0/100.0;63;Qa=2013&Qo<14315&PO<19942,20
+3407;Mécanofoux;14137;Planche renforcée;100.0/100.0/100.0/100.0/100.0;63;Qa=1295&PO<14137,50&Ms=0&Mt=0
+3407;Mécanofoux;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+3407;Mécanofoux;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+3407;Mécanofoux;13975;Astragale de Mécanofoux;12.0/12.0/12.0/12.0/12.0;63;
+3407;Mécanofoux;13976;Oreille de Mécanofoux;2.0/2.0/2.0/2.0/2.0;63;
+3407;Mécanofoux;14151;Serviette égarée;1.2/1.2/1.2/1.2/1.2;63;Qf=626&PL>179&PO!14151&PB=786&Qa!1300&Qc=1300&Sc=703
+3407;Mécanofoux;16827;Sachet de Graisse Gélatineuse;1.0/1.0/1.0/1.0/1.0;63;
+3407;Mécanofoux;32366;Fragment de carte de Mekamouth 6/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3407;Mécanofoux;32362;Fragment de carte de Mekamouth 2/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3408;Mérulor;19942;Morceau de Brikoléreux;100.0/100.0/100.0/100.0/100.0;63;Qa=2013&Qo<14315&PO<19942,20
+3408;Mérulor;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+3408;Mérulor;14137;Planche renforcée;100.0/100.0/100.0/100.0/100.0;63;Qa=1295&PO<14137,50&Ms=0&Mt=0
+3408;Mérulor;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+3408;Mérulor;13977;Volve de Mérulor;12.0/12.0/12.0/12.0/12.0;63;
+3408;Mérulor;13978;Pédoncule de Mérulor;2.0/2.0/2.0/2.0/2.0;63;
+3408;Mérulor;14151;Serviette égarée;1.2/1.2/1.2/1.2/1.2;63;Qf=626&PL>179&PO!14151&PB=786&Qa!1300&Qc=1300&Sc=703
+3408;Mérulor;16827;Sachet de Graisse Gélatineuse;1.0/1.0/1.0/1.0/1.0;63;
+3408;Mérulor;32365;Fragment de carte de Mekamouth 5/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3408;Mérulor;32361;Fragment de carte de Mekamouth 1/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3409;Sylargh;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+3409;Sylargh;12234;Gigantesque Boîte de Cœur;100.0/100.0/100.0/100.0/100.0;63;Sc=982&Qa=713&PL>159&PO!12230&PO!12231&PO!12232&PO!12233&PO!12234&Mt=1
+3409;Sylargh;14041;Huile Antigel de Sylargh;100.0/100.0/100.0/100.0/100.0;63;Qa=1326&Qo>7318&Qo<7321&PO!14041&Mt=1
+3409;Sylargh;26077;Totem de la tristesse;100.0/100.0/100.0/100.0/100.0;63;Ms=0&Mt=1&Qa=2425&PO!26077&PB=791
+3409;Sylargh;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>189&PO=21619&Sc=940&PO=30071&DD<91,30071
+3409;Sylargh;13982;Laine de Sylargh;12.0/12.0/12.0/12.0/12.0;63;
+3409;Sylargh;13526;Barre Rabmarac au Nougat;6.0/6.0/6.0/6.0/6.0;63;Qa=1198
+3409;Sylargh;16827;Sachet de Graisse Gélatineuse;3.0/3.0/3.0/3.0/3.0;63;
+3409;Sylargh;13983;Incisive de Sylargh;2.0/2.0/2.0/2.0/2.0;63;
+3409;Sylargh;20136;Bouloute d'Halouine;1.0/1.0/1.0/1.0/1.0;63;Sc=967&Pm!112203521&Ms=0&Mt=1
+3409;Sylargh;21189;Parangon de puissance;0.7/0.7/0.7/0.7/0.7;63;Qa=2079&Qo=14995&PO!21189&Mt=1
+3409;Sylargh;17161;Bidoche Goûtue;0.6/0.6/0.6/0.6/0.6;63;Pj>41,199&CU>0
+3409;Sylargh;20052;Minowang;0.00475/0.00475/0.00475/0.00475/0.00475;63;Ms=0&Mt=1&Pm!112203521
+3409;Sylargh;21148;Muldo d'eau;0.00475/0.00475/0.00475/0.00475/0.00475;63;Ms=0&Mt=1&Pm!112203521
+3409;Sylargh;21147;Lagon-dinde;0.00475/0.00475/0.00475/0.00475/0.00475;63;Ms=0&Mt=1&Pm!112203521
+3410;Granduk;14140;Mécanisme cassé;100.0/100.0/100.0/100.0/100.0;63;Qa=1298&PO<14140,50&Ms=0&Mt=0
+3410;Granduk;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+3410;Granduk;13984;Plume de Granduk;12.0/12.0/12.0/12.0/12.0;63;
+3410;Granduk;14237;Rouage en Or;12.0/12.0/12.0/12.0/12.0;63;Qa=1333&Qo>7419&Qo<7421&PO<14237,12
+3410;Granduk;13985;Bec de Granduk;2.0/2.0/2.0/2.0/2.0;63;
+3410;Granduk;14154;Lettre de noblesse;1.2/1.2/1.2/1.2/1.2;63;Qf=1309&PL>179&PO!14154&PB=789&Qa!1303&Qc=1303&Sc=703
+3410;Granduk;16820;Sachet de Cendres Éternelles;1.0/1.0/1.0/1.0/1.0;63;
+3410;Granduk;32352;Fragment de carte de Culbutœuf 8/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3410;Granduk;32348;Fragment de carte de Culbutœuf 4/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3411;Strigide;14237;Rouage en Or;12.0/12.0/12.0/12.0/12.0;63;Qa=1333&Qo>7419&Qo<7421&PO<14237,12
+3411;Strigide;13986;Griffe de Strigide;12.0/12.0/12.0/12.0/12.0;63;
+3411;Strigide;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+3411;Strigide;13987;Bec de Strigide;2.0/2.0/2.0/2.0/2.0;63;
+3411;Strigide;16820;Sachet de Cendres Éternelles;1.0/1.0/1.0/1.0/1.0;63;
+3412;Cycloïde;14140;Mécanisme cassé;100.0/100.0/100.0/100.0/100.0;63;Qa=1298&PO<14140,50&Ms=0&Mt=0
+3412;Cycloïde;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+3412;Cycloïde;13988;Œil de Cycloïde;12.0/12.0/12.0/12.0/12.0;63;
+3412;Cycloïde;14237;Rouage en Or;12.0/12.0/12.0/12.0/12.0;63;Qa=1333&Qo>7419&Qo<7421&PO<14237,12
+3412;Cycloïde;13989;Plume de Cycloïde;2.0/2.0/2.0/2.0/2.0;63;
+3412;Cycloïde;14154;Lettre de noblesse;1.2/1.2/1.2/1.2/1.2;63;Qf=1309&PL>179&PO!14154&PB=789&Qa!1303&Qc=1303&Sc=703
+3412;Cycloïde;16820;Sachet de Cendres Éternelles;1.0/1.0/1.0/1.0/1.0;63;
+3412;Cycloïde;32347;Fragment de carte de Culbutœuf 3/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3412;Cycloïde;32351;Fragment de carte de Culbutœuf 7/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3413;Psikopompe;14190;Psikopompe;100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;Qs=1946&PO!14190&PB!812
+3413;Psikopompe;14940;Fiche de la recrue assoiffée;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,2&OO!3125&PO!14940&Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3413;Psikopompe;14943;Fiche de la recrue princière;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,5&OO!3128&PO!14943&Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3413;Psikopompe;14941;Fiche de la recrue lugubre;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,3&OO!3126&PO!14941&Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3413;Psikopompe;14938;Fiche de la recrue explosive;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,0&OO!3123&PO!14938&Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3413;Psikopompe;14942;Fiche de la recrue emballée;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,4&OO!3127&PO!14942&Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3413;Psikopompe;14939;Fiche de la recrue brigandine;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Sv=823,1&OO!3124&PO!14939&Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3413;Psikopompe;14920;Feuille de formation remplie;0.0/0.0/0.0/0.0/0.0/100.0/0.0;63;Qo=8045&(PO=14914|PO=14915|PO=14916|PO=14917|PO=14918|PO=14919|PO=15330)&PB=812
+3414;Sinistrofu;14140;Mécanisme cassé;100.0/100.0/100.0/100.0/100.0;63;Qa=1298&PO<14140,50&Ms=0&Mt=0
+3414;Sinistrofu;14237;Rouage en Or;12.0/12.0/12.0/12.0/12.0;63;Qa=1333&Qo>7419&Qo<7421&PO<14237,12
+3414;Sinistrofu;13990;Aile de Sinistrofu;12.0/12.0/12.0/12.0/12.0;63;
+3414;Sinistrofu;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+3414;Sinistrofu;13991;Queue de Sinistrofu;2.0/2.0/2.0/2.0/2.0;63;
+3414;Sinistrofu;14154;Lettre de noblesse;1.2/1.2/1.2/1.2/1.2;63;Qf=1309&PL>179&PO!14154&PB=789&Qa!1303&Qc=1303&Sc=703
+3414;Sinistrofu;16820;Sachet de Cendres Éternelles;1.0/1.0/1.0/1.0/1.0;63;
+3414;Sinistrofu;32350;Fragment de carte de Culbutœuf 6/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3414;Sinistrofu;32346;Fragment de carte de Culbutœuf 2/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3415;Nocturlabe;14140;Mécanisme cassé;100.0/100.0/100.0/100.0/100.0;63;Qa=1298&PO<14140,50&Ms=0&Mt=0
+3415;Nocturlabe;14237;Rouage en Or;12.0/12.0/12.0/12.0/12.0;63;Qa=1333&Qo>7419&Qo<7421&PO<14237,12
+3415;Nocturlabe;13992;Aile de Nocturlabe;12.0/12.0/12.0/12.0/12.0;63;
+3415;Nocturlabe;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+3415;Nocturlabe;13993;Pic du Nocturlabe;2.0/2.0/2.0/2.0/2.0;63;
+3415;Nocturlabe;14154;Lettre de noblesse;1.2/1.2/1.2/1.2/1.2;63;Qf=1309&PL>179&PO!14154&PB=789&Qa!1303&Qc=1303&Sc=703
+3415;Nocturlabe;16820;Sachet de Cendres Éternelles;1.0/1.0/1.0/1.0/1.0;63;
+3415;Nocturlabe;32345;Fragment de carte de Culbutœuf 1/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3415;Nocturlabe;32349;Fragment de carte de Culbutœuf 5/8;0.8/0.8/0.8/0.8/0.8;1;Mt=0&Ms=0
+3416;Comte Harebourg;12234;Gigantesque Boîte de Cœur;100.0/100.0/100.0/100.0/100.0;63;Sc=982&Qa=713&PL>159&PO!12230&PO!12231&PO!12232&PO!12233&PO!12234&Mt=1
+3416;Comte Harebourg;21618;Oueille;100.0/100.0/100.0/100.0/100.0;63;PL>189&PO=21619&Sc=940&PO=30071&DD<91,30071
+3416;Comte Harebourg;31437;Bouclier givré du Comte Harebourg;100.0/100.0/100.0/100.0/100.0;63;Sc=3058&Mt=1&PO!31438
+3416;Comte Harebourg;19391;Bouclier du Comte Harebourg;100.0/100.0/100.0/100.0/100.0;63;Sc=3020&Mt=1&PO!30385
+3416;Comte Harebourg;20219;Destin brisé de Harebourg;100.0/100.0/100.0/100.0/100.0;63;Qo=14666&PO!20219&PO=20222&Mt=1&Pm=112203523
+3416;Comte Harebourg;26081;Totem de la surprise;100.0/100.0/100.0/100.0/100.0;63;Ms=0&Mt=1&Qa=2425&PO!26081
+3416;Comte Harebourg;34375;Diplôme de Rempart de Frigost;100.0/100.0/100.0/100.0/100.0;63;Pm=112201987&Ot!569&PO!34375
+3416;Comte Harebourg;13994;Scapula du Comte Harebourg;12.0/12.0/12.0/12.0/12.0;63;
+3416;Comte Harebourg;13526;Barre Rabmarac au Nougat;6.0/6.0/6.0/6.0/6.0;63;Qa=1198
+3416;Comte Harebourg;16820;Sachet de Cendres Éternelles;3.0/3.0/3.0/3.0/3.0;63;
+3416;Comte Harebourg;13995;Bandelette du Comte Harebourg;2.0/2.0/2.0/2.0/2.0;63;
+3416;Comte Harebourg;20136;Bouloute d'Halouine;1.0/1.0/1.0/1.0/1.0;63;Sc=967&Ms=0&Mt=1
+3416;Comte Harebourg;21189;Parangon de puissance;0.7/0.7/0.7/0.7/0.7;63;Qa=2079&Qo=14995&PO!21189&Mt=1
+3416;Comte Harebourg;17161;Bidoche Goûtue;0.6/0.6/0.6/0.6/0.6;63;Pj>41,199&CU>0
+3416;Comte Harebourg;20052;Minowang;0.00475/0.00475/0.00475/0.00475/0.00475;63;Ms=0&Mt=1
+3416;Comte Harebourg;21147;Lagon-dinde;0.00475/0.00475/0.00475/0.00475/0.00475;63;Ms=0&Mt=1
+3416;Comte Harebourg;21148;Muldo d'eau;0.00475/0.00475/0.00475/0.00475/0.00475;63;Ms=0&Mt=1
+3823;Tabacille;15676;Kroboplasme de Tabacille;100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;Qa=1570&Qo<9084&PO<15676,5&Ms=0
+3823;Tabacille;21618;Oueille;100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;PL>189&PO=21619&Sc=940&PO=30071&DD<91,30071
+3823;Tabacille;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+3823;Tabacille;11195;Le rube;12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+3823;Tabacille;15685;Patte de Tabacille;12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0;63;
+3823;Tabacille;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+3823;Tabacille;15691;Sel de Baleine;2.0/2.0/2.0/2.0/2.0/2.0/2.0/2.0/2.0/2.0;63;
+3823;Tabacille;16824;Tonneau d'Eau Potable;1.0/1.0/1.0/1.0/1.0/1.0/1.0/1.0/1.0/1.0;63;
+3824;Verminocule;21618;Oueille;100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;PL>189&PO=21619&Sc=940&PO=30071&DD<91,30071
+3824;Verminocule;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+3824;Verminocule;15675;Kroboplasme de Verminocule;100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;Qa=1570&Qo<9085&PO<15675,5&Ms=0
+3824;Verminocule;15684;Œil de Verminocule;12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0;63;
+3824;Verminocule;11195;Le rube;12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+3824;Verminocule;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+3824;Verminocule;15691;Sel de Baleine;2.0/2.0/2.0/2.0/2.0/2.0/2.0/2.0/2.0/2.0;63;
+3824;Verminocule;16824;Tonneau d'Eau Potable;1.0/1.0/1.0/1.0/1.0/1.0/1.0/1.0/1.0/1.0;63;
+3825;Bacterrib;21618;Oueille;100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;PL>189&PO=21619&Sc=940&PO=30071&DD<91,30071
+3825;Bacterrib;15674;Kroboplasme de Bacterrib;100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;Qa=1570&Qo<9083&PO<15674,5&Ms=0
+3825;Bacterrib;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+3825;Bacterrib;15686;Antenne de Bacterrib;12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0;63;
+3825;Bacterrib;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+3825;Bacterrib;11195;Le rube;12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+3825;Bacterrib;15691;Sel de Baleine;2.0/2.0/2.0/2.0/2.0/2.0/2.0/2.0/2.0/2.0;63;
+3825;Bacterrib;16824;Tonneau d'Eau Potable;1.0/1.0/1.0/1.0/1.0/1.0/1.0/1.0/1.0/1.0;63;
+3826;Virustine;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+3826;Virustine;21618;Oueille;100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;PL>189&PO=21619&Sc=940&PO=30071&DD<91,30071
+3826;Virustine;15673;Kroboplasme de Virustine;100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;Qa=1570&Qo<9082&PO<15673,5&Ms=0
+3826;Virustine;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+3826;Virustine;15687;Coquille de Virustine;12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0;63;
+3826;Virustine;11195;Le rube;12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+3826;Virustine;15691;Sel de Baleine;2.0/2.0/2.0/2.0/2.0/2.0/2.0/2.0/2.0/2.0;63;
+3826;Virustine;16824;Tonneau d'Eau Potable;1.0/1.0/1.0/1.0/1.0/1.0/1.0/1.0/1.0/1.0;63;
+3827;Pataugerme;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+3827;Pataugerme;21618;Oueille;100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;PL>189&PO=21619&Sc=940&PO=30071&DD<91,30071
+3827;Pataugerme;15688;Peau de Pataugerme;12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0;63;
+3827;Pataugerme;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+3827;Pataugerme;11195;Le rube;12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0;63;PO!11197&PO!11195&(PO!11198|DD>7,11198)&Qf!674
+3827;Pataugerme;15691;Sel de Baleine;2.0/2.0/2.0/2.0/2.0/2.0/2.0/2.0/2.0/2.0;63;
+3827;Pataugerme;16824;Tonneau d'Eau Potable;1.0/1.0/1.0/1.0/1.0/1.0/1.0/1.0/1.0/1.0;63;
+3828;Protozorreur;12234;Gigantesque Boîte de Cœur;100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;Sc=982&Qa=713&PL>159&PO!12230&PO!12231&PO!12232&PO!12233&PO!12234&Mt=1
+3828;Protozorreur;26080;Totem du dégoût;100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;Ms=0&Mt=1&Qa=2425&PO!26080
+3828;Protozorreur;32059;Noyau de Protozorreur boursoufflé;100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;Qa=2536&PO!32059&Mt=1&Ms=0
+3828;Protozorreur;15669;Boursouflure de Protozorreur;100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;PO!15669&Qo>9066&Qo<9069&Mt=1&Ms=0
+3828;Protozorreur;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+3828;Protozorreur;21618;Oueille;100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;PL>189&PO=21619&Sc=940&PO=30071&DD<91,30071
+3828;Protozorreur;20257;Bouclier du Protozorreur;100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;Sc=3028&Mt=1&PO!30393
+3828;Protozorreur;15689;Noyau de Protozorreur;12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0;63;
+3828;Protozorreur;11197;La Zinuzide;6.0/6.0/6.0/6.0/6.0/6.0/6.0/6.0/6.0/6.0;63;PO!11197&PO=11195
+3828;Protozorreur;13526;Barre Rabmarac au Nougat;6.0/6.0/6.0/6.0/6.0/6.0/6.0/6.0/6.0/6.0;63;Qa=1198
+3828;Protozorreur;16824;Tonneau d'Eau Potable;3.0/3.0/3.0/3.0/3.0/3.0/3.0/3.0/3.0/3.0;63;
+3828;Protozorreur;15691;Sel de Baleine;2.0/2.0/2.0/2.0/2.0/2.0/2.0/2.0/2.0/2.0;63;
+3828;Protozorreur;20136;Bouloute d'Halouine;1.0/1.0/1.0/1.0/1.0/1.0/1.0/1.0/1.0/1.0;63;Sc=967&Ms=0&Mt=1
+3828;Protozorreur;21189;Parangon de puissance;0.7/0.7/0.7/0.7/0.7/0.7/0.7/0.7/0.7/0.7;63;Qa=2079&Qo=14995&PO!21189&Mt=1
+3828;Protozorreur;17161;Bidoche Goûtue;0.6/0.6/0.6/0.6/0.6/0.6/0.6/0.6/0.6/0.6;63;Pj>41,199&CU>0
+3828;Protozorreur;20052;Minowang;0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475;63;Ms=0&Mt=1
+3828;Protozorreur;21147;Lagon-dinde;0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475;63;Ms=0&Mt=1
+3828;Protozorreur;21148;Muldo d'eau;0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475;63;Ms=0&Mt=1
+4016;Guerrier du K.O.;16233;Guerrier du K.O.;100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;Qs=2247&Ms=0&PB!812
+4953;Le Fantôme Braïdeur;19336;Le Fantôme Braïdeur;100.0/100.0/100.0/100.0/100.0;63;Qs=2573&Ms=0
+4967;Ilyzaelle;26078;Totem de la peur;100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;Ms=0&Mt=1&Qa=2425&PO!26078
+4967;Ilyzaelle;22449;Feu dévoreur;100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;Qa=2136&Qo>16200&Qo<16202&PO!22449&Mt=1
+4967;Ilyzaelle;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+4967;Ilyzaelle;21618;Oueille;100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;PL>189&PO=21619&Sc=940&PO=30071&DD<91,30071
+4967;Ilyzaelle;19237;Plume d'Ilyzaelle;12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0;63;
+4967;Ilyzaelle;13526;Barre Rabmarac au Nougat;6.0/6.0/6.0/6.0/6.0/6.0/6.0/6.0/6.0/6.0;63;Qa=1198
+4967;Ilyzaelle;19233;Brûlâme encapsulé;2.0/2.0/2.0/2.0/2.0/2.0/2.0/2.0/2.0/2.0;63;
+4967;Ilyzaelle;20136;Bouloute d'Halouine;1.0/1.0/1.0/1.0/1.0/1.0/1.0/1.0/1.0/1.0;63;Sc=967&Ms=0&Mt=1
+4967;Ilyzaelle;21189;Parangon de puissance;0.7/0.7/0.7/0.7/0.7/0.7/0.7/0.7/0.7/0.7;63;Qa=2079&Qo=14995&PO!21189&Mt=1
+4967;Ilyzaelle;17161;Bidoche Goûtue;0.6/0.6/0.6/0.6/0.6/0.6/0.6/0.6/0.6/0.6;63;Pj>41,199&CU>0
+4967;Ilyzaelle;21148;Muldo d'eau;0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475;63;Ms=0&Mt=1
+4967;Ilyzaelle;20052;Minowang;0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475;63;Ms=0&Mt=1
+4967;Ilyzaelle;21147;Lagon-dinde;0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475;63;Ms=0&Mt=1
+4968;Chause;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+4968;Chause;29003;Douleur de Brûlâme;100.0/100.0/100.0/100.0/100.0;63;Qa=2488&Qo=18956&((PO=29000&PO<29003,50)|(PO=29001&PO<29003,25)|(PO=29002&PO<29003,100))
+4968;Chause;19491;Cendres de Brûlâme;100.0/100.0/100.0/100.0/100.0;63;Qo=13686&PO<19491,8
+4968;Chause;19234;Cendres de Chause;12.0/12.0/12.0/12.0/12.0;63;
+4968;Chause;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+4968;Chause;19519;Sacrifice de Brûlâmes;3.6/3.6/3.6/3.6/3.6;63;PO!19519&Qo=13488
+4968;Chause;19233;Brûlâme encapsulé;2.0/2.0/2.0/2.0/2.0;63;
+4969;Ectorche;29003;Douleur de Brûlâme;100.0/100.0/100.0/100.0/100.0;63;Qa=2488&Qo=18956&((PO=29000&PO<29003,50)|(PO=29001&PO<29003,25)|(PO=29002&PO<29003,100))
+4969;Ectorche;19491;Cendres de Brûlâme;100.0/100.0/100.0/100.0/100.0;63;Qo=13686&PO<19491,8
+4969;Ectorche;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+4969;Ectorche;19235;Fragment d'Ectorche;12.0/12.0/12.0/12.0/12.0;63;
+4969;Ectorche;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+4969;Ectorche;19519;Sacrifice de Brûlâmes;3.6/3.6/3.6/3.6/3.6;63;PO!19519&Qo=13488
+4969;Ectorche;19233;Brûlâme encapsulé;2.0/2.0/2.0/2.0/2.0;63;
+4970;Esprigné;19491;Cendres de Brûlâme;100.0/100.0/100.0/100.0/100.0;63;Qo=13686&PO<19491,8
+4970;Esprigné;29003;Douleur de Brûlâme;100.0/100.0/100.0/100.0/100.0;63;Qa=2488&Qo=18956&((PO=29000&PO<29003,50)|(PO=29001&PO<29003,25)|(PO=29002&PO<29003,100))
+4970;Esprigné;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+4970;Esprigné;19236;Restes d'Esprigné;12.0/12.0/12.0/12.0/12.0;63;
+4970;Esprigné;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+4970;Esprigné;19519;Sacrifice de Brûlâmes;3.6/3.6/3.6/3.6/3.6;63;PO!19519&Qo=13488
+4970;Esprigné;19233;Brûlâme encapsulé;2.0/2.0/2.0/2.0/2.0;63;
+4971;Feutôme;29003;Douleur de Brûlâme;100.0/100.0/100.0/100.0/100.0;63;Qa=2488&Qo=18956&((PO=29000&PO<29003,50)|(PO=29001&PO<29003,25)|(PO=29002&PO<29003,100))
+4971;Feutôme;19491;Cendres de Brûlâme;100.0/100.0/100.0/100.0/100.0;63;Qo=13686&PO<19491,8
+4971;Feutôme;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+4971;Feutôme;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+4971;Feutôme;19231;Œil de Feutôme;12.0/12.0/12.0/12.0/12.0;63;
+4971;Feutôme;19519;Sacrifice de Brûlâmes;3.6/3.6/3.6/3.6/3.6;63;PO!19519&Qo=13488
+4971;Feutôme;19233;Brûlâme encapsulé;2.0/2.0/2.0/2.0/2.0;63;
+4972;Crâme;21171;Pollenectar;100.0/100.0/100.0/100.0/100.0;63;PL>189&DD<30,21172&Sc=944
+4972;Crâme;29003;Douleur de Brûlâme;100.0/100.0/100.0/100.0/100.0;63;Qa=2488&Qo=18956&((PO=29000&PO<29003,50)|(PO=29001&PO<29003,25)|(PO=29002&PO<29003,100))
+4972;Crâme;19491;Cendres de Brûlâme;100.0/100.0/100.0/100.0/100.0;63;Qo=13686&PO<19491,8
+4972;Crâme;19232;Pince de Crâme;12.0/12.0/12.0/12.0/12.0;63;
+4972;Crâme;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+4972;Crâme;19519;Sacrifice de Brûlâmes;3.6/3.6/3.6/3.6/3.6;63;PO!19519&Qo=13488
+4972;Crâme;19233;Brûlâme encapsulé;2.0/2.0/2.0/2.0/2.0;63;
+5110;Bethel Akarna;26080;Totem du dégoût;100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;Ms=0&Mt=1&Qa=2425&PO!26080
+5110;Bethel Akarna;20078;Coquille d'âme corrompue;100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0/100.0;63;Qa=2038&Qo>14413&Qo<14415&PO!20078
+5110;Bethel Akarna;19411;Queue de Bethel Akarna;12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0;63;
+5110;Bethel Akarna;19562;Éclat d'océan;12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0/12.0;63;PO<19562,10&Qa=1955&Qo>13594&Qo<13738
+5110;Bethel Akarna;13526;Barre Rabmarac au Nougat;6.0/6.0/6.0/6.0/6.0/6.0/6.0/6.0/6.0/6.0;63;Qa=1198
+5110;Bethel Akarna;16819;Sachet d'Aubergines;3.0/3.0/3.0/3.0/3.0/3.0/3.0/3.0/3.0/3.0;63;
+5110;Bethel Akarna;19412;Coquille de Submergé;2.0/2.0/2.0/2.0/2.0/2.0/2.0/2.0/2.0/2.0;63;
+5110;Bethel Akarna;20136;Bouloute d'Halouine;1.0/1.0/1.0/1.0/1.0/1.0/1.0/1.0/1.0/1.0;63;Sc=967&Ms=0&Mt=1
+5110;Bethel Akarna;21189;Parangon de puissance;0.7/0.7/0.7/0.7/0.7/0.7/0.7/0.7/0.7/0.7;63;Qa=2079&Qo=14995&PO!21189&Mt=1
+5110;Bethel Akarna;17161;Bidoche Goûtue;0.6/0.6/0.6/0.6/0.6/0.6/0.6/0.6/0.6/0.6;63;Pj>41,199&CU>0
+5110;Bethel Akarna;20052;Minowang;0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475;63;Ms=0&Mt=1
+5110;Bethel Akarna;21148;Muldo d'eau;0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475;63;Ms=0&Mt=1
+5110;Bethel Akarna;21147;Lagon-dinde;0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475/0.00475;63;Ms=0&Mt=1
+5111;Zombruth;19562;Éclat d'océan;12.0/12.0/12.0/12.0/12.0;63;PO<19562,10&Qa=1955&Qo>13594&Qo<13738
+5111;Zombruth;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+5111;Zombruth;19406;Chair de Zombruth;12.0/12.0/12.0/12.0/12.0;63;
+5111;Zombruth;19412;Coquille de Submergé;2.0/2.0/2.0/2.0/2.0;63;
+5111;Zombruth;16819;Sachet d'Aubergines;1.0/1.0/1.0/1.0/1.0;63;
+5112;Tournoyé;19417;Parasite de Tournoyé;100.0/100.0/100.0/100.0/100.0;63;Qa=1942&Qo>13493&Qo<13494&PO<19417,5&Mt=0&POE19415
+5112;Tournoyé;19562;Éclat d'océan;12.0/12.0/12.0/12.0/12.0;63;PO<19562,10&Qa=1955&Qo>13594&Qo<13738
+5112;Tournoyé;19407;Pointe de Lance de Tournoyé;12.0/12.0/12.0/12.0/12.0;63;
+5112;Tournoyé;19414;Mycose Infectieuse;12.0/12.0/12.0/12.0/12.0;63;PL>179&Qa!1942&Qf!1942&PO!19414&Mt=0
+5112;Tournoyé;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+5112;Tournoyé;19412;Coquille de Submergé;2.0/2.0/2.0/2.0/2.0;63;
+5112;Tournoyé;16819;Sachet d'Aubergines;1.0/1.0/1.0/1.0/1.0;63;
+5113;Funespadon;19418;Parasite de Funespadon;100.0/100.0/100.0/100.0/100.0;63;Qa=1942&Qo>13493&Qo<13495&PO<19418,5&Mt=0&POE19415
+5113;Funespadon;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+5113;Funespadon;19408;Protection de Funespadon;12.0/12.0/12.0/12.0/12.0;63;
+5113;Funespadon;19562;Éclat d'océan;12.0/12.0/12.0/12.0/12.0;63;PO<19562,10&Qa=1955&Qo>13594&Qo<13738
+5113;Funespadon;19414;Mycose Infectieuse;12.0/12.0/12.0/12.0/12.0;63;PL>179&Qa!1942&Qf!1942&PO!19414&Mt=0
+5113;Funespadon;19412;Coquille de Submergé;2.0/2.0/2.0/2.0/2.0;63;
+5113;Funespadon;16819;Sachet d'Aubergines;1.0/1.0/1.0/1.0/1.0;63;
+5114;Crânonier;19419;Parasite de Crânonier;100.0/100.0/100.0/100.0/100.0;63;Qa=1942&Qo>13493&Qo<13496&PO<19419,5&Mt=0&POE19415
+5114;Crânonier;19562;Éclat d'océan;12.0/12.0/12.0/12.0/12.0;63;PO<19562,10&Qa=1955&Qo>13594&Qo<13738
+5114;Crânonier;19414;Mycose Infectieuse;12.0/12.0/12.0/12.0/12.0;63;PL>179&Qa!1942&Qf!1942&PO!19414&Mt=0
+5114;Crânonier;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+5114;Crânonier;19409;Aquarakne de Crânonier;12.0/12.0/12.0/12.0/12.0;63;
+5114;Crânonier;19412;Coquille de Submergé;2.0/2.0/2.0/2.0/2.0;63;
+5114;Crânonier;16819;Sachet d'Aubergines;1.0/1.0/1.0/1.0/1.0;63;
+5115;Macrab;19420;Parasite de Macrab;100.0/100.0/100.0/100.0/100.0;63;Qa=1942&Qo>13493&Qo<13497&PO<19420,5&Mt=0&POE19415
+5115;Macrab;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+5115;Macrab;19562;Éclat d'océan;12.0/12.0/12.0/12.0/12.0;63;PO<19562,10&Qa=1955&Qo>13594&Qo<13738
+5115;Macrab;19410;Bout d'Armure de Macrab;12.0/12.0/12.0/12.0/12.0;63;
+5115;Macrab;19414;Mycose Infectieuse;12.0/12.0/12.0/12.0/12.0;63;PL>179&Qa!1942&Qf!1942&PO!19414&Mt=0
+5115;Macrab;19412;Coquille de Submergé;2.0/2.0/2.0/2.0/2.0;63;
+5115;Macrab;16819;Sachet d'Aubergines;1.0/1.0/1.0/1.0/1.0;63;
+5314;Tanklume;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+5314;Tanklume;19970;Armure de Tanklume;12.0/12.0/12.0/12.0/12.0;63;
+5314;Tanklume;19968;Chope de Bière;2.0/2.0/2.0/2.0/2.0;63;
+5315;Boufbos;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+5315;Boufbos;19971;Fronde de Boufbos;12.0/12.0/12.0/12.0/12.0;63;
+5315;Boufbos;19968;Chope de Bière;2.0/2.0/2.0/2.0/2.0;63;
+5316;Barbélier;19972;Poils de barbe de Barbélier;12.0/12.0/12.0/12.0/12.0;63;
+5316;Barbélier;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+5316;Barbélier;19968;Chope de Bière;2.0/2.0/2.0/2.0/2.0;63;
+5317;Kasrok;19973;Jambière de Kasrok;12.0/12.0/12.0/12.0/12.0;63;
+5317;Kasrok;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+5317;Kasrok;19968;Chope de Bière;2.0/2.0/2.0/2.0/2.0;63;
+5318;Vatenbière;17160;Viande Goûtue;12.0/12.0/12.0/12.0/12.0;63;Pj>41,199&CU>0
+5318;Vatenbière;19974;Dent de Vatenbière;12.0/12.0/12.0/12.0/12.0;63;
+5318;Vatenbière;19968;Chope de Bière;2.0/2.0/2.0/2.0/2.0;63;
+5319;Dazak Martegel;26079;Totem de la colère;100.0/100.0/100.0/100.0/100.0;63;Ms=0&Mt=1&Qa=2425&PO!26079
+5319;Dazak Martegel;22318;Fève Woyale;100.0/100.0/100.0/100.0/100.0;63;Ms=0&Mt=1&Sc=947
+5319;Dazak Martegel;19969;Épaulière de Dazak Martegel;12.0/12.0/12.0/12.0/12.0;63;
+5319;Dazak Martegel;13526;Barre Rabmarac au Nougat;6.0/6.0/6.0/6.0/6.0;63;Qa=1198
+5319;Dazak Martegel;19968;Chope de Bière;2.0/2.0/2.0/2.0/2.0;63;
+5319;Dazak Martegel;20136;Bouloute d'Halouine;1.0/1.0/1.0/1.0/1.0;63;Sc=967&Ms=0&Mt=1
+5319;Dazak Martegel;32985;Baguette de la Weine Dussud;0.95/0.95/0.95/0.95/0.95;63;Ms=0&Mt=1&Sc=947
+5319;Dazak Martegel;26256;Boucliew du Wa Dunow;0.95/0.95/0.95/0.95/0.95;63;Ms=0&Mt=1&Sc=947
+5319;Dazak Martegel;22322;Cape du Wa Dunow;0.95/0.95/0.95/0.95/0.95;63;Ms=0&Mt=1&Sc=947
+5319;Dazak Martegel;20739;Couwonne du Wa Dunow;0.95/0.95/0.95/0.95/0.95;63;Ms=0&Mt=1&Sc=947
+5319;Dazak Martegel;31042;Cape de la Weine Dussud;0.95/0.95/0.95/0.95/0.95;63;Ms=0&Mt=1&Sc=947
+5319;Dazak Martegel;27848;Boucliew de la Weine Dussud;0.95/0.95/0.95/0.95/0.95;63;Ms=0&Mt=1&Sc=947
+5319;Dazak Martegel;29498;Couwonne de la Weine Dussud;0.95/0.95/0.95/0.95/0.95;63;Ms=0&Mt=1&Sc=947
+5319;Dazak Martegel;24188;Épée du Wa Dunow;0.95/0.95/0.95/0.95/0.95;63;Ms=0&Mt=1&Sc=947
+5319;Dazak Martegel;21189;Parangon de puissance;0.7/0.7/0.7/0.7/0.7;63;Qa=2079&Qo=14995&PO!21189&Mt=1
+5319;Dazak Martegel;17161;Bidoche Goûtue;0.6/0.6/0.6/0.6/0.6;63;Pj>41,199&CU>0
+5319;Dazak Martegel;35058;Arc du Wa Dunow;0.05/0.05/0.05/0.05/0.05;63;Ms=0&Mt=1&Sc=947
+5319;Dazak Martegel;20052;Minowang;0.00475/0.00475/0.00475/0.00475/0.00475;63;Ms=0&Mt=1
+5319;Dazak Martegel;21147;Lagon-dinde;0.00475/0.00475/0.00475/0.00475/0.00475;63;Ms=0&Mt=1
+5319;Dazak Martegel;21148;Muldo d'eau;0.00475/0.00475/0.00475/0.00475/0.00475;63;Ms=0&Mt=1
+5737;Œuf de Pwâk;20984;Œuf de Pwâk commun;100.0/100.0/100.0/100.0/100.0;63;Ms=0&PL>89&PL<100&Qa=2072&PO<20984,15
+5737;Œuf de Pwâk;20984;Œuf de Pwâk commun;80.0/80.0/80.0/80.0/80.0;63;Ms=0&PL>79&PL<90&Qa=2072&PO<20984,15
+5737;Œuf de Pwâk;20984;Œuf de Pwâk commun;80.0/80.0/80.0/80.0/80.0;63;Ms=0&PL>99&PL<110&Qa=2072&PO<20984,15
+5737;Œuf de Pwâk;20984;Œuf de Pwâk commun;60.0/60.0/60.0/60.0/60.0;63;Ms=0&PL>69&PL<80&Qa=2072&PO<20984,15
+5737;Œuf de Pwâk;20984;Œuf de Pwâk commun;60.0/60.0/60.0/60.0/60.0;63;Ms=0&PL>109&PL<120&Qa=2072&PO<20984,15
+5737;Œuf de Pwâk;20984;Œuf de Pwâk commun;40.0/40.0/40.0/40.0/40.0;63;Ms=0&PL>119&PL<130&Qa=2072&PO<20984,15
+5737;Œuf de Pwâk;20984;Œuf de Pwâk commun;40.0/40.0/40.0/40.0/40.0;63;Ms=0&PL>59&PL<70&Qa=2072&PO<20984,15
+5737;Œuf de Pwâk;20984;Œuf de Pwâk commun;20.0/20.0/20.0/20.0/20.0;63;Ms=0&PL>49&PL<60&Qa=2072&PO<20984,15
+5737;Œuf de Pwâk;20984;Œuf de Pwâk commun;20.0/20.0/20.0/20.0/20.0;63;Ms=0&PL>129&PL<140&Qa=2072&PO<20984,15
+5737;Œuf de Pwâk;20984;Œuf de Pwâk commun;10.0/10.0/10.0/10.0/10.0;63;Ms=0&PL>139&PL<150&Qa=2072&PO<20984,15
+5737;Œuf de Pwâk;20984;Œuf de Pwâk commun;10.0/10.0/10.0/10.0/10.0;63;Ms=0&PL>39&PL<50&Qa=2072&PO<20984,15
+5739;Œuf de Pwâk;20984;Œuf de Pwâk commun;100.0/100.0/100.0/100.0/100.0;63;Ms=0&PL>109&PL<120&Qa=2072&PO<20984,15
+5739;Œuf de Pwâk;20984;Œuf de Pwâk commun;80.0/80.0/80.0/80.0/80.0;63;Ms=0&PL>119&PL<130&Qa=2072&PO<20984,15
+5739;Œuf de Pwâk;20984;Œuf de Pwâk commun;80.0/80.0/80.0/80.0/80.0;63;Ms=0&PL>99&PL<110&Qa=2072&PO<20984,15
+5739;Œuf de Pwâk;20984;Œuf de Pwâk commun;60.0/60.0/60.0/60.0/60.0;63;Ms=0&PL>89&PL<100&Qa=2072&PO<20984,15
+5739;Œuf de Pwâk;20984;Œuf de Pwâk commun;60.0/60.0/60.0/60.0/60.0;63;Ms=0&PL>129&PL<140&Qa=2072&PO<20984,15
+5739;Œuf de Pwâk;20984;Œuf de Pwâk commun;40.0/40.0/40.0/40.0/40.0;63;Ms=0&PL>139&PL<150&Qa=2072&PO<20984,15
+5739;Œuf de Pwâk;20984;Œuf de Pwâk commun;40.0/40.0/40.0/40.0/40.0;63;Ms=0&PL>79&PL<90&Qa=2072&PO<20984,15
+5739;Œuf de Pwâk;20984;Œuf de Pwâk commun;20.0/20.0/20.0/20.0/20.0;63;Ms=0&PL>69&PL<80&Qa=2072&PO<20984,15
+5739;Œuf de Pwâk;20984;Œuf de Pwâk commun;20.0/20.0/20.0/20.0/20.0;63;Ms=0&PL>149&PL<160&Qa=2072&PO<20984,15
+5739;Œuf de Pwâk;20984;Œuf de Pwâk commun;10.0/10.0/10.0/10.0/10.0;63;Ms=0&PL>59&PL<70&Qa=2072&PO<20984,15
+5739;Œuf de Pwâk;20984;Œuf de Pwâk commun;10.0/10.0/10.0/10.0/10.0;63;Ms=0&PL>159&PL<170&Qa=2072&PO<20984,15
+5741;Œuf de Pwâk;20984;Œuf de Pwâk commun;100.0/100.0/100.0/100.0/100.0;63;Ms=0&PL>129&PL<140&Qa=2072&PO<20984,15
+5741;Œuf de Pwâk;20984;Œuf de Pwâk commun;80.0/80.0/80.0/80.0/80.0;63;Ms=0&PL>139&PL<150&Qa=2072&PO<20984,15
+5741;Œuf de Pwâk;20984;Œuf de Pwâk commun;80.0/80.0/80.0/80.0/80.0;63;Ms=0&PL>119&PL<130&Qa=2072&PO<20984,15
+5741;Œuf de Pwâk;20984;Œuf de Pwâk commun;60.0/60.0/60.0/60.0/60.0;63;Ms=0&PL>149&PL<160&Qa=2072&PO<20984,15
+5741;Œuf de Pwâk;20984;Œuf de Pwâk commun;60.0/60.0/60.0/60.0/60.0;63;Ms=0&PL>109&PL<120&Qa=2072&PO<20984,15
+5741;Œuf de Pwâk;20984;Œuf de Pwâk commun;40.0/40.0/40.0/40.0/40.0;63;Ms=0&PL>159&PL<170&Qa=2072&PO<20984,15
+5741;Œuf de Pwâk;20984;Œuf de Pwâk commun;40.0/40.0/40.0/40.0/40.0;63;Ms=0&PL>99&PL<110&Qa=2072&PO<20984,15
+5741;Œuf de Pwâk;20984;Œuf de Pwâk commun;20.0/20.0/20.0/20.0/20.0;63;Ms=0&PL>169&PL<180&Qa=2072&PO<20984,15
+5741;Œuf de Pwâk;20984;Œuf de Pwâk commun;20.0/20.0/20.0/20.0/20.0;63;Ms=0&PL>89&PL<100&Qa=2072&PO<20984,15
+5741;Œuf de Pwâk;20984;Œuf de Pwâk commun;10.0/10.0/10.0/10.0/10.0;63;Ms=0&PL>179&PL<190&Qa=2072&PO<20984,15
+5741;Œuf de Pwâk;20984;Œuf de Pwâk commun;10.0/10.0/10.0/10.0/10.0;63;Ms=0&PL>79&PL<90&Qa=2072&PO<20984,15
+5742;Œuf de Pwâk;20984;Œuf de Pwâk commun;100.0/100.0/100.0/100.0/100.0;63;Ms=0&PL>139&PL<150&Qa=2072&PO<20984,15
+5742;Œuf de Pwâk;20984;Œuf de Pwâk commun;80.0/80.0/80.0/80.0/80.0;63;Ms=0&PL>129&PL<140&Qa=2072&PO<20984,15
+5742;Œuf de Pwâk;20984;Œuf de Pwâk commun;80.0/80.0/80.0/80.0/80.0;63;Ms=0&PL>149&PL<160&Qa=2072&PO<20984,15
+5742;Œuf de Pwâk;20984;Œuf de Pwâk commun;60.0/60.0/60.0/60.0/60.0;63;Ms=0&PL>119&PL<130&Qa=2072&PO<20984,15
+5742;Œuf de Pwâk;20984;Œuf de Pwâk commun;60.0/60.0/60.0/60.0/60.0;63;Ms=0&PL>159&PL<170&Qa=2072&PO<20984,15
+5742;Œuf de Pwâk;20984;Œuf de Pwâk commun;40.0/40.0/40.0/40.0/40.0;63;Ms=0&PL>169&PL<180&Qa=2072&PO<20984,15
+5742;Œuf de Pwâk;20984;Œuf de Pwâk commun;40.0/40.0/40.0/40.0/40.0;63;Ms=0&PL>109&PL<120&Qa=2072&PO<20984,15
+5742;Œuf de Pwâk;20984;Œuf de Pwâk commun;20.0/20.0/20.0/20.0/20.0;63;Ms=0&PL>179&PL<190&Qa=2072&PO<20984,15
+5742;Œuf de Pwâk;20984;Œuf de Pwâk commun;20.0/20.0/20.0/20.0/20.0;63;Ms=0&PL>99&PL<110&Qa=2072&PO<20984,15
+5742;Œuf de Pwâk;20984;Œuf de Pwâk commun;10.0/10.0/10.0/10.0/10.0;63;Ms=0&PL>189&PL<200&Qa=2072&PO<20984,15
+5742;Œuf de Pwâk;20984;Œuf de Pwâk commun;10.0/10.0/10.0/10.0/10.0;63;Ms=0&PL>89&PL<100&Qa=2072&PO<20984,15
+5743;Œuf de Pwâk;20984;Œuf de Pwâk commun;100.0/100.0/100.0/100.0/100.0;63;Ms=0&PL>149&PL<160&Qa=2072&PO<20984,15
+5743;Œuf de Pwâk;20984;Œuf de Pwâk commun;80.0/80.0/80.0/80.0/80.0;63;Ms=0&PL>139&PL<150&Qa=2072&PO<20984,15
+5743;Œuf de Pwâk;20984;Œuf de Pwâk commun;80.0/80.0/80.0/80.0/80.0;63;Ms=0&PL>159&PL<170&Qa=2072&PO<20984,15
+5743;Œuf de Pwâk;20984;Œuf de Pwâk commun;60.0/60.0/60.0/60.0/60.0;63;Ms=0&PL>169&PL<180&Qa=2072&PO<20984,15
+5743;Œuf de Pwâk;20984;Œuf de Pwâk commun;60.0/60.0/60.0/60.0/60.0;63;Ms=0&PL>129&PL<140&Qa=2072&PO<20984,15
+5743;Œuf de Pwâk;20984;Œuf de Pwâk commun;40.0/40.0/40.0/40.0/40.0;63;Ms=0&PL>179&PL<190&Qa=2072&PO<20984,15
+5743;Œuf de Pwâk;20984;Œuf de Pwâk commun;40.0/40.0/40.0/40.0/40.0;63;Ms=0&PL>119&PL<130&Qa=2072&PO<20984,15
+5743;Œuf de Pwâk;20984;Œuf de Pwâk commun;20.0/20.0/20.0/20.0/20.0;63;Ms=0&PL>189&PL<200&Qa=2072&PO<20984,15
+5743;Œuf de Pwâk;20984;Œuf de Pwâk commun;20.0/20.0/20.0/20.0/20.0;63;Ms=0&PL>109&PL<120&Qa=2072&PO<20984,15
+5743;Œuf de Pwâk;20984;Œuf de Pwâk commun;10.0/10.0/10.0/10.0/10.0;63;Ms=0&PL>99&PL<110&Qa=2072&PO<20984,15
+5743;Œuf de Pwâk;20984;Œuf de Pwâk commun;10.0/10.0/10.0/10.0/10.0;63;Ms=0&PL>199&Qa=2072&PO<20984,15
+5744;Œuf de Pwâk;20984;Œuf de Pwâk commun;100.0/100.0/100.0/100.0/100.0;63;Ms=0&PL>159&PL<170&Qa=2072&PO<20984,15
+5744;Œuf de Pwâk;20984;Œuf de Pwâk commun;80.0/80.0/80.0/80.0/80.0;63;Ms=0&PL>169&PL<180&Qa=2072&PO<20984,15
+5744;Œuf de Pwâk;20984;Œuf de Pwâk commun;80.0/80.0/80.0/80.0/80.0;63;Ms=0&PL>149&PL<160&Qa=2072&PO<20984,15
+5744;Œuf de Pwâk;20984;Œuf de Pwâk commun;60.0/60.0/60.0/60.0/60.0;63;Ms=0&PL>139&PL<150&Qa=2072&PO<20984,15
+5744;Œuf de Pwâk;20984;Œuf de Pwâk commun;60.0/60.0/60.0/60.0/60.0;63;Ms=0&PL>179&PL<190&Qa=2072&PO<20984,15
+5744;Œuf de Pwâk;20984;Œuf de Pwâk commun;40.0/40.0/40.0/40.0/40.0;63;Ms=0&PL>129&PL<140&Qa=2072&PO<20984,15
+5744;Œuf de Pwâk;20984;Œuf de Pwâk commun;40.0/40.0/40.0/40.0/40.0;63;Ms=0&PL>189&PL<200&Qa=2072&PO<20984,15
+5744;Œuf de Pwâk;20984;Œuf de Pwâk commun;20.0/20.0/20.0/20.0/20.0;63;Ms=0&PL>199&Qa=2072&PO<20984,15
+5744;Œuf de Pwâk;20984;Œuf de Pwâk commun;20.0/20.0/20.0/20.0/20.0;63;Ms=0&PL>119&PL<130&Qa=2072&PO<20984,15
+5744;Œuf de Pwâk;20984;Œuf de Pwâk commun;10.0/10.0/10.0/10.0/10.0;63;Ms=0&PL>109&PL<120&Qa=2072&PO<20984,15
+5745;Œuf de Pwâk;20984;Œuf de Pwâk commun;100.0/100.0/100.0/100.0/100.0;63;Ms=0&PL>169&PL<180&Qa=2072&PO<20984,15
+5745;Œuf de Pwâk;20984;Œuf de Pwâk commun;80.0/80.0/80.0/80.0/80.0;63;Ms=0&PL>159&PL<170&Qa=2072&PO<20984,15
+5745;Œuf de Pwâk;20984;Œuf de Pwâk commun;80.0/80.0/80.0/80.0/80.0;63;Ms=0&PL>179&PL<190&Qa=2072&PO<20984,15
+5745;Œuf de Pwâk;20984;Œuf de Pwâk commun;60.0/60.0/60.0/60.0/60.0;63;Ms=0&PL>189&PL<200&Qa=2072&PO<20984,15
+5745;Œuf de Pwâk;20984;Œuf de Pwâk commun;60.0/60.0/60.0/60.0/60.0;63;Ms=0&PL>149&PL<160&Qa=2072&PO<20984,15
+5745;Œuf de Pwâk;20984;Œuf de Pwâk commun;40.0/40.0/40.0/40.0/40.0;63;Ms=0&PL>199&Qa=2072&PO<20984,15
+5745;Œuf de Pwâk;20984;Œuf de Pwâk commun;40.0/40.0/40.0/40.0/40.0;63;Ms=0&PL>139&PL<150&Qa=2072&PO<20984,15
+5745;Œuf de Pwâk;20984;Œuf de Pwâk commun;20.0/20.0/20.0/20.0/20.0;63;Ms=0&PL>129&PL<140&Qa=2072&PO<20984,15
+5745;Œuf de Pwâk;20984;Œuf de Pwâk commun;10.0/10.0/10.0/10.0/10.0;63;Ms=0&PL>119&PL<130&Qa=2072&PO<20984,15
+5746;Œuf de Pwâk;20984;Œuf de Pwâk commun;100.0/100.0/100.0/100.0/100.0;63;Ms=0&PL>179&PL<190&Qa=2072&PO<20984,15
+5746;Œuf de Pwâk;20984;Œuf de Pwâk commun;80.0/80.0/80.0/80.0/80.0;63;Ms=0&PL>189&PL<200&Qa=2072&PO<20984,15
+5746;Œuf de Pwâk;20984;Œuf de Pwâk commun;80.0/80.0/80.0/80.0/80.0;63;Ms=0&PL>169&PL<180&Qa=2072&PO<20984,15
+5746;Œuf de Pwâk;20984;Œuf de Pwâk commun;60.0/60.0/60.0/60.0/60.0;63;Ms=0&PL>199&Qa=2072&PO<20984,15
+5746;Œuf de Pwâk;20984;Œuf de Pwâk commun;60.0/60.0/60.0/60.0/60.0;63;Ms=0&PL>159&PL<170&Qa=2072&PO<20984,15
+5746;Œuf de Pwâk;20984;Œuf de Pwâk commun;40.0/40.0/40.0/40.0/40.0;63;Ms=0&PL>149&PL<160&Qa=2072&PO<20984,15
+5746;Œuf de Pwâk;20984;Œuf de Pwâk commun;20.0/20.0/20.0/20.0/20.0;63;Ms=0&PL>139&PL<150&Qa=2072&PO<20984,15
+5746;Œuf de Pwâk;20984;Œuf de Pwâk commun;10.0/10.0/10.0/10.0/10.0;63;Ms=0&PL>129&PL<140&Qa=2072&PO<20984,15
+5747;Œuf de Pwâk;20984;Œuf de Pwâk commun;100.0/100.0/100.0/100.0/100.0;63;Ms=0&PL>189&PL<200&Qa=2072&PO<20984,15
+5747;Œuf de Pwâk;20984;Œuf de Pwâk commun;80.0/80.0/80.0/80.0/80.0;63;Ms=0&PL>199&Qa=2072&PO<20984,15
+5747;Œuf de Pwâk;20984;Œuf de Pwâk commun;80.0/80.0/80.0/80.0/80.0;63;Ms=0&PL>179&PL<190&Qa=2072&PO<20984,15
+5747;Œuf de Pwâk;20984;Œuf de Pwâk commun;60.0/60.0/60.0/60.0/60.0;63;Ms=0&PL>169&PL<180&Qa=2072&PO<20984,15
+5747;Œuf de Pwâk;20984;Œuf de Pwâk commun;40.0/40.0/40.0/40.0/40.0;63;Ms=0&PL>159&PL<170&Qa=2072&PO<20984,15
+5747;Œuf de Pwâk;20984;Œuf de Pwâk commun;20.0/20.0/20.0/20.0/20.0;63;Ms=0&PL>149&PL<160&Qa=2072&PO<20984,15
+5747;Œuf de Pwâk;20984;Œuf de Pwâk commun;10.0/10.0/10.0/10.0/10.0;63;Ms=0&PL>139&PL<150&Qa=2072&PO<20984,15
+5748;Œuf de Pwâk;20984;Œuf de Pwâk commun;100.0/100.0/100.0/100.0/100.0;63;Ms=0&PL>199&Qa=2072&PO<20984,15
+5748;Œuf de Pwâk;20984;Œuf de Pwâk commun;80.0/80.0/80.0/80.0/80.0;63;Ms=0&PL>189&PL<200&Qa=2072&PO<20984,15
+5748;Œuf de Pwâk;20984;Œuf de Pwâk commun;60.0/60.0/60.0/60.0/60.0;63;Ms=0&PL>179&PL<190&Qa=2072&PO<20984,15
+5748;Œuf de Pwâk;20984;Œuf de Pwâk commun;40.0/40.0/40.0/40.0/40.0;63;Ms=0&PL>169&PL<180&Qa=2072&PO<20984,15
+5748;Œuf de Pwâk;20984;Œuf de Pwâk commun;20.0/20.0/20.0/20.0/20.0;63;Ms=0&PL>159&PL<170&Qa=2072&PO<20984,15
+5748;Œuf de Pwâk;20984;Œuf de Pwâk commun;10.0/10.0/10.0/10.0/10.0;63;Ms=0&PL>149&PL<160&Qa=2072&PO<20984,15
+5757;Œuf de Pwâk doré;20985;Œuf de Pwâk rare;100.0/100.0/100.0/100.0/100.0;63;Ms=0&Qa=2072&PO!20985
+5758;Œuf de Pwâk doré;20985;Œuf de Pwâk rare;100.0/100.0/100.0/100.0/100.0;63;Ms=0&Qa=2072&PO!20985
+5759;Œuf de Pwâk doré;20985;Œuf de Pwâk rare;100.0/100.0/100.0/100.0/100.0;63;Ms=0&Qa=2072&PO!20985
+7895;Leprechaun;9577;Malédiction de la Fin Patraque;100.0/100.0/100.0/100.0/100.0;63;PO!9577
+7895;Leprechaun;19679;Fée d'artifice Trèfle;60.0/60.0/60.0/60.0/60.0;63;
+7895;Leprechaun;20702;Pelleforte;12.0/12.0/12.0/12.0/12.0;63;PB=902
+7895;Leprechaun;19961;Chauffe;12.0/12.0/12.0/12.0/12.0;63;PB=902
+7895;Leprechaun;19962;Morve Subite;12.0/12.0/12.0/12.0/12.0;63;PB=902
+7895;Leprechaun;25281;Bière du Pandamonium;12.0/12.0/12.0/12.0/12.0;63;PB=969|PB=967
+7895;Leprechaun;23543;Kentergob;12.0/12.0/12.0/12.0/12.0;63;PB=822
+7895;Leprechaun;25778;Shushette;12.0/12.0/12.0/12.0/12.0;63;PB=969|PB=967
+7895;Leprechaun;20020;Krièk;12.0/12.0/12.0/12.0/12.0;63;PB=902
