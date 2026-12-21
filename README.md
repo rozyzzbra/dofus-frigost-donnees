@@ -23,6 +23,7 @@ Avec Codex, ouvre simplement le dossier : `AGENTS.md` est lu automatiquement.
 | `donnees/` | 17 fichiers CSV : zones, cartes (coordonnées), donjons, 153 monstres, butins, objets, recettes, panoplies, sorts |
 | `sorts-retro/` | 362 sorts convertis pour Retro (dégâts x0,4), plus 4 sorts de glyphe ou piège, et le rapport de ce qui a été simplifié |
 | `sorts-originaux/` | 79 sorts inventés, pour ceux qui n'ont pas d'équivalent Retro. À lire : `SORTS-ORIGINAUX.md` |
+| `convertisseur-rust/` | Programme qui affiche les cartes de ton Dofus 3 en HD, avec ombres et nuit. Voir son `README.md` |
 | `extraction/` | Scripts qui ont lu les données de Dofus 3. Pas nécessaires pour utiliser le reste |
 
 ## Avant d'installer un fichier SQL

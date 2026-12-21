@@ -33,3 +33,6 @@ Séparateur `;`, UTF-8 avec BOM, listes séparées par `/`. Une ligne par grade 
 ## Absent du dépôt
 PNJ, quêtes, dialogues, composition des groupes par salle, contenu des cartes, images et sons.
 Les scripts de `extraction/` ont besoin d'un cache de données Dofus 3 (variable `D3_CACHE`) et d'UnityPy : inutiles pour se servir des données.
+
+## Décors
+`convertisseur-rust/` est un projet à part, avec son propre `AGENTS.md`. Il ne sert pas à créer des monstres ou des sorts.

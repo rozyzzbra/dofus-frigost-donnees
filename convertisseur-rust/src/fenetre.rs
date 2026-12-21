@@ -1,0 +1,57 @@
+//! fenetre : glisser = deplacer, molette = zoom, N nuit, O ombres, L lumieres, V vectoriel / image HD / image d'origine, PgUp/PgDn carte, Echap
+use crate::{rendu::{Rendu, Vue}, scene, vue_defaut};
+use std::{path::PathBuf, sync::Arc, time::Instant};
+use winit::{application::ApplicationHandler, dpi::LogicalSize, event::*, event_loop::*, keyboard::*, window::*};
+
+struct App { d: PathBuf, cartes: Vec<String>, nom: String, v: Vue, but: f32, lampe: bool, mode: u8, sour: [f64; 2], tire: bool, t0: Instant, der: Instant, f: Option<(Arc<Window>, wgpu::Surface<'static>, wgpu::SurfaceConfiguration, Rendu)> }
+pub fn ouvrir(d: PathBuf, cartes: Vec<String>, nom: String) {
+    let e = EventLoop::new().unwrap(); e.set_control_flow(ControlFlow::Poll);
+    let mut v = vue_defaut(); v.zoom = 1.2; v.vecteur = false;
+    e.run_app(&mut App { d, cartes, nom, v, but: 0.0, lampe: true, mode: 1, sour: [0.0; 2], tire: false, t0: Instant::now(), der: Instant::now(), f: None }).unwrap();
+}
+impl App {
+    fn charger(&mut self) {
+        let Some((w, .., r)) = &mut self.f else { return };
+        match scene::charger(&self.d, &self.nom, self.mode == 1) { Ok(s) => { r.poser(s); w.set_title(&format!("Frigost - carte {} | glisser, molette | N nuit  O ombres  L lumieres  V : {}", self.nom, ["vectoriel", "image HD", "image d'origine"][self.mode as usize])); } Err(e) => { eprintln!("{e}"); std::process::exit(1) } }
+    }
+    fn monde(&self) -> [f32; 2] { let t = self.f.as_ref().unwrap().3.taille; [0, 1].map(|k| self.v.centre[k] + (self.sour[k] as f32 - t[k] as f32 / 2.0) / self.v.zoom) }
+}
+impl ApplicationHandler for App {
+    fn resumed(&mut self, el: &ActiveEventLoop) {
+        if self.f.is_some() { return; }
+        let w = Arc::new(el.create_window(Window::default_attributes().with_title("Frigost").with_inner_size(LogicalSize::new(1400, 860))).unwrap());
+        let i = wgpu::Instance::new(&wgpu::InstanceDescriptor { backends: wgpu::Backends::VULKAN | wgpu::Backends::DX12, ..Default::default() });
+        let s = i.create_surface(w.clone()).unwrap();
+        let ad = pollster::block_on(i.request_adapter(&wgpu::RequestAdapterOptions { power_preference: wgpu::PowerPreference::HighPerformance, compatible_surface: Some(&s), ..Default::default() })).expect("carte graphique");
+        let t = w.inner_size(); let mut c = s.get_default_config(&ad, t.width.max(1), t.height.max(1)).unwrap();
+        c.format = s.get_capabilities(&ad).formats.into_iter().find(|f| !f.is_srgb()).unwrap_or(c.format); c.present_mode = wgpu::PresentMode::AutoVsync;
+        let r = Rendu::new(&ad, c.format, [c.width, c.height]); s.configure(&r.dev, &c);
+        self.f = Some((w, s, c, r)); self.charger();
+    }
+    fn window_event(&mut self, el: &ActiveEventLoop, _: WindowId, e: WindowEvent) {
+        match e {
+            WindowEvent::CloseRequested => el.exit(),
+            WindowEvent::Resized(t) if t.width > 0 && t.height > 0 => { let (_, s, c, r) = self.f.as_mut().unwrap(); c.width = t.width; c.height = t.height; s.configure(&r.dev, c); r.redim([t.width, t.height]); }
+            WindowEvent::CursorMoved { position: p, .. } => { if self.tire { self.v.centre[0] -= (p.x - self.sour[0]) as f32 / self.v.zoom; self.v.centre[1] -= (p.y - self.sour[1]) as f32 / self.v.zoom; } self.sour = [p.x, p.y]; }
+            WindowEvent::MouseInput { state, button: MouseButton::Left, .. } => self.tire = state.is_pressed(),
+            WindowEvent::MouseWheel { delta, .. } => { let n = match delta { MouseScrollDelta::LineDelta(_, y) => y, MouseScrollDelta::PixelDelta(p) => p.y as f32 / 100.0 }; let a = self.monde(); self.v.zoom = (self.v.zoom * 1.15f32.powf(n)).clamp(0.3, 12.0); let b = self.monde(); for k in 0..2 { self.v.centre[k] += a[k] - b[k]; } }
+            WindowEvent::KeyboardInput { event, .. } if event.state.is_pressed() && !event.repeat => match event.logical_key.as_ref() {
+                Key::Character("n" | "N") => self.but = 1.0 - self.but,
+                Key::Character("o" | "O") => self.v.ombre = if self.v.ombre > 0.0 { 0.0 } else { 1.0 },
+                Key::Character("l" | "L") => { self.lampe = !self.lampe; self.v.lucioles = if self.lampe { 8 } else { 0 }; }
+                Key::Character("v" | "V") => { self.mode = (self.mode + 1) % 3; self.v.vecteur = self.mode == 0; self.charger(); },
+                Key::Named(NamedKey::Escape) => el.exit(),
+                Key::Named(k @ (NamedKey::PageUp | NamedKey::PageDown)) if !self.cartes.is_empty() => { let n = self.cartes.len(); let i = self.cartes.iter().position(|c| *c == self.nom).unwrap_or(0); self.nom = self.cartes[(i + if k == NamedKey::PageDown { 1 } else { n - 1 }) % n].clone(); self.charger(); }
+                _ => {}
+            },
+            WindowEvent::RedrawRequested => {
+                let dt = self.der.elapsed().as_secs_f32().min(0.1); self.der = Instant::now(); self.v.temps = self.t0.elapsed().as_secs_f32();
+                self.v.nuit += (self.but - self.v.nuit).clamp(-dt / 2.0, dt / 2.0); self.v.souris = self.lampe.then(|| self.monde());
+                let (_, s, c, r) = self.f.as_ref().unwrap();
+                match s.get_current_texture() { Ok(t) => { let b = r.dessiner(&t.texture.create_view(&Default::default()), &self.v); r.file.submit([b]); t.present(); } Err(_) => s.configure(&r.dev, c) }
+            }
+            _ => {}
+        }
+    }
+    fn about_to_wait(&mut self, _: &ActiveEventLoop) { if let Some(f) = &self.f { f.0.request_redraw(); } }
+}

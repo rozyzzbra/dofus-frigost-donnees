@@ -1,0 +1,4 @@
+target/
+outils/
+donnees/
+__pycache__/
